@@ -8,7 +8,7 @@
     "season_end": "2027-05-30",
     "current_matchday": 14,
     "source": "football-data.org",
-    "updated_at": "2026-11-28T08:24:47.573351+00:00",
+    "updated_at": "2026-11-29T07:57:00.887269+00:00",
     "state": "available",
     "message": null,
     "available_types": [
@@ -42,7 +42,7 @@
       "team_name": "Real Madrid CF",
       "position": null,
       "nationality": "France",
-      "value": 13
+      "value": 14
     },
     {
       "player_id": "fdp-265516",
@@ -89,6 +89,17 @@
       "value": 8
     },
     {
+      "player_id": "fdp-221308",
+      "football_data_player_id": 221308,
+      "player_name": "Adrián",
+      "team_id": "fd-84",
+      "football_data_team_id": 84,
+      "team_name": "Málaga CF",
+      "position": null,
+      "nationality": "Spain",
+      "value": 7
+    },
+    {
       "player_id": "fdp-180218",
       "football_data_player_id": 180218,
       "player_name": "Roberto Fernández",
@@ -109,6 +120,17 @@
       "position": null,
       "nationality": "Spain",
       "value": 7
+    },
+    {
+      "player_id": "fdp-16739",
+      "football_data_player_id": 16739,
+      "player_name": "Alejandro Grimaldo",
+      "team_id": "fd-78",
+      "football_data_team_id": 78,
+      "team_name": "Club Atlético de Madrid",
+      "position": null,
+      "nationality": "Spain",
+      "value": 6
     },
     {
       "player_id": "fdp-214497",
@@ -144,28 +166,6 @@
       "value": 6
     },
     {
-      "player_id": "fdp-221308",
-      "football_data_player_id": 221308,
-      "player_name": "Adrián",
-      "team_id": "fd-84",
-      "football_data_team_id": 84,
-      "team_name": "Málaga CF",
-      "position": null,
-      "nationality": "Spain",
-      "value": 5
-    },
-    {
-      "player_id": "fdp-16739",
-      "football_data_player_id": 16739,
-      "player_name": "Alejandro Grimaldo",
-      "team_id": "fd-78",
-      "football_data_team_id": 78,
-      "team_name": "Club Atlético de Madrid",
-      "position": null,
-      "nationality": "Spain",
-      "value": 5
-    },
-    {
       "player_id": "fdp-180282",
       "football_data_player_id": 180282,
       "player_name": "Brugui",
@@ -196,6 +196,17 @@
       "team_name": "RC Deportivo La Coruña",
       "position": null,
       "nationality": "Gabon",
+      "value": 5
+    },
+    {
+      "player_id": "fdp-2294",
+      "football_data_player_id": 2294,
+      "player_name": "Álex Berenguer",
+      "team_id": "fd-77",
+      "football_data_team_id": 77,
+      "team_name": "Athletic Club",
+      "position": null,
+      "nationality": "Spain",
       "value": 5
     },
     {
@@ -260,17 +271,6 @@
       "team_id": "fd-5335",
       "football_data_team_id": 5335,
       "team_name": "Real Racing Club de Santander",
-      "position": null,
-      "nationality": "Spain",
-      "value": 4
-    },
-    {
-      "player_id": "fdp-2294",
-      "football_data_player_id": 2294,
-      "player_name": "Álex Berenguer",
-      "team_id": "fd-77",
-      "football_data_team_id": 77,
-      "team_name": "Athletic Club",
       "position": null,
       "nationality": "Spain",
       "value": 4
@@ -386,6 +386,28 @@
       "value": 3
     },
     {
+      "player_id": "fdp-133276",
+      "football_data_player_id": 133276,
+      "player_name": "Jorge de Frutos",
+      "team_id": "fd-87",
+      "football_data_team_id": 87,
+      "team_name": "Rayo Vallecano de Madrid",
+      "position": null,
+      "nationality": "Spain",
+      "value": 3
+    },
+    {
+      "player_id": "fdp-213217",
+      "football_data_player_id": 213217,
+      "player_name": "Kang-in Lee",
+      "team_id": "fd-78",
+      "football_data_team_id": 78,
+      "team_name": "Club Atlético de Madrid",
+      "position": null,
+      "nationality": "South Korea",
+      "value": 3
+    },
+    {
       "player_id": "fdp-152458",
       "football_data_player_id": 152458,
       "player_name": "Martin Satriano",
@@ -403,6 +425,17 @@
       "team_id": "fd-92",
       "football_data_team_id": 92,
       "team_name": "Real Sociedad de Fútbol",
+      "position": null,
+      "nationality": "Spain",
+      "value": 3
+    },
+    {
+      "player_id": "fdp-157135",
+      "football_data_player_id": 157135,
+      "player_name": "Nico Williams",
+      "team_id": "fd-77",
+      "football_data_team_id": 77,
+      "team_name": "Athletic Club",
       "position": null,
       "nationality": "Spain",
       "value": 3
@@ -518,6 +551,17 @@
       "value": 2
     },
     {
+      "player_id": "fdp-244544",
+      "football_data_player_id": 244544,
+      "player_name": "Buba",
+      "team_id": "fd-285",
+      "football_data_team_id": 285,
+      "team_name": "Elche CF",
+      "position": null,
+      "nationality": "Spain",
+      "value": 2
+    },
+    {
       "player_id": "fdp-25",
       "football_data_player_id": 25,
       "player_name": "Canales",
@@ -628,25 +672,14 @@
       "value": 2
     },
     {
-      "player_id": "fdp-133276",
-      "football_data_player_id": 133276,
-      "player_name": "Jorge de Frutos",
-      "team_id": "fd-87",
-      "football_data_team_id": 87,
-      "team_name": "Rayo Vallecano de Madrid",
-      "position": null,
-      "nationality": "Spain",
-      "value": 2
-    },
-    {
-      "player_id": "fdp-213217",
-      "football_data_player_id": 213217,
-      "player_name": "Kang-in Lee",
+      "player_id": "fdp-98571",
+      "football_data_player_id": 98571,
+      "player_name": "Julián Álvarez",
       "team_id": "fd-78",
       "football_data_team_id": 78,
       "team_name": "Club Atlético de Madrid",
       "position": null,
-      "nationality": "South Korea",
+      "nationality": "Argentina",
       "value": 2
     },
     {
@@ -694,17 +727,6 @@
       "value": 2
     },
     {
-      "player_id": "fdp-157135",
-      "football_data_player_id": 157135,
-      "player_name": "Nico Williams",
-      "team_id": "fd-77",
-      "football_data_team_id": 77,
-      "team_name": "Athletic Club",
-      "position": null,
-      "nationality": "Spain",
-      "value": 2
-    },
-    {
       "player_id": "fdp-8412",
       "football_data_player_id": 8412,
       "player_name": "Nicolas Pépé",
@@ -724,6 +746,17 @@
       "team_name": "RC Deportivo La Coruña",
       "position": null,
       "nationality": "Cameroon",
+      "value": 2
+    },
+    {
+      "player_id": "fdp-126878",
+      "football_data_player_id": 126878,
+      "player_name": "Oihan Sancet",
+      "team_id": "fd-77",
+      "football_data_team_id": 77,
+      "team_name": "Athletic Club",
+      "position": null,
+      "nationality": "Spain",
       "value": 2
     },
     {
@@ -760,6 +793,17 @@
       "value": 2
     },
     {
+      "player_id": "fdp-226202",
+      "football_data_player_id": 226202,
+      "player_name": "Ángel Pérez",
+      "team_id": "fd-263",
+      "football_data_team_id": 263,
+      "team_name": "Deportivo Alavés",
+      "position": null,
+      "nationality": "Spain",
+      "value": 2
+    },
+    {
       "player_id": "fdp-9554",
       "football_data_player_id": 9554,
       "player_name": "Ademola Lookman",
@@ -788,17 +832,6 @@
       "team_id": "fd-5335",
       "football_data_team_id": 5335,
       "team_name": "Real Racing Club de Santander",
-      "position": null,
-      "nationality": "Spain",
-      "value": 1
-    },
-    {
-      "player_id": "fdp-244544",
-      "football_data_player_id": 244544,
-      "player_name": "Buba",
-      "team_id": "fd-285",
-      "football_data_team_id": 285,
-      "team_name": "Elche CF",
       "position": null,
       "nationality": "Spain",
       "value": 1
@@ -980,17 +1013,6 @@
       "value": 1
     },
     {
-      "player_id": "fdp-126878",
-      "football_data_player_id": 126878,
-      "player_name": "Oihan Sancet",
-      "team_id": "fd-77",
-      "football_data_team_id": 77,
-      "team_name": "Athletic Club",
-      "position": null,
-      "nationality": "Spain",
-      "value": 1
-    },
-    {
       "player_id": "fdp-244751",
       "football_data_player_id": 244751,
       "player_name": "Oso",
@@ -1046,17 +1068,6 @@
       "value": 1
     },
     {
-      "player_id": "fdp-3369",
-      "football_data_player_id": 3369,
-      "player_name": "Thomas Lemar",
-      "team_id": "fd-285",
-      "football_data_team_id": 285,
-      "team_name": "Elche CF",
-      "position": null,
-      "nationality": "Guadeloupe",
-      "value": 1
-    },
-    {
       "player_id": "fdp-131041",
       "football_data_player_id": 131041,
       "player_name": "Troy Parrott",
@@ -1087,17 +1098,6 @@
       "team_name": "Real Madrid CF",
       "position": null,
       "nationality": "Brazil",
-      "value": 1
-    },
-    {
-      "player_id": "fdp-77734",
-      "football_data_player_id": 77734,
-      "player_name": "Yangel Herrera",
-      "team_id": "fd-92",
-      "football_data_team_id": 92,
-      "team_name": "Real Sociedad de Fútbol",
-      "position": null,
-      "nationality": "Venezuela",
       "value": 1
     },
     {
@@ -1158,6 +1158,17 @@
       "value": 5
     },
     {
+      "player_id": "fdp-8474",
+      "football_data_player_id": 8474,
+      "player_name": "Mariano Díaz",
+      "team_id": "fd-263",
+      "football_data_team_id": 263,
+      "team_name": "Deportivo Alavés",
+      "position": null,
+      "nationality": "Dominican Republic",
+      "value": 5
+    },
+    {
       "player_id": "fdp-7848",
       "football_data_player_id": 7848,
       "player_name": "Anthony Gordon",
@@ -1180,14 +1191,36 @@
       "value": 4
     },
     {
-      "player_id": "fdp-8474",
-      "football_data_player_id": 8474,
-      "player_name": "Mariano Díaz",
-      "team_id": "fd-263",
-      "football_data_team_id": 263,
-      "team_name": "Deportivo Alavés",
+      "player_id": "fdp-125010",
+      "football_data_player_id": 125010,
+      "player_name": "Jude Bellingham",
+      "team_id": "fd-86",
+      "football_data_team_id": 86,
+      "team_name": "Real Madrid CF",
       "position": null,
-      "nationality": "Dominican Republic",
+      "nationality": "England",
+      "value": 4
+    },
+    {
+      "player_id": "fdp-98571",
+      "football_data_player_id": 98571,
+      "player_name": "Julián Álvarez",
+      "team_id": "fd-78",
+      "football_data_team_id": 78,
+      "team_name": "Club Atlético de Madrid",
+      "position": null,
+      "nationality": "Argentina",
+      "value": 4
+    },
+    {
+      "player_id": "fdp-213278",
+      "football_data_player_id": 213278,
+      "player_name": "Álex Baena",
+      "team_id": "fd-78",
+      "football_data_team_id": 78,
+      "team_name": "Club Atlético de Madrid",
+      "position": null,
+      "nationality": "Spain",
       "value": 4
     },
     {
@@ -1202,14 +1235,25 @@
       "value": 4
     },
     {
-      "player_id": "fdp-125010",
-      "football_data_player_id": 125010,
-      "player_name": "Jude Bellingham",
-      "team_id": "fd-86",
-      "football_data_team_id": 86,
-      "team_name": "Real Madrid CF",
+      "player_id": "fdp-226202",
+      "football_data_player_id": 226202,
+      "player_name": "Ángel Pérez",
+      "team_id": "fd-263",
+      "football_data_team_id": 263,
+      "team_name": "Deportivo Alavés",
       "position": null,
-      "nationality": "England",
+      "nationality": "Spain",
+      "value": 4
+    },
+    {
+      "player_id": "fdp-32629",
+      "football_data_player_id": 32629,
+      "player_name": "Iñaki Williams",
+      "team_id": "fd-77",
+      "football_data_team_id": 77,
+      "team_name": "Athletic Club",
+      "position": null,
+      "nationality": "Ghana",
       "value": 3
     },
     {
@@ -1257,17 +1301,6 @@
       "value": 3
     },
     {
-      "player_id": "fdp-213278",
-      "football_data_player_id": 213278,
-      "player_name": "Álex Baena",
-      "team_id": "fd-78",
-      "football_data_team_id": 78,
-      "team_name": "Club Atlético de Madrid",
-      "position": null,
-      "nationality": "Spain",
-      "value": 3
-    },
-    {
       "player_id": "fdp-16739",
       "football_data_player_id": 16739,
       "player_name": "Alejandro Grimaldo",
@@ -1312,6 +1345,17 @@
       "value": 2
     },
     {
+      "player_id": "fdp-137485",
+      "football_data_player_id": 137485,
+      "player_name": "Germán Valera",
+      "team_id": "fd-285",
+      "football_data_team_id": 285,
+      "team_name": "Elche CF",
+      "position": null,
+      "nationality": "Spain",
+      "value": 2
+    },
+    {
       "player_id": "fdp-171964",
       "football_data_player_id": 171964,
       "player_name": "Giuliano Simeone",
@@ -1342,17 +1386,6 @@
       "team_name": "Real Betis Balompié",
       "position": null,
       "nationality": "Spain",
-      "value": 2
-    },
-    {
-      "player_id": "fdp-32629",
-      "football_data_player_id": 32629,
-      "player_name": "Iñaki Williams",
-      "team_id": "fd-77",
-      "football_data_team_id": 77,
-      "team_name": "Athletic Club",
-      "position": null,
-      "nationality": "Ghana",
       "value": 2
     },
     {
@@ -1439,6 +1472,17 @@
       "team_id": "fd-92",
       "football_data_team_id": 92,
       "team_name": "Real Sociedad de Fútbol",
+      "position": null,
+      "nationality": "Spain",
+      "value": 2
+    },
+    {
+      "player_id": "fdp-157135",
+      "football_data_player_id": 157135,
+      "player_name": "Nico Williams",
+      "team_id": "fd-77",
+      "football_data_team_id": 77,
+      "team_name": "Athletic Club",
       "position": null,
       "nationality": "Spain",
       "value": 2
@@ -1595,17 +1639,6 @@
       "team_name": "Villarreal CF",
       "position": null,
       "nationality": "Georgia",
-      "value": 1
-    },
-    {
-      "player_id": "fdp-137485",
-      "football_data_player_id": 137485,
-      "player_name": "Germán Valera",
-      "team_id": "fd-285",
-      "football_data_team_id": 285,
-      "team_name": "Elche CF",
-      "position": null,
-      "nationality": "Spain",
       "value": 1
     },
     {
@@ -1675,17 +1708,6 @@
       "value": 1
     },
     {
-      "player_id": "fdp-157135",
-      "football_data_player_id": 157135,
-      "player_name": "Nico Williams",
-      "team_id": "fd-77",
-      "football_data_team_id": 77,
-      "team_name": "Athletic Club",
-      "position": null,
-      "nationality": "Spain",
-      "value": 1
-    },
-    {
       "player_id": "fdp-8412",
       "football_data_player_id": 8412,
       "player_name": "Nicolas Pépé",
@@ -1732,12 +1754,111 @@
   ],
   "appearances": [
     {
+      "player_id": "fdp-16739",
+      "football_data_player_id": 16739,
+      "player_name": "Alejandro Grimaldo",
+      "team_id": "fd-78",
+      "football_data_team_id": 78,
+      "team_name": "Club Atlético de Madrid",
+      "position": null,
+      "nationality": "Spain",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-169162",
+      "football_data_player_id": 169162,
+      "player_name": "Arda Guler",
+      "team_id": "fd-86",
+      "football_data_team_id": 86,
+      "team_name": "Real Madrid CF",
+      "position": null,
+      "nationality": "Turkey",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-33038",
+      "football_data_player_id": 33038,
+      "player_name": "Bartra",
+      "team_id": "fd-90",
+      "football_data_team_id": 90,
+      "team_name": "Real Betis Balompié",
+      "position": null,
+      "nationality": "Spain",
+      "value": 14
+    },
+    {
       "player_id": "fdp-25",
       "football_data_player_id": 25,
       "player_name": "Canales",
       "team_id": "fd-5335",
       "football_data_team_id": 5335,
       "team_name": "Real Racing Club de Santander",
+      "position": null,
+      "nationality": "Spain",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-247061",
+      "football_data_player_id": 247061,
+      "player_name": "Carlos Espí",
+      "team_id": "fd-86",
+      "football_data_team_id": 86,
+      "team_name": "Real Madrid CF",
+      "position": null,
+      "nationality": "Spain",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-264254",
+      "football_data_player_id": 264254,
+      "player_name": "Chupete",
+      "team_id": "fd-84",
+      "football_data_team_id": 84,
+      "team_name": "Málaga CF",
+      "position": null,
+      "nationality": "Spain",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-214497",
+      "football_data_player_id": 214497,
+      "player_name": "Fer Niño",
+      "team_id": "fd-285",
+      "football_data_team_id": 285,
+      "team_name": "Elche CF",
+      "position": null,
+      "nationality": "Spain",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-137485",
+      "football_data_player_id": 137485,
+      "player_name": "Germán Valera",
+      "team_id": "fd-285",
+      "football_data_team_id": 285,
+      "team_name": "Elche CF",
+      "position": null,
+      "nationality": "Spain",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-171964",
+      "football_data_player_id": 171964,
+      "player_name": "Giuliano Simeone",
+      "team_id": "fd-78",
+      "football_data_team_id": 78,
+      "team_name": "Club Atlético de Madrid",
+      "position": null,
+      "nationality": "Argentina",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-66",
+      "football_data_player_id": 66,
+      "player_name": "Isco",
+      "team_id": "fd-90",
+      "football_data_team_id": 90,
+      "team_name": "Real Betis Balompié",
       "position": null,
       "nationality": "Spain",
       "value": 14
@@ -1754,6 +1875,17 @@
       "value": 14
     },
     {
+      "player_id": "fdp-32629",
+      "football_data_player_id": 32629,
+      "player_name": "Iñaki Williams",
+      "team_id": "fd-77",
+      "football_data_team_id": 77,
+      "team_name": "Athletic Club",
+      "position": null,
+      "nationality": "Ghana",
+      "value": 14
+    },
+    {
       "player_id": "fdp-161293",
       "football_data_player_id": 161293,
       "player_name": "Jon Olasagasti",
@@ -1762,6 +1894,61 @@
       "team_name": "Levante UD",
       "position": null,
       "nationality": "Spain",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-125010",
+      "football_data_player_id": 125010,
+      "player_name": "Jude Bellingham",
+      "team_id": "fd-86",
+      "football_data_team_id": 86,
+      "team_name": "Real Madrid CF",
+      "position": null,
+      "nationality": "England",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-213217",
+      "football_data_player_id": 213217,
+      "player_name": "Kang-in Lee",
+      "team_id": "fd-78",
+      "football_data_team_id": 78,
+      "team_name": "Club Atlético de Madrid",
+      "position": null,
+      "nationality": "South Korea",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-3374",
+      "football_data_player_id": 3374,
+      "player_name": "Kylian Mbappé",
+      "team_id": "fd-86",
+      "football_data_team_id": 86,
+      "team_name": "Real Madrid CF",
+      "position": null,
+      "nationality": "France",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-8474",
+      "football_data_player_id": 8474,
+      "player_name": "Mariano Díaz",
+      "team_id": "fd-263",
+      "football_data_team_id": 263,
+      "team_name": "Deportivo Alavés",
+      "position": null,
+      "nationality": "Dominican Republic",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-46123",
+      "football_data_player_id": 46123,
+      "player_name": "Nahuel Tenaglia",
+      "team_id": "fd-263",
+      "football_data_team_id": 263,
+      "team_name": "Deportivo Alavés",
+      "position": null,
+      "nationality": "Argentina",
       "value": 14
     },
     {
@@ -1776,6 +1963,61 @@
       "value": 14
     },
     {
+      "player_id": "fdp-173617",
+      "football_data_player_id": 173617,
+      "player_name": "Pablo Ibáñez Tébar",
+      "team_id": "fd-263",
+      "football_data_team_id": 263,
+      "team_name": "Deportivo Alavés",
+      "position": null,
+      "nationality": "Spain",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-101870",
+      "football_data_player_id": 101870,
+      "player_name": "Roberto Navarro",
+      "team_id": "fd-77",
+      "football_data_team_id": 77,
+      "team_name": "Athletic Club",
+      "position": null,
+      "nationality": "Spain",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-128731",
+      "football_data_player_id": 128731,
+      "player_name": "Rodrigo Riquelme",
+      "team_id": "fd-90",
+      "football_data_team_id": 90,
+      "team_name": "Real Betis Balompié",
+      "position": null,
+      "nationality": "Spain",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-115175",
+      "football_data_player_id": 115175,
+      "player_name": "Sergio Camello",
+      "team_id": "fd-87",
+      "football_data_team_id": 87,
+      "team_name": "Rayo Vallecano de Madrid",
+      "position": null,
+      "nationality": "Spain",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-277484",
+      "football_data_player_id": 277484,
+      "player_name": "Yan Diomandé",
+      "team_id": "fd-86",
+      "football_data_team_id": 86,
+      "team_name": "Real Madrid CF",
+      "position": null,
+      "nationality": "Ivory Coast",
+      "value": 14
+    },
+    {
       "player_id": "fdp-265516",
       "football_data_player_id": 265516,
       "player_name": "Yassir Zabiri",
@@ -1787,23 +2029,45 @@
       "value": 14
     },
     {
+      "player_id": "fdp-213278",
+      "football_data_player_id": 213278,
+      "player_name": "Álex Baena",
+      "team_id": "fd-78",
+      "football_data_team_id": 78,
+      "team_name": "Club Atlético de Madrid",
+      "position": null,
+      "nationality": "Spain",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-2294",
+      "football_data_player_id": 2294,
+      "player_name": "Álex Berenguer",
+      "team_id": "fd-77",
+      "football_data_team_id": 77,
+      "team_name": "Athletic Club",
+      "position": null,
+      "nationality": "Spain",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-151439",
+      "football_data_player_id": 151439,
+      "player_name": "Aitor Paredes Casamichana",
+      "team_id": "fd-77",
+      "football_data_team_id": 77,
+      "team_name": "Athletic Club",
+      "position": null,
+      "nationality": "Spain",
+      "value": 13
+    },
+    {
       "player_id": "fdp-150533",
       "football_data_player_id": 150533,
       "player_name": "Alberto Moleiro",
       "team_id": "fd-94",
       "football_data_team_id": 94,
       "team_name": "Villarreal CF",
-      "position": null,
-      "nationality": "Spain",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-16739",
-      "football_data_player_id": 16739,
-      "player_name": "Alejandro Grimaldo",
-      "team_id": "fd-78",
-      "football_data_team_id": 78,
-      "team_name": "Club Atlético de Madrid",
       "position": null,
       "nationality": "Spain",
       "value": 13
@@ -1831,28 +2095,6 @@
       "value": 13
     },
     {
-      "player_id": "fdp-169162",
-      "football_data_player_id": 169162,
-      "player_name": "Arda Guler",
-      "team_id": "fd-86",
-      "football_data_team_id": 86,
-      "team_name": "Real Madrid CF",
-      "position": null,
-      "nationality": "Turkey",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-33038",
-      "football_data_player_id": 33038,
-      "player_name": "Bartra",
-      "team_id": "fd-90",
-      "football_data_team_id": 90,
-      "team_name": "Real Betis Balompié",
-      "position": null,
-      "nationality": "Spain",
-      "value": 13
-    },
-    {
       "player_id": "fdp-180282",
       "football_data_player_id": 180282,
       "player_name": "Brugui",
@@ -1864,12 +2106,12 @@
       "value": 13
     },
     {
-      "player_id": "fdp-247061",
-      "football_data_player_id": 247061,
-      "player_name": "Carlos Espí",
-      "team_id": "fd-86",
-      "football_data_team_id": 86,
-      "team_name": "Real Madrid CF",
+      "player_id": "fdp-189380",
+      "football_data_player_id": 189380,
+      "player_name": "Carlos Dotor",
+      "team_id": "fd-84",
+      "football_data_team_id": 84,
+      "team_name": "Málaga CF",
       "position": null,
       "nationality": "Spain",
       "value": 13
@@ -1886,34 +2128,12 @@
       "value": 13
     },
     {
-      "player_id": "fdp-264254",
-      "football_data_player_id": 264254,
-      "player_name": "Chupete",
-      "team_id": "fd-84",
-      "football_data_team_id": 84,
-      "team_name": "Málaga CF",
-      "position": null,
-      "nationality": "Spain",
-      "value": 13
-    },
-    {
       "player_id": "fdp-206721",
       "football_data_player_id": 206721,
       "player_name": "Dani Requena",
       "team_id": "fd-88",
       "football_data_team_id": 88,
       "team_name": "Levante UD",
-      "position": null,
-      "nationality": "Spain",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-214497",
-      "football_data_player_id": 214497,
-      "player_name": "Fer Niño",
-      "team_id": "fd-285",
-      "football_data_team_id": 285,
-      "team_name": "Elche CF",
       "position": null,
       "nationality": "Spain",
       "value": 13
@@ -1952,72 +2172,6 @@
       "value": 13
     },
     {
-      "player_id": "fdp-137485",
-      "football_data_player_id": 137485,
-      "player_name": "Germán Valera",
-      "team_id": "fd-285",
-      "football_data_team_id": 285,
-      "team_name": "Elche CF",
-      "position": null,
-      "nationality": "Spain",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-171964",
-      "football_data_player_id": 171964,
-      "player_name": "Giuliano Simeone",
-      "team_id": "fd-78",
-      "football_data_team_id": 78,
-      "team_name": "Club Atlético de Madrid",
-      "position": null,
-      "nationality": "Argentina",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-66",
-      "football_data_player_id": 66,
-      "player_name": "Isco",
-      "team_id": "fd-90",
-      "football_data_team_id": 90,
-      "team_name": "Real Betis Balompié",
-      "position": null,
-      "nationality": "Spain",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-32629",
-      "football_data_player_id": 32629,
-      "player_name": "Iñaki Williams",
-      "team_id": "fd-77",
-      "football_data_team_id": 77,
-      "team_name": "Athletic Club",
-      "position": null,
-      "nationality": "Ghana",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-125010",
-      "football_data_player_id": 125010,
-      "player_name": "Jude Bellingham",
-      "team_id": "fd-86",
-      "football_data_team_id": 86,
-      "team_name": "Real Madrid CF",
-      "position": null,
-      "nationality": "England",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-213217",
-      "football_data_player_id": 213217,
-      "player_name": "Kang-in Lee",
-      "team_id": "fd-78",
-      "football_data_team_id": 78,
-      "team_name": "Club Atlético de Madrid",
-      "position": null,
-      "nationality": "South Korea",
-      "value": 13
-    },
-    {
       "player_id": "fdp-82515",
       "football_data_player_id": 82515,
       "player_name": "Karim Adeyemi",
@@ -2029,17 +2183,6 @@
       "value": 13
     },
     {
-      "player_id": "fdp-3374",
-      "football_data_player_id": 3374,
-      "player_name": "Kylian Mbappé",
-      "team_id": "fd-86",
-      "football_data_team_id": 86,
-      "team_name": "Real Madrid CF",
-      "position": null,
-      "nationality": "France",
-      "value": 13
-    },
-    {
       "player_id": "fdp-202283",
       "football_data_player_id": 202283,
       "player_name": "Lamine Yamal",
@@ -2048,6 +2191,17 @@
       "team_name": "FC Barcelona",
       "position": null,
       "nationality": "Spain",
+      "value": 13
+    },
+    {
+      "player_id": "fdp-11113",
+      "football_data_player_id": 11113,
+      "player_name": "Lucas Boyé",
+      "team_id": "fd-263",
+      "football_data_team_id": 263,
+      "team_name": "Deportivo Alavés",
+      "position": null,
+      "nationality": "Argentina",
       "value": 13
     },
     {
@@ -2073,14 +2227,14 @@
       "value": 13
     },
     {
-      "player_id": "fdp-8474",
-      "football_data_player_id": 8474,
-      "player_name": "Mariano Díaz",
-      "team_id": "fd-263",
-      "football_data_team_id": 263,
-      "team_name": "Deportivo Alavés",
+      "player_id": "fdp-176745",
+      "football_data_player_id": 176745,
+      "player_name": "Marc Pubill",
+      "team_id": "fd-78",
+      "football_data_team_id": 78,
+      "team_name": "Club Atlético de Madrid",
       "position": null,
-      "nationality": "Dominican Republic",
+      "nationality": "Spain",
       "value": 13
     },
     {
@@ -2106,17 +2260,6 @@
       "value": 13
     },
     {
-      "player_id": "fdp-46123",
-      "football_data_player_id": 46123,
-      "player_name": "Nahuel Tenaglia",
-      "team_id": "fd-263",
-      "football_data_team_id": 263,
-      "team_name": "Deportivo Alavés",
-      "position": null,
-      "nationality": "Argentina",
-      "value": 13
-    },
-    {
       "player_id": "fdp-288836",
       "football_data_player_id": 288836,
       "player_name": "Nsongo Tonfack",
@@ -2136,17 +2279,6 @@
       "team_name": "Real Sociedad de Fútbol",
       "position": null,
       "nationality": "Kenya",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-173617",
-      "football_data_player_id": 173617,
-      "player_name": "Pablo Ibáñez Tébar",
-      "team_id": "fd-263",
-      "football_data_team_id": 263,
-      "team_name": "Deportivo Alavés",
-      "position": null,
-      "nationality": "Spain",
       "value": 13
     },
     {
@@ -2172,36 +2304,14 @@
       "value": 13
     },
     {
-      "player_id": "fdp-101870",
-      "football_data_player_id": 101870,
-      "player_name": "Roberto Navarro",
-      "team_id": "fd-77",
-      "football_data_team_id": 77,
-      "team_name": "Athletic Club",
-      "position": null,
-      "nationality": "Spain",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-128731",
-      "football_data_player_id": 128731,
-      "player_name": "Rodrigo Riquelme",
+      "player_id": "fdp-131041",
+      "football_data_player_id": 131041,
+      "player_name": "Troy Parrott",
       "team_id": "fd-90",
       "football_data_team_id": 90,
       "team_name": "Real Betis Balompié",
       "position": null,
-      "nationality": "Spain",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-115175",
-      "football_data_player_id": 115175,
-      "player_name": "Sergio Camello",
-      "team_id": "fd-87",
-      "football_data_team_id": 87,
-      "team_name": "Rayo Vallecano de Madrid",
-      "position": null,
-      "nationality": "Spain",
+      "nationality": "Ireland",
       "value": 13
     },
     {
@@ -2216,34 +2326,23 @@
       "value": 13
     },
     {
-      "player_id": "fdp-277484",
-      "football_data_player_id": 277484,
-      "player_name": "Yan Diomandé",
-      "team_id": "fd-86",
-      "football_data_team_id": 86,
-      "team_name": "Real Madrid CF",
-      "position": null,
-      "nationality": "Ivory Coast",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-213278",
-      "football_data_player_id": 213278,
-      "player_name": "Álex Baena",
-      "team_id": "fd-78",
-      "football_data_team_id": 78,
-      "team_name": "Club Atlético de Madrid",
+      "player_id": "fdp-32312",
+      "football_data_player_id": 32312,
+      "player_name": "Álvaro García",
+      "team_id": "fd-87",
+      "football_data_team_id": 87,
+      "team_name": "Rayo Vallecano de Madrid",
       "position": null,
       "nationality": "Spain",
       "value": 13
     },
     {
-      "player_id": "fdp-2294",
-      "football_data_player_id": 2294,
-      "player_name": "Álex Berenguer",
-      "team_id": "fd-77",
-      "football_data_team_id": 77,
-      "team_name": "Athletic Club",
+      "player_id": "fdp-226202",
+      "football_data_player_id": 226202,
+      "player_name": "Ángel Pérez",
+      "team_id": "fd-263",
+      "football_data_team_id": 263,
+      "team_name": "Deportivo Alavés",
       "position": null,
       "nationality": "Spain",
       "value": 13
@@ -2271,17 +2370,6 @@
       "value": 12
     },
     {
-      "player_id": "fdp-151439",
-      "football_data_player_id": 151439,
-      "player_name": "Aitor Paredes Casamichana",
-      "team_id": "fd-77",
-      "football_data_team_id": 77,
-      "team_name": "Athletic Club",
-      "position": null,
-      "nationality": "Spain",
-      "value": 12
-    },
-    {
       "player_id": "fdp-101182",
       "football_data_player_id": 101182,
       "player_name": "Ander Barrenetxea",
@@ -2293,12 +2381,12 @@
       "value": 12
     },
     {
-      "player_id": "fdp-189380",
-      "football_data_player_id": 189380,
-      "player_name": "Carlos Dotor",
-      "team_id": "fd-84",
-      "football_data_team_id": 84,
-      "team_name": "Málaga CF",
+      "player_id": "fdp-244544",
+      "football_data_player_id": 244544,
+      "player_name": "Buba",
+      "team_id": "fd-285",
+      "football_data_team_id": 285,
+      "team_name": "Elche CF",
       "position": null,
       "nationality": "Spain",
       "value": 12
@@ -2359,34 +2447,23 @@
       "value": 12
     },
     {
+      "player_id": "fdp-133276",
+      "football_data_player_id": 133276,
+      "player_name": "Jorge de Frutos",
+      "team_id": "fd-87",
+      "football_data_team_id": 87,
+      "team_name": "Rayo Vallecano de Madrid",
+      "position": null,
+      "nationality": "Spain",
+      "value": 12
+    },
+    {
       "player_id": "fdp-32004",
       "football_data_player_id": 32004,
       "player_name": "Kike Barja",
       "team_id": "fd-79",
       "football_data_team_id": 79,
       "team_name": "CA Osasuna",
-      "position": null,
-      "nationality": "Spain",
-      "value": 12
-    },
-    {
-      "player_id": "fdp-11113",
-      "football_data_player_id": 11113,
-      "player_name": "Lucas Boyé",
-      "team_id": "fd-263",
-      "football_data_team_id": 263,
-      "team_name": "Deportivo Alavés",
-      "position": null,
-      "nationality": "Argentina",
-      "value": 12
-    },
-    {
-      "player_id": "fdp-176745",
-      "football_data_player_id": 176745,
-      "player_name": "Marc Pubill",
-      "team_id": "fd-78",
-      "football_data_team_id": 78,
-      "team_name": "Club Atlético de Madrid",
       "position": null,
       "nationality": "Spain",
       "value": 12
@@ -2409,6 +2486,17 @@
       "team_id": "fd-92",
       "football_data_team_id": 92,
       "team_name": "Real Sociedad de Fútbol",
+      "position": null,
+      "nationality": "Spain",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-157135",
+      "football_data_player_id": 157135,
+      "player_name": "Nico Williams",
+      "team_id": "fd-77",
+      "football_data_team_id": 77,
+      "team_name": "Athletic Club",
       "position": null,
       "nationality": "Spain",
       "value": 12
@@ -2469,36 +2557,36 @@
       "value": 12
     },
     {
-      "player_id": "fdp-131041",
-      "football_data_player_id": 131041,
-      "player_name": "Troy Parrott",
+      "player_id": "fdp-175941",
+      "football_data_player_id": 175941,
+      "player_name": "Abdessamad Ezzalzouli",
       "team_id": "fd-90",
       "football_data_team_id": 90,
       "team_name": "Real Betis Balompié",
       "position": null,
-      "nationality": "Ireland",
-      "value": 12
+      "nationality": "Morocco",
+      "value": 11
     },
     {
-      "player_id": "fdp-32312",
-      "football_data_player_id": 32312,
-      "player_name": "Álvaro García",
+      "player_id": "fdp-114955",
+      "football_data_player_id": 114955,
+      "player_name": "Andrei Rațiu",
       "team_id": "fd-87",
       "football_data_team_id": 87,
       "team_name": "Rayo Vallecano de Madrid",
       "position": null,
-      "nationality": "Spain",
-      "value": 12
+      "nationality": "Romania",
+      "value": 11
     },
     {
-      "player_id": "fdp-244544",
-      "football_data_player_id": 244544,
-      "player_name": "Buba",
-      "team_id": "fd-285",
-      "football_data_team_id": 285,
-      "team_name": "Elche CF",
+      "player_id": "fdp-32415",
+      "football_data_player_id": 32415,
+      "player_name": "Cucho Hernández",
+      "team_id": "fd-90",
+      "football_data_team_id": 90,
+      "team_name": "Real Betis Balompié",
       "position": null,
-      "nationality": "Spain",
+      "nationality": "Colombia",
       "value": 11
     },
     {
@@ -2524,14 +2612,14 @@
       "value": 11
     },
     {
-      "player_id": "fdp-133276",
-      "football_data_player_id": 133276,
-      "player_name": "Jorge de Frutos",
-      "team_id": "fd-87",
-      "football_data_team_id": 87,
-      "team_name": "Rayo Vallecano de Madrid",
+      "player_id": "fdp-8924",
+      "football_data_player_id": 8924,
+      "player_name": "Jonathan David",
+      "team_id": "fd-78",
+      "football_data_team_id": 78,
+      "team_name": "Club Atlético de Madrid",
       "position": null,
-      "nationality": "Spain",
+      "nationality": "Canada",
       "value": 11
     },
     {
@@ -2541,17 +2629,6 @@
       "team_id": "fd-559",
       "football_data_team_id": 559,
       "team_name": "Sevilla FC",
-      "position": null,
-      "nationality": "Spain",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-157135",
-      "football_data_player_id": 157135,
-      "player_name": "Nico Williams",
-      "team_id": "fd-77",
-      "football_data_team_id": 77,
-      "team_name": "Athletic Club",
       "position": null,
       "nationality": "Spain",
       "value": 11
@@ -2568,17 +2645,6 @@
       "value": 11
     },
     {
-      "player_id": "fdp-77734",
-      "football_data_player_id": 77734,
-      "player_name": "Yangel Herrera",
-      "team_id": "fd-92",
-      "football_data_team_id": 92,
-      "team_name": "Real Sociedad de Fútbol",
-      "position": null,
-      "nationality": "Venezuela",
-      "value": 11
-    },
-    {
       "player_id": "fdp-220538",
       "football_data_player_id": 220538,
       "player_name": "Álex Calatrava",
@@ -2590,36 +2656,14 @@
       "value": 11
     },
     {
-      "player_id": "fdp-175941",
-      "football_data_player_id": 175941,
-      "player_name": "Abdessamad Ezzalzouli",
-      "team_id": "fd-90",
-      "football_data_team_id": 90,
-      "team_name": "Real Betis Balompié",
+      "player_id": "fdp-221308",
+      "football_data_player_id": 221308,
+      "player_name": "Adrián",
+      "team_id": "fd-84",
+      "football_data_team_id": 84,
+      "team_name": "Málaga CF",
       "position": null,
-      "nationality": "Morocco",
-      "value": 10
-    },
-    {
-      "player_id": "fdp-114955",
-      "football_data_player_id": 114955,
-      "player_name": "Andrei Rațiu",
-      "team_id": "fd-87",
-      "football_data_team_id": 87,
-      "team_name": "Rayo Vallecano de Madrid",
-      "position": null,
-      "nationality": "Romania",
-      "value": 10
-    },
-    {
-      "player_id": "fdp-32415",
-      "football_data_player_id": 32415,
-      "player_name": "Cucho Hernández",
-      "team_id": "fd-90",
-      "football_data_team_id": 90,
-      "team_name": "Real Betis Balompié",
-      "position": null,
-      "nationality": "Colombia",
+      "nationality": "Spain",
       "value": 10
     },
     {
@@ -2645,14 +2689,25 @@
       "value": 10
     },
     {
-      "player_id": "fdp-8924",
-      "football_data_player_id": 8924,
-      "player_name": "Jonathan David",
+      "player_id": "fdp-98571",
+      "football_data_player_id": 98571,
+      "player_name": "Julián Álvarez",
       "team_id": "fd-78",
       "football_data_team_id": 78,
       "team_name": "Club Atlético de Madrid",
       "position": null,
-      "nationality": "Canada",
+      "nationality": "Argentina",
+      "value": 10
+    },
+    {
+      "player_id": "fdp-159647",
+      "football_data_player_id": 159647,
+      "player_name": "Marc Aguado",
+      "team_id": "fd-285",
+      "football_data_team_id": 285,
+      "team_name": "Elche CF",
+      "position": null,
+      "nationality": "Spain",
       "value": 10
     },
     {
@@ -2667,6 +2722,17 @@
       "value": 10
     },
     {
+      "player_id": "fdp-126878",
+      "football_data_player_id": 126878,
+      "player_name": "Oihan Sancet",
+      "team_id": "fd-77",
+      "football_data_team_id": 77,
+      "team_name": "Athletic Club",
+      "position": null,
+      "nationality": "Spain",
+      "value": 10
+    },
+    {
       "player_id": "fdp-7801",
       "football_data_player_id": 7801,
       "player_name": "Pierre-Emerick Aubameyang",
@@ -2678,50 +2744,6 @@
       "value": 10
     },
     {
-      "player_id": "fdp-221308",
-      "football_data_player_id": 221308,
-      "player_name": "Adrián",
-      "team_id": "fd-84",
-      "football_data_team_id": 84,
-      "team_name": "Málaga CF",
-      "position": null,
-      "nationality": "Spain",
-      "value": 9
-    },
-    {
-      "player_id": "fdp-159647",
-      "football_data_player_id": 159647,
-      "player_name": "Marc Aguado",
-      "team_id": "fd-285",
-      "football_data_team_id": 285,
-      "team_name": "Elche CF",
-      "position": null,
-      "nationality": "Spain",
-      "value": 9
-    },
-    {
-      "player_id": "fdp-126878",
-      "football_data_player_id": 126878,
-      "player_name": "Oihan Sancet",
-      "team_id": "fd-77",
-      "football_data_team_id": 77,
-      "team_name": "Athletic Club",
-      "position": null,
-      "nationality": "Spain",
-      "value": 9
-    },
-    {
-      "player_id": "fdp-3369",
-      "football_data_player_id": 3369,
-      "player_name": "Thomas Lemar",
-      "team_id": "fd-285",
-      "football_data_team_id": 285,
-      "team_name": "Elche CF",
-      "position": null,
-      "nationality": "Guadeloupe",
-      "value": 9
-    },
-    {
       "player_id": "fdp-1556",
       "football_data_player_id": 1556,
       "player_name": "Vinicius Junior",
@@ -2730,7 +2752,7 @@
       "team_name": "Real Madrid CF",
       "position": null,
       "nationality": "Brazil",
-      "value": 9
+      "value": 10
     },
     {
       "player_id": "fdp-188897",

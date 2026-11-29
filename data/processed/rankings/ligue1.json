@@ -8,7 +8,7 @@
     "season_end": "2027-05-29",
     "current_matchday": 12,
     "source": "football-data.org",
-    "updated_at": "2026-11-28T08:25:12.606616+00:00",
+    "updated_at": "2026-11-29T07:57:23.415228+00:00",
     "state": "available",
     "message": null,
     "available_types": [
@@ -34,6 +34,17 @@
       "value": 9
     },
     {
+      "player_id": "fdp-156808",
+      "football_data_player_id": 156808,
+      "player_name": "Sepe Elye Wahi",
+      "team_id": "fd-522",
+      "football_data_team_id": 522,
+      "team_name": "OGC Nice",
+      "position": null,
+      "nationality": "Ivory Coast",
+      "value": 9
+    },
+    {
       "player_id": "fdp-8476",
       "football_data_player_id": 8476,
       "player_name": "Amine Gouiri",
@@ -54,6 +65,17 @@
       "position": null,
       "nationality": "France",
       "value": 7
+    },
+    {
+      "player_id": "fdp-151264",
+      "football_data_player_id": 151264,
+      "player_name": "Abdallah Sima",
+      "team_id": "fd-546",
+      "football_data_team_id": 546,
+      "team_name": "Racing Club de Lens",
+      "position": null,
+      "nationality": "Senegal",
+      "value": 6
     },
     {
       "player_id": "fdp-98299",
@@ -78,14 +100,14 @@
       "value": 6
     },
     {
-      "player_id": "fdp-156808",
-      "football_data_player_id": 156808,
-      "player_name": "Sepe Elye Wahi",
-      "team_id": "fd-522",
-      "football_data_team_id": 522,
-      "team_name": "OGC Nice",
+      "player_id": "fdp-124178",
+      "football_data_player_id": 124178,
+      "player_name": "Louis Mafouta",
+      "team_id": "fd-535",
+      "football_data_team_id": 535,
+      "team_name": "Le Mans FC",
       "position": null,
-      "nationality": "Ivory Coast",
+      "nationality": "Central African Republic",
       "value": 6
     },
     {
@@ -133,17 +155,6 @@
       "value": 5
     },
     {
-      "player_id": "fdp-124178",
-      "football_data_player_id": 124178,
-      "player_name": "Louis Mafouta",
-      "team_id": "fd-535",
-      "football_data_team_id": 535,
-      "team_name": "Le Mans FC",
-      "position": null,
-      "nationality": "Central African Republic",
-      "value": 5
-    },
-    {
       "player_id": "fdp-723",
       "football_data_player_id": 723,
       "player_name": "Ludovic Ajorque",
@@ -153,6 +164,17 @@
       "position": null,
       "nationality": "France",
       "value": 5
+    },
+    {
+      "player_id": "fdp-137515",
+      "football_data_player_id": 137515,
+      "player_name": "Amine El Ouazzani",
+      "team_id": "fd-532",
+      "football_data_team_id": 532,
+      "team_name": "Angers SCO",
+      "position": null,
+      "nationality": "France",
+      "value": 4
     },
     {
       "player_id": "fdp-184726",
@@ -210,6 +232,17 @@
       "value": 4
     },
     {
+      "player_id": "fdp-246066",
+      "football_data_player_id": 246066,
+      "player_name": "Senny Mayulu",
+      "team_id": "fd-524",
+      "football_data_team_id": 524,
+      "team_name": "Paris Saint-Germain FC",
+      "position": null,
+      "nationality": "France",
+      "value": 4
+    },
+    {
       "player_id": "fdp-53",
       "football_data_player_id": 53,
       "player_name": "Achraf Hakimi",
@@ -251,6 +284,28 @@
       "team_name": "ES Troyes AC",
       "position": null,
       "nationality": "France",
+      "value": 3
+    },
+    {
+      "player_id": "fdp-119460",
+      "football_data_player_id": 119460,
+      "player_name": "Ayase Ueda",
+      "team_id": "fd-521",
+      "football_data_team_id": 521,
+      "team_name": "Lille OSC",
+      "position": null,
+      "nationality": "Japan",
+      "value": 3
+    },
+    {
+      "player_id": "fdp-206744",
+      "football_data_player_id": 206744,
+      "player_name": "Conrad Harder",
+      "team_id": "fd-576",
+      "football_data_team_id": 576,
+      "team_name": "RC Strasbourg Alsace",
+      "position": null,
+      "nationality": "Denmark",
       "value": 3
     },
     {
@@ -386,17 +441,6 @@
       "value": 3
     },
     {
-      "player_id": "fdp-246066",
-      "football_data_player_id": 246066,
-      "player_name": "Senny Mayulu",
-      "team_id": "fd-524",
-      "football_data_team_id": 524,
-      "team_name": "Paris Saint-Germain FC",
-      "position": null,
-      "nationality": "France",
-      "value": 3
-    },
-    {
       "player_id": "fdp-215679",
       "football_data_player_id": 215679,
       "player_name": "Thomas Jørgensen",
@@ -416,39 +460,6 @@
       "team_name": "Stade Rennais FC 1901",
       "position": null,
       "nationality": "France",
-      "value": 2
-    },
-    {
-      "player_id": "fdp-137515",
-      "football_data_player_id": 137515,
-      "player_name": "Amine El Ouazzani",
-      "team_id": "fd-532",
-      "football_data_team_id": 532,
-      "team_name": "Angers SCO",
-      "position": null,
-      "nationality": "France",
-      "value": 2
-    },
-    {
-      "player_id": "fdp-119460",
-      "football_data_player_id": 119460,
-      "player_name": "Ayase Ueda",
-      "team_id": "fd-521",
-      "football_data_team_id": 521,
-      "team_name": "Lille OSC",
-      "position": null,
-      "nationality": "Japan",
-      "value": 2
-    },
-    {
-      "player_id": "fdp-206744",
-      "football_data_player_id": 206744,
-      "player_name": "Conrad Harder",
-      "team_id": "fd-576",
-      "football_data_team_id": 576,
-      "team_name": "RC Strasbourg Alsace",
-      "position": null,
-      "nationality": "Denmark",
       "value": 2
     },
     {
@@ -617,6 +628,28 @@
       "value": 2
     },
     {
+      "player_id": "fdp-187038",
+      "football_data_player_id": 187038,
+      "player_name": "Mouhamed Diop",
+      "team_id": "fd-531",
+      "football_data_team_id": 531,
+      "team_name": "ES Troyes AC",
+      "position": null,
+      "nationality": "Senegal",
+      "value": 2
+    },
+    {
+      "player_id": "fdp-3373",
+      "football_data_player_id": 3373,
+      "player_name": "Ousmane Dembélé",
+      "team_id": "fd-524",
+      "football_data_team_id": 524,
+      "team_name": "Paris Saint-Germain FC",
+      "position": null,
+      "nationality": "France",
+      "value": 2
+    },
+    {
       "player_id": "fdp-177248",
       "football_data_player_id": 177248,
       "player_name": "Pablo Pagis",
@@ -727,17 +760,6 @@
       "value": 2
     },
     {
-      "player_id": "fdp-151264",
-      "football_data_player_id": 151264,
-      "player_name": "Abdallah Sima",
-      "team_id": "fd-546",
-      "football_data_team_id": 546,
-      "team_name": "Racing Club de Lens",
-      "position": null,
-      "nationality": "Senegal",
-      "value": 1
-    },
-    {
       "player_id": "fdp-53397",
       "football_data_player_id": 53397,
       "player_name": "Branco van den Boomen",
@@ -826,17 +848,6 @@
       "value": 1
     },
     {
-      "player_id": "fdp-456",
-      "football_data_player_id": 456,
-      "player_name": "Habib Diallo",
-      "team_id": "fd-535",
-      "football_data_team_id": 535,
-      "team_name": "Le Mans FC",
-      "position": null,
-      "nationality": "Senegal",
-      "value": 1
-    },
-    {
       "player_id": "fdp-287857",
       "football_data_player_id": 287857,
       "player_name": "Harouna Djibirin",
@@ -878,17 +889,6 @@
       "team_name": "Paris FC",
       "position": null,
       "nationality": "Algeria",
-      "value": 1
-    },
-    {
-      "player_id": "fdp-153974",
-      "football_data_player_id": 153974,
-      "player_name": "Isak Jensen",
-      "team_id": "fd-525",
-      "football_data_team_id": 525,
-      "team_name": "FC Lorient",
-      "position": null,
-      "nationality": "Denmark",
       "value": 1
     },
     {
@@ -1133,7 +1133,7 @@
       "team_name": "Racing Club de Lens",
       "position": null,
       "nationality": "France",
-      "value": 8
+      "value": 9
     },
     {
       "player_id": "fdp-552",
@@ -1155,6 +1155,28 @@
       "team_name": "Olympique de Marseille",
       "position": null,
       "nationality": "Algeria",
+      "value": 4
+    },
+    {
+      "player_id": "fdp-245336",
+      "football_data_player_id": 245336,
+      "player_name": "Gessime Yassine",
+      "team_id": "fd-576",
+      "football_data_team_id": 576,
+      "team_name": "RC Strasbourg Alsace",
+      "position": null,
+      "nationality": "France",
+      "value": 4
+    },
+    {
+      "player_id": "fdp-1023",
+      "football_data_player_id": 1023,
+      "player_name": "Jonathan Clauss",
+      "team_id": "fd-522",
+      "football_data_team_id": 522,
+      "team_name": "OGC Nice",
+      "position": null,
+      "nationality": "France",
       "value": 4
     },
     {
@@ -1180,28 +1202,6 @@
       "value": 3
     },
     {
-      "player_id": "fdp-245336",
-      "football_data_player_id": 245336,
-      "player_name": "Gessime Yassine",
-      "team_id": "fd-576",
-      "football_data_team_id": 576,
-      "team_name": "RC Strasbourg Alsace",
-      "position": null,
-      "nationality": "France",
-      "value": 3
-    },
-    {
-      "player_id": "fdp-1023",
-      "football_data_player_id": 1023,
-      "player_name": "Jonathan Clauss",
-      "team_id": "fd-522",
-      "football_data_team_id": 522,
-      "team_name": "OGC Nice",
-      "position": null,
-      "nationality": "France",
-      "value": 3
-    },
-    {
       "player_id": "fdp-175942",
       "football_data_player_id": 175942,
       "player_name": "Kamory Doumbia",
@@ -1210,6 +1210,28 @@
       "team_name": "Stade Brestois 29",
       "position": null,
       "nationality": "Mali",
+      "value": 3
+    },
+    {
+      "player_id": "fdp-180827",
+      "football_data_player_id": 180827,
+      "player_name": "Mohammed Amoura",
+      "team_id": "fd-522",
+      "football_data_team_id": 522,
+      "team_name": "OGC Nice",
+      "position": null,
+      "nationality": "Algeria",
+      "value": 3
+    },
+    {
+      "player_id": "fdp-3373",
+      "football_data_player_id": 3373,
+      "player_name": "Ousmane Dembélé",
+      "team_id": "fd-524",
+      "football_data_team_id": 524,
+      "team_name": "Paris Saint-Germain FC",
+      "position": null,
+      "nationality": "France",
       "value": 3
     },
     {
@@ -1279,6 +1301,17 @@
       "value": 2
     },
     {
+      "player_id": "fdp-53397",
+      "football_data_player_id": 53397,
+      "player_name": "Branco van den Boomen",
+      "team_id": "fd-532",
+      "football_data_team_id": 532,
+      "team_name": "Angers SCO",
+      "position": null,
+      "nationality": "Netherlands",
+      "value": 2
+    },
+    {
       "player_id": "fdp-4289",
       "football_data_player_id": 4289,
       "player_name": "Daniel Namaso",
@@ -1312,14 +1345,14 @@
       "value": 2
     },
     {
-      "player_id": "fdp-180827",
-      "football_data_player_id": 180827,
-      "player_name": "Mohammed Amoura",
-      "team_id": "fd-522",
-      "football_data_team_id": 522,
-      "team_name": "OGC Nice",
+      "player_id": "fdp-189574",
+      "football_data_player_id": 189574,
+      "player_name": "Mika Godts",
+      "team_id": "fd-524",
+      "football_data_team_id": 524,
+      "team_name": "Paris Saint-Germain FC",
       "position": null,
-      "nationality": "Algeria",
+      "nationality": "Belgium",
       "value": 2
     },
     {
@@ -1408,17 +1441,6 @@
       "team_name": "ES Troyes AC",
       "position": null,
       "nationality": "France",
-      "value": 1
-    },
-    {
-      "player_id": "fdp-53397",
-      "football_data_player_id": 53397,
-      "player_name": "Branco van den Boomen",
-      "team_id": "fd-532",
-      "football_data_team_id": 532,
-      "team_name": "Angers SCO",
-      "position": null,
-      "nationality": "Netherlands",
       "value": 1
     },
     {
@@ -1642,14 +1664,25 @@
       "value": 1
     },
     {
-      "player_id": "fdp-189574",
-      "football_data_player_id": 189574,
-      "player_name": "Mika Godts",
-      "team_id": "fd-524",
-      "football_data_team_id": 524,
-      "team_name": "Paris Saint-Germain FC",
+      "player_id": "fdp-8717",
+      "football_data_player_id": 8717,
+      "player_name": "Matthieu Udol",
+      "team_id": "fd-546",
+      "football_data_team_id": 546,
+      "team_name": "Racing Club de Lens",
       "position": null,
-      "nationality": "Belgium",
+      "nationality": "France",
+      "value": 1
+    },
+    {
+      "player_id": "fdp-187038",
+      "football_data_player_id": 187038,
+      "player_name": "Mouhamed Diop",
+      "team_id": "fd-531",
+      "football_data_team_id": 531,
+      "team_name": "ES Troyes AC",
+      "position": null,
+      "nationality": "Senegal",
       "value": 1
     },
     {
@@ -1672,6 +1705,28 @@
       "team_name": "Le Havre AC",
       "position": null,
       "nationality": "France",
+      "value": 1
+    },
+    {
+      "player_id": "fdp-206809",
+      "football_data_player_id": 206809,
+      "player_name": "Samuel Amo-Ameyaw",
+      "team_id": "fd-576",
+      "football_data_team_id": 576,
+      "team_name": "RC Strasbourg Alsace",
+      "position": null,
+      "nationality": "England",
+      "value": 1
+    },
+    {
+      "player_id": "fdp-129098",
+      "football_data_player_id": 129098,
+      "player_name": "Saud Abdulhamid",
+      "team_id": "fd-546",
+      "football_data_team_id": 546,
+      "team_name": "Racing Club de Lens",
+      "position": null,
+      "nationality": "Saudi Arabia",
       "value": 1
     },
     {
@@ -1710,6 +1765,105 @@
   ],
   "appearances": [
     {
+      "player_id": "fdp-134600",
+      "football_data_player_id": 134600,
+      "player_name": "Antoine Mille",
+      "team_id": "fd-531",
+      "football_data_team_id": 531,
+      "team_name": "ES Troyes AC",
+      "position": null,
+      "nationality": "France",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-53397",
+      "football_data_player_id": 53397,
+      "player_name": "Branco van den Boomen",
+      "team_id": "fd-532",
+      "football_data_team_id": 532,
+      "team_name": "Angers SCO",
+      "position": null,
+      "nationality": "Netherlands",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-532",
+      "football_data_player_id": 532,
+      "player_name": "Carlens Arcus",
+      "team_id": "fd-532",
+      "football_data_team_id": 532,
+      "team_name": "Angers SCO",
+      "position": null,
+      "nationality": "Haiti",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-82197",
+      "football_data_player_id": 82197,
+      "player_name": "Dame Guèye",
+      "team_id": "fd-535",
+      "football_data_team_id": 535,
+      "team_name": "Le Mans FC",
+      "position": null,
+      "nationality": "Senegal",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-262361",
+      "football_data_player_id": 262361,
+      "player_name": "Diogo Lobão",
+      "team_id": "fd-576",
+      "football_data_team_id": 576,
+      "team_name": "RC Strasbourg Alsace",
+      "position": null,
+      "nationality": "Portugal",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-33154",
+      "football_data_player_id": 33154,
+      "player_name": "Ferrán Torres",
+      "team_id": "fd-524",
+      "football_data_team_id": 524,
+      "team_name": "Paris Saint-Germain FC",
+      "position": null,
+      "nationality": "Spain",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-3370",
+      "football_data_player_id": 3370,
+      "player_name": "Florian Thauvin",
+      "team_id": "fd-546",
+      "football_data_team_id": 546,
+      "team_name": "Racing Club de Lens",
+      "position": null,
+      "nationality": "France",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-245336",
+      "football_data_player_id": 245336,
+      "player_name": "Gessime Yassine",
+      "team_id": "fd-576",
+      "football_data_team_id": 576,
+      "team_name": "RC Strasbourg Alsace",
+      "position": null,
+      "nationality": "France",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-213221",
+      "football_data_player_id": 213221,
+      "player_name": "Hákon Haraldsson",
+      "team_id": "fd-521",
+      "football_data_team_id": 521,
+      "team_name": "Lille OSC",
+      "position": null,
+      "nationality": "Iceland",
+      "value": 12
+    },
+    {
       "player_id": "fdp-108520",
       "football_data_player_id": 108520,
       "player_name": "Ilan Kebbal",
@@ -1721,6 +1875,50 @@
       "value": 12
     },
     {
+      "player_id": "fdp-295761",
+      "football_data_player_id": 295761,
+      "player_name": "Jacobo Ortega",
+      "team_id": "fd-576",
+      "football_data_team_id": 576,
+      "team_name": "RC Strasbourg Alsace",
+      "position": null,
+      "nationality": "Spain",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-8437",
+      "football_data_player_id": 8437,
+      "player_name": "Jean-Victor Makengo",
+      "team_id": "fd-525",
+      "football_data_team_id": 525,
+      "team_name": "FC Lorient",
+      "position": null,
+      "nationality": "France",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-1023",
+      "football_data_player_id": 1023,
+      "player_name": "Jonathan Clauss",
+      "team_id": "fd-522",
+      "football_data_team_id": 522,
+      "team_name": "OGC Nice",
+      "position": null,
+      "nationality": "France",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-4072",
+      "football_data_player_id": 4072,
+      "player_name": "Josh Maja",
+      "team_id": "fd-533",
+      "football_data_team_id": 533,
+      "team_name": "Le Havre AC",
+      "position": null,
+      "nationality": "Nigeria",
+      "value": 12
+    },
+    {
       "player_id": "fdp-552",
       "football_data_player_id": 552,
       "player_name": "Lassine Sinayoko",
@@ -1729,6 +1927,39 @@
       "team_name": "Paris FC",
       "position": null,
       "nationality": "Mali",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-124178",
+      "football_data_player_id": 124178,
+      "player_name": "Louis Mafouta",
+      "team_id": "fd-535",
+      "football_data_team_id": 535,
+      "team_name": "Le Mans FC",
+      "position": null,
+      "nationality": "Central African Republic",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-176335",
+      "football_data_player_id": 176335,
+      "player_name": "Lucas Calodat",
+      "team_id": "fd-535",
+      "football_data_team_id": 535,
+      "team_name": "Le Mans FC",
+      "position": null,
+      "nationality": "France",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-178696",
+      "football_data_player_id": 178696,
+      "player_name": "Lucas Maronnier",
+      "team_id": "fd-531",
+      "football_data_team_id": 531,
+      "team_name": "ES Troyes AC",
+      "position": null,
+      "nationality": "France",
       "value": 12
     },
     {
@@ -1754,6 +1985,50 @@
       "value": 12
     },
     {
+      "player_id": "fdp-215579",
+      "football_data_player_id": 215579,
+      "player_name": "Mbwana Samatta",
+      "team_id": "fd-533",
+      "football_data_team_id": 533,
+      "team_name": "Le Havre AC",
+      "position": null,
+      "nationality": "Tanzania",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-189574",
+      "football_data_player_id": 189574,
+      "player_name": "Mika Godts",
+      "team_id": "fd-524",
+      "football_data_team_id": 524,
+      "team_name": "Paris Saint-Germain FC",
+      "position": null,
+      "nationality": "Belgium",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-187038",
+      "football_data_player_id": 187038,
+      "player_name": "Mouhamed Diop",
+      "team_id": "fd-531",
+      "football_data_team_id": 531,
+      "team_name": "ES Troyes AC",
+      "position": null,
+      "nationality": "Senegal",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-3371",
+      "football_data_player_id": 3371,
+      "player_name": "Olivier Giroud",
+      "team_id": "fd-521",
+      "football_data_team_id": 521,
+      "team_name": "Lille OSC",
+      "position": null,
+      "nationality": "France",
+      "value": 12
+    },
+    {
       "player_id": "fdp-177248",
       "football_data_player_id": 177248,
       "player_name": "Pablo Pagis",
@@ -1773,6 +2048,61 @@
       "team_name": "Stade Brestois 29",
       "position": null,
       "nationality": "Senegal",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-278087",
+      "football_data_player_id": 278087,
+      "player_name": "Prosper Peter",
+      "team_id": "fd-532",
+      "football_data_team_id": 532,
+      "team_name": "Angers SCO",
+      "position": null,
+      "nationality": "Nigeria",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-276430",
+      "football_data_player_id": 276430,
+      "player_name": "Rayan Fofana",
+      "team_id": "fd-533",
+      "football_data_team_id": 533,
+      "team_name": "Le Havre AC",
+      "position": null,
+      "nationality": "France",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-851",
+      "football_data_player_id": 851,
+      "player_name": "Renaud Ripart",
+      "team_id": "fd-531",
+      "football_data_team_id": 531,
+      "team_name": "ES Troyes AC",
+      "position": null,
+      "nationality": "France",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-76723",
+      "football_data_player_id": 76723,
+      "player_name": "Sofiane Diop",
+      "team_id": "fd-522",
+      "football_data_team_id": 522,
+      "team_name": "OGC Nice",
+      "position": null,
+      "nationality": "France",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-178722",
+      "football_data_player_id": 178722,
+      "player_name": "Vitinha",
+      "team_id": "fd-524",
+      "football_data_team_id": 524,
+      "team_name": "Paris Saint-Germain FC",
+      "position": null,
+      "nationality": "Portugal",
       "value": 12
     },
     {
@@ -1809,39 +2139,6 @@
       "value": 11
     },
     {
-      "player_id": "fdp-134600",
-      "football_data_player_id": 134600,
-      "player_name": "Antoine Mille",
-      "team_id": "fd-531",
-      "football_data_team_id": 531,
-      "team_name": "ES Troyes AC",
-      "position": null,
-      "nationality": "France",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-53397",
-      "football_data_player_id": 53397,
-      "player_name": "Branco van den Boomen",
-      "team_id": "fd-532",
-      "football_data_team_id": 532,
-      "team_name": "Angers SCO",
-      "position": null,
-      "nationality": "Netherlands",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-532",
-      "football_data_player_id": 532,
-      "player_name": "Carlens Arcus",
-      "team_id": "fd-532",
-      "football_data_team_id": 532,
-      "team_name": "Angers SCO",
-      "position": null,
-      "nationality": "Haiti",
-      "value": 11
-    },
-    {
       "player_id": "fdp-299684",
       "football_data_player_id": 299684,
       "player_name": "Christ Tapé",
@@ -1864,17 +2161,6 @@
       "value": 11
     },
     {
-      "player_id": "fdp-82197",
-      "football_data_player_id": 82197,
-      "player_name": "Dame Guèye",
-      "team_id": "fd-535",
-      "football_data_team_id": 535,
-      "team_name": "Le Mans FC",
-      "position": null,
-      "nationality": "Senegal",
-      "value": 11
-    },
-    {
       "player_id": "fdp-177522",
       "football_data_player_id": 177522,
       "player_name": "Desire Doue",
@@ -1886,14 +2172,14 @@
       "value": 11
     },
     {
-      "player_id": "fdp-262361",
-      "football_data_player_id": 262361,
-      "player_name": "Diogo Lobão",
-      "team_id": "fd-576",
-      "football_data_team_id": 576,
-      "team_name": "RC Strasbourg Alsace",
+      "player_id": "fdp-151295",
+      "football_data_player_id": 151295,
+      "player_name": "Dilane Bakwa",
+      "team_id": "fd-521",
+      "football_data_team_id": 521,
+      "team_name": "Lille OSC",
       "position": null,
-      "nationality": "Portugal",
+      "nationality": "France",
       "value": 11
     },
     {
@@ -1908,6 +2194,17 @@
       "value": 11
     },
     {
+      "player_id": "fdp-218468",
+      "football_data_player_id": 218468,
+      "player_name": "Ethan Mbappé",
+      "team_id": "fd-521",
+      "football_data_team_id": 521,
+      "team_name": "Lille OSC",
+      "position": null,
+      "nationality": "France",
+      "value": 11
+    },
+    {
       "player_id": "fdp-75196",
       "football_data_player_id": 75196,
       "player_name": "Felix Bacher",
@@ -1916,28 +2213,6 @@
       "team_name": "Olympique Lyonnais",
       "position": null,
       "nationality": "Austria",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-33154",
-      "football_data_player_id": 33154,
-      "player_name": "Ferrán Torres",
-      "team_id": "fd-524",
-      "football_data_team_id": 524,
-      "team_name": "Paris Saint-Germain FC",
-      "position": null,
-      "nationality": "Spain",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-3370",
-      "football_data_player_id": 3370,
-      "player_name": "Florian Thauvin",
-      "team_id": "fd-546",
-      "football_data_team_id": 546,
-      "team_name": "Racing Club de Lens",
-      "position": null,
-      "nationality": "France",
       "value": 11
     },
     {
@@ -1952,14 +2227,25 @@
       "value": 11
     },
     {
-      "player_id": "fdp-245336",
-      "football_data_player_id": 245336,
-      "player_name": "Gessime Yassine",
+      "player_id": "fdp-136733",
+      "football_data_player_id": 136733,
+      "player_name": "Gio Reyna",
       "team_id": "fd-576",
       "football_data_team_id": 576,
       "team_name": "RC Strasbourg Alsace",
       "position": null,
-      "nationality": "France",
+      "nationality": "USA",
+      "value": 11
+    },
+    {
+      "player_id": "fdp-287857",
+      "football_data_player_id": 287857,
+      "player_name": "Harouna Djibirin",
+      "team_id": "fd-532",
+      "football_data_team_id": 532,
+      "team_name": "Angers SCO",
+      "position": null,
+      "nationality": "Cameroon",
       "value": 11
     },
     {
@@ -1974,17 +2260,6 @@
       "value": 11
     },
     {
-      "player_id": "fdp-213221",
-      "football_data_player_id": 213221,
-      "player_name": "Hákon Haraldsson",
-      "team_id": "fd-521",
-      "football_data_team_id": 521,
-      "team_name": "Lille OSC",
-      "position": null,
-      "nationality": "Iceland",
-      "value": 11
-    },
-    {
       "player_id": "fdp-119703",
       "football_data_player_id": 119703,
       "player_name": "Igor Paixão",
@@ -1996,6 +2271,17 @@
       "value": 11
     },
     {
+      "player_id": "fdp-143573",
+      "football_data_player_id": 143573,
+      "player_name": "Illia Zabarnyi",
+      "team_id": "fd-524",
+      "football_data_team_id": 524,
+      "team_name": "Paris Saint-Germain FC",
+      "position": null,
+      "nationality": "Ukraine",
+      "value": 11
+    },
+    {
       "player_id": "fdp-182406",
       "football_data_player_id": 182406,
       "player_name": "Jacen Russell-Rowe",
@@ -2004,50 +2290,6 @@
       "team_name": "Toulouse FC",
       "position": null,
       "nationality": "Canada",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-295761",
-      "football_data_player_id": 295761,
-      "player_name": "Jacobo Ortega",
-      "team_id": "fd-576",
-      "football_data_team_id": 576,
-      "team_name": "RC Strasbourg Alsace",
-      "position": null,
-      "nationality": "Spain",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-8437",
-      "football_data_player_id": 8437,
-      "player_name": "Jean-Victor Makengo",
-      "team_id": "fd-525",
-      "football_data_team_id": 525,
-      "team_name": "FC Lorient",
-      "position": null,
-      "nationality": "France",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-1023",
-      "football_data_player_id": 1023,
-      "player_name": "Jonathan Clauss",
-      "team_id": "fd-522",
-      "football_data_team_id": 522,
-      "team_name": "OGC Nice",
-      "position": null,
-      "nationality": "France",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-4072",
-      "football_data_player_id": 4072,
-      "player_name": "Josh Maja",
-      "team_id": "fd-533",
-      "football_data_team_id": 533,
-      "team_name": "Le Havre AC",
-      "position": null,
-      "nationality": "Nigeria",
       "value": 11
     },
     {
@@ -2073,39 +2315,6 @@
       "value": 11
     },
     {
-      "player_id": "fdp-124178",
-      "football_data_player_id": 124178,
-      "player_name": "Louis Mafouta",
-      "team_id": "fd-535",
-      "football_data_team_id": 535,
-      "team_name": "Le Mans FC",
-      "position": null,
-      "nationality": "Central African Republic",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-176335",
-      "football_data_player_id": 176335,
-      "player_name": "Lucas Calodat",
-      "team_id": "fd-535",
-      "football_data_team_id": 535,
-      "team_name": "Le Mans FC",
-      "position": null,
-      "nationality": "France",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-178696",
-      "football_data_player_id": 178696,
-      "player_name": "Lucas Maronnier",
-      "team_id": "fd-531",
-      "football_data_team_id": 531,
-      "team_name": "ES Troyes AC",
-      "position": null,
-      "nationality": "France",
-      "value": 11
-    },
-    {
       "player_id": "fdp-43707",
       "football_data_player_id": 43707,
       "player_name": "Mama Baldé",
@@ -2117,25 +2326,25 @@
       "value": 11
     },
     {
-      "player_id": "fdp-215579",
-      "football_data_player_id": 215579,
-      "player_name": "Mbwana Samatta",
-      "team_id": "fd-533",
-      "football_data_team_id": 533,
-      "team_name": "Le Havre AC",
+      "player_id": "fdp-290088",
+      "football_data_player_id": 290088,
+      "player_name": "Mamadou Koné",
+      "team_id": "fd-525",
+      "football_data_team_id": 525,
+      "team_name": "FC Lorient",
       "position": null,
-      "nationality": "Tanzania",
+      "nationality": "Ivory Coast",
       "value": 11
     },
     {
-      "player_id": "fdp-189574",
-      "football_data_player_id": 189574,
-      "player_name": "Mika Godts",
-      "team_id": "fd-524",
-      "football_data_team_id": 524,
-      "team_name": "Paris Saint-Germain FC",
+      "player_id": "fdp-8717",
+      "football_data_player_id": 8717,
+      "player_name": "Matthieu Udol",
+      "team_id": "fd-546",
+      "football_data_team_id": 546,
+      "team_name": "Racing Club de Lens",
       "position": null,
-      "nationality": "Belgium",
+      "nationality": "France",
       "value": 11
     },
     {
@@ -2150,50 +2359,6 @@
       "value": 11
     },
     {
-      "player_id": "fdp-3371",
-      "football_data_player_id": 3371,
-      "player_name": "Olivier Giroud",
-      "team_id": "fd-521",
-      "football_data_team_id": 521,
-      "team_name": "Lille OSC",
-      "position": null,
-      "nationality": "France",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-278087",
-      "football_data_player_id": 278087,
-      "player_name": "Prosper Peter",
-      "team_id": "fd-532",
-      "football_data_team_id": 532,
-      "team_name": "Angers SCO",
-      "position": null,
-      "nationality": "Nigeria",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-276430",
-      "football_data_player_id": 276430,
-      "player_name": "Rayan Fofana",
-      "team_id": "fd-533",
-      "football_data_team_id": 533,
-      "team_name": "Le Havre AC",
-      "position": null,
-      "nationality": "France",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-851",
-      "football_data_player_id": 851,
-      "player_name": "Renaud Ripart",
-      "team_id": "fd-531",
-      "football_data_team_id": 531,
-      "team_name": "ES Troyes AC",
-      "position": null,
-      "nationality": "France",
-      "value": 11
-    },
-    {
       "player_id": "fdp-8762",
       "football_data_player_id": 8762,
       "player_name": "Romain Faivre",
@@ -2202,6 +2367,17 @@
       "team_name": "AJ Auxerre",
       "position": null,
       "nationality": "France",
+      "value": 11
+    },
+    {
+      "player_id": "fdp-206809",
+      "football_data_player_id": 206809,
+      "player_name": "Samuel Amo-Ameyaw",
+      "team_id": "fd-576",
+      "football_data_team_id": 576,
+      "team_name": "RC Strasbourg Alsace",
+      "position": null,
+      "nationality": "England",
       "value": 11
     },
     {
@@ -2216,14 +2392,14 @@
       "value": 11
     },
     {
-      "player_id": "fdp-76723",
-      "football_data_player_id": 76723,
-      "player_name": "Sofiane Diop",
+      "player_id": "fdp-156808",
+      "football_data_player_id": 156808,
+      "player_name": "Sepe Elye Wahi",
       "team_id": "fd-522",
       "football_data_team_id": 522,
       "team_name": "OGC Nice",
       "position": null,
-      "nationality": "France",
+      "nationality": "Ivory Coast",
       "value": 11
     },
     {
@@ -2249,17 +2425,6 @@
       "value": 11
     },
     {
-      "player_id": "fdp-178722",
-      "football_data_player_id": 178722,
-      "player_name": "Vitinha",
-      "team_id": "fd-524",
-      "football_data_team_id": 524,
-      "team_name": "Paris Saint-Germain FC",
-      "position": null,
-      "nationality": "Portugal",
-      "value": 11
-    },
-    {
       "player_id": "fdp-256424",
       "football_data_player_id": 256424,
       "player_name": "Zachary Athekame",
@@ -2269,6 +2434,39 @@
       "position": null,
       "nationality": "Switzerland",
       "value": 11
+    },
+    {
+      "player_id": "fdp-53",
+      "football_data_player_id": 53,
+      "player_name": "Achraf Hakimi",
+      "team_id": "fd-524",
+      "football_data_team_id": 524,
+      "team_name": "Paris Saint-Germain FC",
+      "position": null,
+      "nationality": "Morocco",
+      "value": 10
+    },
+    {
+      "player_id": "fdp-137515",
+      "football_data_player_id": 137515,
+      "player_name": "Amine El Ouazzani",
+      "team_id": "fd-532",
+      "football_data_team_id": 532,
+      "team_name": "Angers SCO",
+      "position": null,
+      "nationality": "France",
+      "value": 10
+    },
+    {
+      "player_id": "fdp-206744",
+      "football_data_player_id": 206744,
+      "player_name": "Conrad Harder",
+      "team_id": "fd-576",
+      "football_data_team_id": 576,
+      "team_name": "RC Strasbourg Alsace",
+      "position": null,
+      "nationality": "Denmark",
+      "value": 10
     },
     {
       "player_id": "fdp-4289",
@@ -2282,58 +2480,25 @@
       "value": 10
     },
     {
-      "player_id": "fdp-151295",
-      "football_data_player_id": 151295,
-      "player_name": "Dilane Bakwa",
-      "team_id": "fd-521",
-      "football_data_team_id": 521,
-      "team_name": "Lille OSC",
+      "player_id": "fdp-183643",
+      "football_data_player_id": 183643,
+      "player_name": "Franjo Ivanovic",
+      "team_id": "fd-546",
+      "football_data_team_id": 546,
+      "team_name": "Racing Club de Lens",
+      "position": null,
+      "nationality": "Austria",
+      "value": 10
+    },
+    {
+      "player_id": "fdp-134582",
+      "football_data_player_id": 134582,
+      "player_name": "Jérémy Le Douaron",
+      "team_id": "fd-531",
+      "football_data_team_id": 531,
+      "team_name": "ES Troyes AC",
       "position": null,
       "nationality": "France",
-      "value": 10
-    },
-    {
-      "player_id": "fdp-218468",
-      "football_data_player_id": 218468,
-      "player_name": "Ethan Mbappé",
-      "team_id": "fd-521",
-      "football_data_team_id": 521,
-      "team_name": "Lille OSC",
-      "position": null,
-      "nationality": "France",
-      "value": 10
-    },
-    {
-      "player_id": "fdp-136733",
-      "football_data_player_id": 136733,
-      "player_name": "Gio Reyna",
-      "team_id": "fd-576",
-      "football_data_team_id": 576,
-      "team_name": "RC Strasbourg Alsace",
-      "position": null,
-      "nationality": "USA",
-      "value": 10
-    },
-    {
-      "player_id": "fdp-287857",
-      "football_data_player_id": 287857,
-      "player_name": "Harouna Djibirin",
-      "team_id": "fd-532",
-      "football_data_team_id": 532,
-      "team_name": "Angers SCO",
-      "position": null,
-      "nationality": "Cameroon",
-      "value": 10
-    },
-    {
-      "player_id": "fdp-143573",
-      "football_data_player_id": 143573,
-      "player_name": "Illia Zabarnyi",
-      "team_id": "fd-524",
-      "football_data_team_id": 524,
-      "team_name": "Paris Saint-Germain FC",
-      "position": null,
-      "nationality": "Ukraine",
       "value": 10
     },
     {
@@ -2359,25 +2524,14 @@
       "value": 10
     },
     {
-      "player_id": "fdp-290088",
-      "football_data_player_id": 290088,
-      "player_name": "Mamadou Koné",
-      "team_id": "fd-525",
-      "football_data_team_id": 525,
-      "team_name": "FC Lorient",
+      "player_id": "fdp-180827",
+      "football_data_player_id": 180827,
+      "player_name": "Mohammed Amoura",
+      "team_id": "fd-522",
+      "football_data_team_id": 522,
+      "team_name": "OGC Nice",
       "position": null,
-      "nationality": "Ivory Coast",
-      "value": 10
-    },
-    {
-      "player_id": "fdp-8717",
-      "football_data_player_id": 8717,
-      "player_name": "Matthieu Udol",
-      "team_id": "fd-546",
-      "football_data_team_id": 546,
-      "team_name": "Racing Club de Lens",
-      "position": null,
-      "nationality": "France",
+      "nationality": "Algeria",
       "value": 10
     },
     {
@@ -2390,50 +2544,6 @@
       "position": null,
       "nationality": "Poland",
       "value": 10
-    },
-    {
-      "player_id": "fdp-206809",
-      "football_data_player_id": 206809,
-      "player_name": "Samuel Amo-Ameyaw",
-      "team_id": "fd-576",
-      "football_data_team_id": 576,
-      "team_name": "RC Strasbourg Alsace",
-      "position": null,
-      "nationality": "England",
-      "value": 10
-    },
-    {
-      "player_id": "fdp-156808",
-      "football_data_player_id": 156808,
-      "player_name": "Sepe Elye Wahi",
-      "team_id": "fd-522",
-      "football_data_team_id": 522,
-      "team_name": "OGC Nice",
-      "position": null,
-      "nationality": "Ivory Coast",
-      "value": 10
-    },
-    {
-      "player_id": "fdp-53",
-      "football_data_player_id": 53,
-      "player_name": "Achraf Hakimi",
-      "team_id": "fd-524",
-      "football_data_team_id": 524,
-      "team_name": "Paris Saint-Germain FC",
-      "position": null,
-      "nationality": "Morocco",
-      "value": 9
-    },
-    {
-      "player_id": "fdp-137515",
-      "football_data_player_id": 137515,
-      "player_name": "Amine El Ouazzani",
-      "team_id": "fd-532",
-      "football_data_team_id": 532,
-      "team_name": "Angers SCO",
-      "position": null,
-      "nationality": "France",
-      "value": 9
     },
     {
       "player_id": "fdp-98299",
@@ -2469,17 +2579,6 @@
       "value": 9
     },
     {
-      "player_id": "fdp-206744",
-      "football_data_player_id": 206744,
-      "player_name": "Conrad Harder",
-      "team_id": "fd-576",
-      "football_data_team_id": 576,
-      "team_name": "RC Strasbourg Alsace",
-      "position": null,
-      "nationality": "Denmark",
-      "value": 9
-    },
-    {
       "player_id": "fdp-165314",
       "football_data_player_id": 165314,
       "player_name": "Dario Essugo",
@@ -2502,47 +2601,14 @@
       "value": 9
     },
     {
-      "player_id": "fdp-183643",
-      "football_data_player_id": 183643,
-      "player_name": "Franjo Ivanovic",
-      "team_id": "fd-546",
-      "football_data_team_id": 546,
-      "team_name": "Racing Club de Lens",
-      "position": null,
-      "nationality": "Austria",
-      "value": 9
-    },
-    {
-      "player_id": "fdp-153974",
-      "football_data_player_id": 153974,
-      "player_name": "Isak Jensen",
+      "player_id": "fdp-170398",
+      "football_data_player_id": 170398,
+      "player_name": "Ibrahima Baldé",
       "team_id": "fd-525",
       "football_data_team_id": 525,
       "team_name": "FC Lorient",
       "position": null,
-      "nationality": "Denmark",
-      "value": 9
-    },
-    {
-      "player_id": "fdp-134582",
-      "football_data_player_id": 134582,
-      "player_name": "Jérémy Le Douaron",
-      "team_id": "fd-531",
-      "football_data_team_id": 531,
-      "team_name": "ES Troyes AC",
-      "position": null,
       "nationality": "France",
-      "value": 9
-    },
-    {
-      "player_id": "fdp-180827",
-      "football_data_player_id": 180827,
-      "player_name": "Mohammed Amoura",
-      "team_id": "fd-522",
-      "football_data_team_id": 522,
-      "team_name": "OGC Nice",
-      "position": null,
-      "nationality": "Algeria",
       "value": 9
     },
     {
@@ -2601,14 +2667,14 @@
       "value": 8
     },
     {
-      "player_id": "fdp-170398",
-      "football_data_player_id": 170398,
-      "player_name": "Ibrahima Baldé",
-      "team_id": "fd-525",
-      "football_data_team_id": 525,
-      "team_name": "FC Lorient",
+      "player_id": "fdp-3225",
+      "football_data_player_id": 3225,
+      "player_name": "Marquinhos",
+      "team_id": "fd-524",
+      "football_data_team_id": 524,
+      "team_name": "Paris Saint-Germain FC",
       "position": null,
-      "nationality": "France",
+      "nationality": "Brazil",
       "value": 8
     },
     {
@@ -2623,6 +2689,17 @@
       "value": 8
     },
     {
+      "player_id": "fdp-157596",
+      "football_data_player_id": 157596,
+      "player_name": "Noah Mbamba",
+      "team_id": "fd-525",
+      "football_data_team_id": 525,
+      "team_name": "FC Lorient",
+      "position": null,
+      "nationality": "Belgium",
+      "value": 8
+    },
+    {
       "player_id": "fdp-8093",
       "football_data_player_id": 8093,
       "player_name": "Pierre Emile Højbjerg",
@@ -2634,36 +2711,58 @@
       "value": 8
     },
     {
-      "player_id": "fdp-456",
-      "football_data_player_id": 456,
-      "player_name": "Habib Diallo",
-      "team_id": "fd-535",
-      "football_data_team_id": 535,
-      "team_name": "Le Mans FC",
+      "player_id": "fdp-129098",
+      "football_data_player_id": 129098,
+      "player_name": "Saud Abdulhamid",
+      "team_id": "fd-546",
+      "football_data_team_id": 546,
+      "team_name": "Racing Club de Lens",
+      "position": null,
+      "nationality": "Saudi Arabia",
+      "value": 8
+    },
+    {
+      "player_id": "fdp-246066",
+      "football_data_player_id": 246066,
+      "player_name": "Senny Mayulu",
+      "team_id": "fd-524",
+      "football_data_team_id": 524,
+      "team_name": "Paris Saint-Germain FC",
+      "position": null,
+      "nationality": "France",
+      "value": 8
+    },
+    {
+      "player_id": "fdp-151264",
+      "football_data_player_id": 151264,
+      "player_name": "Abdallah Sima",
+      "team_id": "fd-546",
+      "football_data_team_id": 546,
+      "team_name": "Racing Club de Lens",
       "position": null,
       "nationality": "Senegal",
       "value": 7
     },
     {
-      "player_id": "fdp-3225",
-      "football_data_player_id": 3225,
-      "player_name": "Marquinhos",
+      "player_id": "fdp-3373",
+      "football_data_player_id": 3373,
+      "player_name": "Ousmane Dembélé",
       "team_id": "fd-524",
       "football_data_team_id": 524,
       "team_name": "Paris Saint-Germain FC",
       "position": null,
-      "nationality": "Brazil",
+      "nationality": "France",
       "value": 7
     },
     {
-      "player_id": "fdp-157596",
-      "football_data_player_id": 157596,
-      "player_name": "Noah Mbamba",
-      "team_id": "fd-525",
-      "football_data_team_id": 525,
-      "team_name": "FC Lorient",
+      "player_id": "fdp-188468",
+      "football_data_player_id": 188468,
+      "player_name": "Pierre Ganiou",
+      "team_id": "fd-546",
+      "football_data_team_id": 546,
+      "team_name": "Racing Club de Lens",
       "position": null,
-      "nationality": "Belgium",
+      "nationality": "France",
       "value": 7
     },
     {
@@ -2678,36 +2777,14 @@
       "value": 7
     },
     {
-      "player_id": "fdp-129098",
-      "football_data_player_id": 129098,
-      "player_name": "Saud Abdulhamid",
-      "team_id": "fd-546",
-      "football_data_team_id": 546,
-      "team_name": "Racing Club de Lens",
+      "player_id": "fdp-119460",
+      "football_data_player_id": 119460,
+      "player_name": "Ayase Ueda",
+      "team_id": "fd-521",
+      "football_data_team_id": 521,
+      "team_name": "Lille OSC",
       "position": null,
-      "nationality": "Saudi Arabia",
-      "value": 7
-    },
-    {
-      "player_id": "fdp-246066",
-      "football_data_player_id": 246066,
-      "player_name": "Senny Mayulu",
-      "team_id": "fd-524",
-      "football_data_team_id": 524,
-      "team_name": "Paris Saint-Germain FC",
-      "position": null,
-      "nationality": "France",
-      "value": 7
-    },
-    {
-      "player_id": "fdp-151264",
-      "football_data_player_id": 151264,
-      "player_name": "Abdallah Sima",
-      "team_id": "fd-546",
-      "football_data_team_id": 546,
-      "team_name": "Racing Club de Lens",
-      "position": null,
-      "nationality": "Senegal",
+      "nationality": "Japan",
       "value": 6
     },
     {
@@ -2719,17 +2796,6 @@
       "team_name": "Olympique Lyonnais",
       "position": null,
       "nationality": "Belgium",
-      "value": 6
-    },
-    {
-      "player_id": "fdp-188468",
-      "football_data_player_id": 188468,
-      "player_name": "Pierre Ganiou",
-      "team_id": "fd-546",
-      "football_data_team_id": 546,
-      "team_name": "Racing Club de Lens",
-      "position": null,
-      "nationality": "France",
       "value": 6
     },
     {
@@ -2755,17 +2821,6 @@
       "value": 5
     },
     {
-      "player_id": "fdp-119460",
-      "football_data_player_id": 119460,
-      "player_name": "Ayase Ueda",
-      "team_id": "fd-521",
-      "football_data_team_id": 521,
-      "team_name": "Lille OSC",
-      "position": null,
-      "nationality": "Japan",
-      "value": 5
-    },
-    {
       "player_id": "fdp-221295",
       "football_data_player_id": 221295,
       "player_name": "Stanis Idumbo-Muzambo",
@@ -2785,7 +2840,7 @@
       "team_name": "Le Mans FC",
       "position": null,
       "nationality": "France",
-      "value": 3
+      "value": 4
     },
     {
       "player_id": "fdp-187065",
