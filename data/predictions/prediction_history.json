@@ -31,6 +31,68 @@
     "recorded_at": "2026-11-27T09:02:43.135275+00:00"
   },
   {
+    "id": "558503",
+    "league_id": "seriea",
+    "league_name": "Serie A",
+    "kickoff": "2026-12-07T19:45:00Z",
+    "home_team": {
+      "id": "fd-99",
+      "api_id": 99,
+      "name": "ACF Fiorentina",
+      "short": "FIO",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-104",
+      "api_id": 104,
+      "name": "Cagliari Calcio",
+      "short": "CAG",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "home_win_probability": 9.1,
+    "draw_probability": 49.6,
+    "away_win_probability": 41.3,
+    "predicted_result": "Draw",
+    "confidence": "Low",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_uncalibrated_v2",
+    "recorded_at": "2026-12-02T22:02:32.574874+00:00"
+  },
+  {
+    "id": "558506",
+    "league_id": "seriea",
+    "league_name": "Serie A",
+    "kickoff": "2026-12-07T17:30:00Z",
+    "home_team": {
+      "id": "fd-454",
+      "api_id": 454,
+      "name": "Venezia FC",
+      "short": "VEN",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-471",
+      "api_id": 471,
+      "name": "US Sassuolo Calcio",
+      "short": "SAS",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "home_win_probability": 25.4,
+    "draw_probability": 55.5,
+    "away_win_probability": 19.0,
+    "predicted_result": "Draw",
+    "confidence": "High",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_uncalibrated_v2",
+    "recorded_at": "2026-12-02T22:02:32.574872+00:00"
+  },
+  {
     "id": "559607",
     "league_id": "ligue1",
     "league_name": "Ligue 1",
@@ -60,6 +122,68 @@
     "history_source": "initial_prediction",
     "model_version": "lightgbm_no_odds_uncalibrated_v2",
     "recorded_at": "2026-12-01T16:37:32.216498+00:00"
+  },
+  {
+    "id": "558505",
+    "league_id": "seriea",
+    "league_name": "Serie A",
+    "kickoff": "2026-12-06T19:45:00Z",
+    "home_team": {
+      "id": "fd-98",
+      "api_id": 98,
+      "name": "AC Milan",
+      "short": "MIL",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-112",
+      "api_id": 112,
+      "name": "Parma Calcio 1913",
+      "short": "PAR",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "home_win_probability": 19.8,
+    "draw_probability": 59.2,
+    "away_win_probability": 21.0,
+    "predicted_result": "Draw",
+    "confidence": "High",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_uncalibrated_v2",
+    "recorded_at": "2026-12-02T22:02:32.574868+00:00"
+  },
+  {
+    "id": "558500",
+    "league_id": "seriea",
+    "league_name": "Serie A",
+    "kickoff": "2026-12-06T17:00:00Z",
+    "home_team": {
+      "id": "fd-109",
+      "api_id": 109,
+      "name": "Juventus FC",
+      "short": "JUV",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-115",
+      "api_id": 115,
+      "name": "Udinese Calcio",
+      "short": "UDI",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "home_win_probability": 53.5,
+    "draw_probability": 15.4,
+    "away_win_probability": 31.1,
+    "predicted_result": "Home Win",
+    "confidence": "High",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_uncalibrated_v2",
+    "recorded_at": "2026-12-02T22:02:32.574864+00:00"
   },
   {
     "id": "565880",
@@ -186,6 +310,68 @@
     "recorded_at": "2026-12-01T16:37:32.216489+00:00"
   },
   {
+    "id": "558504",
+    "league_id": "seriea",
+    "league_name": "Serie A",
+    "kickoff": "2026-12-06T14:00:00Z",
+    "home_team": {
+      "id": "fd-110",
+      "api_id": 110,
+      "name": "SS Lazio",
+      "short": "LAZ",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-102",
+      "api_id": 102,
+      "name": "Atalanta BC",
+      "short": "ATA",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "home_win_probability": 25.1,
+    "draw_probability": 30.0,
+    "away_win_probability": 44.9,
+    "predicted_result": "Away Win",
+    "confidence": "Medium",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_uncalibrated_v2",
+    "recorded_at": "2026-12-02T22:02:32.574861+00:00"
+  },
+  {
+    "id": "558499",
+    "league_id": "seriea",
+    "league_name": "Serie A",
+    "kickoff": "2026-12-06T11:30:00Z",
+    "home_team": {
+      "id": "fd-107",
+      "api_id": 107,
+      "name": "Genoa CFC",
+      "short": "GEN",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-586",
+      "api_id": 586,
+      "name": "Torino FC",
+      "short": "TOR",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "home_win_probability": 30.4,
+    "draw_probability": 20.9,
+    "away_win_probability": 48.7,
+    "predicted_result": "Away Win",
+    "confidence": "Medium",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_uncalibrated_v2",
+    "recorded_at": "2026-12-02T22:02:32.574858+00:00"
+  },
+  {
     "id": "559604",
     "league_id": "ligue1",
     "league_name": "Ligue 1",
@@ -310,6 +496,37 @@
     "recorded_at": "2026-12-01T16:37:32.216486+00:00"
   },
   {
+    "id": "558508",
+    "league_id": "seriea",
+    "league_name": "Serie A",
+    "kickoff": "2026-12-05T19:45:00Z",
+    "home_team": {
+      "id": "fd-113",
+      "api_id": 113,
+      "name": "SSC Napoli",
+      "short": "NAP",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-5890",
+      "api_id": 5890,
+      "name": "US Lecce",
+      "short": "USL",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "home_win_probability": 64.9,
+    "draw_probability": 20.0,
+    "away_win_probability": 15.1,
+    "predicted_result": "Home Win",
+    "confidence": "High",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_uncalibrated_v2",
+    "recorded_at": "2026-12-02T22:02:32.574855+00:00"
+  },
+  {
     "id": "565878",
     "league_id": "bundesliga",
     "league_name": "Bundesliga",
@@ -339,6 +556,37 @@
     "history_source": "initial_prediction",
     "model_version": "lightgbm_no_odds_uncalibrated_v2",
     "recorded_at": "2026-12-01T16:37:32.216445+00:00"
+  },
+  {
+    "id": "558501",
+    "league_id": "seriea",
+    "league_name": "Serie A",
+    "kickoff": "2026-12-05T17:00:00Z",
+    "home_team": {
+      "id": "fd-470",
+      "api_id": 470,
+      "name": "Frosinone Calcio",
+      "short": "FRO",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-108",
+      "api_id": 108,
+      "name": "FC Internazionale Milano",
+      "short": "INT",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "home_win_probability": 30.6,
+    "draw_probability": 32.2,
+    "away_win_probability": 37.2,
+    "predicted_result": "Away Win",
+    "confidence": "Low",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_uncalibrated_v2",
+    "recorded_at": "2026-12-02T22:02:32.574853+00:00"
   },
   {
     "id": "559606",
@@ -527,6 +775,37 @@
     "recorded_at": "2026-12-01T16:37:32.216440+00:00"
   },
   {
+    "id": "558507",
+    "league_id": "seriea",
+    "league_name": "Serie A",
+    "kickoff": "2026-12-05T14:00:00Z",
+    "home_team": {
+      "id": "fd-5911",
+      "api_id": 5911,
+      "name": "AC Monza",
+      "short": "MON",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-7397",
+      "api_id": 7397,
+      "name": "Como 1907",
+      "short": "COM",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "home_win_probability": 6.8,
+    "draw_probability": 47.6,
+    "away_win_probability": 45.6,
+    "predicted_result": "Draw",
+    "confidence": "Low",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_uncalibrated_v2",
+    "recorded_at": "2026-12-02T22:02:32.574849+00:00"
+  },
+  {
     "id": "559609",
     "league_id": "ligue1",
     "league_name": "Ligue 1",
@@ -556,6 +835,37 @@
     "history_source": "initial_prediction",
     "model_version": "lightgbm_no_odds_uncalibrated_v2",
     "recorded_at": "2026-12-01T16:37:32.216427+00:00"
+  },
+  {
+    "id": "558502",
+    "league_id": "seriea",
+    "league_name": "Serie A",
+    "kickoff": "2026-12-04T19:45:00Z",
+    "home_team": {
+      "id": "fd-103",
+      "api_id": 103,
+      "name": "Bologna FC 1909",
+      "short": "BOL",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-100",
+      "api_id": 100,
+      "name": "AS Roma",
+      "short": "ROM",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "home_win_probability": 17.7,
+    "draw_probability": 37.0,
+    "away_win_probability": 45.3,
+    "predicted_result": "Away Win",
+    "confidence": "Low",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_uncalibrated_v2",
+    "recorded_at": "2026-12-02T22:02:32.574831+00:00"
   },
   {
     "id": "565882",

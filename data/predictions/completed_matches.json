@@ -1,5 +1,71 @@
 [
   {
+    "id": "564855",
+    "league_id": "laliga",
+    "league_name": "La Liga",
+    "kickoff": "2026-12-02T18:00:00Z",
+    "home_team": {
+      "id": "fd-92",
+      "api_id": 92,
+      "name": "Real Sociedad de Fútbol",
+      "short": "RSO"
+    },
+    "away_team": {
+      "id": "fd-86",
+      "api_id": 86,
+      "name": "Real Madrid CF",
+      "short": "RMA"
+    },
+    "home_score": 0,
+    "away_score": 4,
+    "actual_result": "Away Win",
+    "prediction_status": "missing",
+    "prediction_available": false,
+    "predicted_result": null,
+    "home_win_probability": null,
+    "draw_probability": null,
+    "away_win_probability": null,
+    "is_correct": null,
+    "confidence": null,
+    "data_quality": null,
+    "model_version": null
+  },
+  {
+    "id": "560668",
+    "league_id": "pl",
+    "league_name": "Premier League",
+    "kickoff": "2026-12-01T20:00:00Z",
+    "home_team": {
+      "id": "fd-1076",
+      "api_id": 1076,
+      "name": "Coventry City FC",
+      "short": "COV",
+      "league_id": "pl",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-349",
+      "api_id": 349,
+      "name": "Ipswich Town FC",
+      "short": "IPS",
+      "league_id": "pl",
+      "color": "#334155"
+    },
+    "home_score": 2,
+    "away_score": 0,
+    "actual_result": "Home Win",
+    "prediction_status": "recorded",
+    "prediction_available": true,
+    "predicted_result": "Draw",
+    "home_win_probability": 37.2,
+    "draw_probability": 55.8,
+    "away_win_probability": 7.0,
+    "is_correct": false,
+    "confidence": "Medium",
+    "data_quality": "full_history",
+    "model_version": "lightgbm_no_odds_uncalibrated_v2"
+  },
+  {
     "id": "564763",
     "league_id": "laliga",
     "league_name": "La Liga",
