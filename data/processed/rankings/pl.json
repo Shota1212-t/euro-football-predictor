@@ -8,7 +8,7 @@
     "season_end": "2027-05-30",
     "current_matchday": 13,
     "source": "football-data.org",
-    "updated_at": "2026-12-02T22:01:45.849284+00:00",
+    "updated_at": "2026-12-04T01:28:11.148421+00:00",
     "state": "available",
     "message": null,
     "available_types": [
@@ -229,6 +229,17 @@
       "team_name": "Brighton & Hove Albion FC",
       "position": null,
       "nationality": "Germany",
+      "value": 4
+    },
+    {
+      "player_id": "fdp-138036",
+      "football_data_player_id": 138036,
+      "player_name": "Rodrigo Muniz",
+      "team_id": "fd-63",
+      "football_data_team_id": 63,
+      "team_name": "Fulham FC",
+      "position": null,
+      "nationality": "Brazil",
       "value": 4
     },
     {
@@ -482,17 +493,6 @@
       "team_name": "Chelsea FC",
       "position": null,
       "nationality": "Portugal",
-      "value": 3
-    },
-    {
-      "player_id": "fdp-138036",
-      "football_data_player_id": 138036,
-      "player_name": "Rodrigo Muniz",
-      "team_id": "fd-63",
-      "football_data_team_id": 63,
-      "team_name": "Fulham FC",
-      "position": null,
-      "nationality": "Brazil",
       "value": 3
     },
     {
@@ -1521,6 +1521,17 @@
       "value": 1
     },
     {
+      "player_id": "fdp-151119",
+      "football_data_player_id": 151119,
+      "player_name": "Fabio Carvalho",
+      "team_id": "fd-402",
+      "football_data_team_id": 402,
+      "team_name": "Brentford FC",
+      "position": null,
+      "nationality": "Portugal",
+      "value": 1
+    },
+    {
       "player_id": "fdp-4158",
       "football_data_player_id": 4158,
       "player_name": "Jack Clarke",
@@ -1831,6 +1842,17 @@
       "value": 13
     },
     {
+      "player_id": "fdp-290848",
+      "football_data_player_id": 290848,
+      "player_name": "César Palacios",
+      "team_id": "fd-63",
+      "football_data_team_id": 63,
+      "team_name": "Fulham FC",
+      "position": null,
+      "nationality": "Spain",
+      "value": 13
+    },
+    {
       "player_id": "fdp-77641",
       "football_data_player_id": 77641,
       "player_name": "Dan Ndoye",
@@ -1870,6 +1892,17 @@
       "team_id": "fd-341",
       "football_data_team_id": 341,
       "team_name": "Leeds United FC",
+      "position": null,
+      "nationality": "England",
+      "value": 13
+    },
+    {
+      "player_id": "fdp-7878",
+      "football_data_player_id": 7878,
+      "player_name": "Dominic Solanke",
+      "team_id": "fd-73",
+      "football_data_team_id": 73,
+      "team_name": "Tottenham Hotspur FC",
       "position": null,
       "nationality": "England",
       "value": 13
@@ -1930,6 +1963,17 @@
       "value": 13
     },
     {
+      "player_id": "fdp-217658",
+      "football_data_player_id": 217658,
+      "player_name": "Gonzalo García",
+      "team_id": "fd-63",
+      "football_data_team_id": 63,
+      "team_name": "Fulham FC",
+      "position": null,
+      "nationality": "Spain",
+      "value": 13
+    },
+    {
       "player_id": "fdp-8076",
       "football_data_player_id": 8076,
       "player_name": "Harvey Barnes",
@@ -1963,6 +2007,17 @@
       "value": 13
     },
     {
+      "player_id": "fdp-98566",
+      "football_data_player_id": 98566,
+      "player_name": "Jan Paul van Hecke",
+      "team_id": "fd-73",
+      "football_data_team_id": 73,
+      "team_name": "Tottenham Hotspur FC",
+      "position": null,
+      "nationality": "Netherlands",
+      "value": 13
+    },
+    {
       "player_id": "fdp-7798",
       "football_data_player_id": 7798,
       "player_name": "Joe Willock",
@@ -1982,6 +2037,17 @@
       "team_name": "Aston Villa FC",
       "position": null,
       "nationality": "Scotland",
+      "value": 13
+    },
+    {
+      "player_id": "fdp-246418",
+      "football_data_player_id": 246418,
+      "player_name": "Joshua King",
+      "team_id": "fd-63",
+      "football_data_team_id": 63,
+      "team_name": "Fulham FC",
+      "position": null,
+      "nationality": "England",
       "value": 13
     },
     {
@@ -2205,6 +2271,17 @@
       "value": 13
     },
     {
+      "player_id": "fdp-138036",
+      "football_data_player_id": 138036,
+      "player_name": "Rodrigo Muniz",
+      "team_id": "fd-63",
+      "football_data_team_id": 63,
+      "team_name": "Fulham FC",
+      "position": null,
+      "nationality": "Brazil",
+      "value": 13
+    },
+    {
       "player_id": "fdp-172738",
       "football_data_player_id": 172738,
       "player_name": "Romeo Lavia",
@@ -2359,28 +2436,6 @@
       "value": 12
     },
     {
-      "player_id": "fdp-290848",
-      "football_data_player_id": 290848,
-      "player_name": "César Palacios",
-      "team_id": "fd-63",
-      "football_data_team_id": 63,
-      "team_name": "Fulham FC",
-      "position": null,
-      "nationality": "Spain",
-      "value": 12
-    },
-    {
-      "player_id": "fdp-7878",
-      "football_data_player_id": 7878,
-      "player_name": "Dominic Solanke",
-      "team_id": "fd-73",
-      "football_data_team_id": 73,
-      "team_name": "Tottenham Hotspur FC",
-      "position": null,
-      "nationality": "England",
-      "value": 12
-    },
-    {
       "player_id": "fdp-102603",
       "football_data_player_id": 102603,
       "player_name": "Enzo Fernández",
@@ -2403,45 +2458,12 @@
       "value": 12
     },
     {
-      "player_id": "fdp-217658",
-      "football_data_player_id": 217658,
-      "player_name": "Gonzalo García",
-      "team_id": "fd-63",
-      "football_data_team_id": 63,
-      "team_name": "Fulham FC",
-      "position": null,
-      "nationality": "Spain",
-      "value": 12
-    },
-    {
-      "player_id": "fdp-98566",
-      "football_data_player_id": 98566,
-      "player_name": "Jan Paul van Hecke",
-      "team_id": "fd-73",
-      "football_data_team_id": 73,
-      "team_name": "Tottenham Hotspur FC",
-      "position": null,
-      "nationality": "Netherlands",
-      "value": 12
-    },
-    {
       "player_id": "fdp-4184",
       "football_data_player_id": 4184,
       "player_name": "Jayden Bogle",
       "team_id": "fd-341",
       "football_data_team_id": 341,
       "team_name": "Leeds United FC",
-      "position": null,
-      "nationality": "England",
-      "value": 12
-    },
-    {
-      "player_id": "fdp-246418",
-      "football_data_player_id": 246418,
-      "player_name": "Joshua King",
-      "team_id": "fd-63",
-      "football_data_team_id": 63,
-      "team_name": "Fulham FC",
       "position": null,
       "nationality": "England",
       "value": 12
@@ -2510,17 +2532,6 @@
       "team_name": "Manchester City FC",
       "position": null,
       "nationality": "France",
-      "value": 12
-    },
-    {
-      "player_id": "fdp-138036",
-      "football_data_player_id": 138036,
-      "player_name": "Rodrigo Muniz",
-      "team_id": "fd-63",
-      "football_data_team_id": 63,
-      "team_name": "Fulham FC",
-      "position": null,
-      "nationality": "Brazil",
       "value": 12
     },
     {
