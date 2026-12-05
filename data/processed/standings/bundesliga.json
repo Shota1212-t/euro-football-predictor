@@ -5,10 +5,24 @@
   "note": null,
   "total": [
     {
+      "team_id": "fd-5",
+      "api_id": 5,
+      "team_name": "FC Bayern München",
+      "position": 1,
+      "played": 12,
+      "win": 7,
+      "draw": 5,
+      "loss": 0,
+      "goals_for": 31,
+      "goals_against": 10,
+      "points": 26,
+      "recent_form": ""
+    },
+    {
       "team_id": "fd-4",
       "api_id": 4,
       "team_name": "Borussia Dortmund",
-      "position": 1,
+      "position": 2,
       "played": 11,
       "win": 7,
       "draw": 3,
@@ -16,20 +30,6 @@
       "goals_for": 18,
       "goals_against": 9,
       "points": 24,
-      "recent_form": ""
-    },
-    {
-      "team_id": "fd-5",
-      "api_id": 5,
-      "team_name": "FC Bayern München",
-      "position": 2,
-      "played": 11,
-      "win": 6,
-      "draw": 5,
-      "loss": 0,
-      "goals_for": 30,
-      "goals_against": 10,
-      "points": 23,
       "recent_form": ""
     },
     {
@@ -149,12 +149,12 @@
       "api_id": 29,
       "team_name": "SC Paderborn 07",
       "position": 11,
-      "played": 11,
+      "played": 12,
       "win": 3,
       "draw": 4,
-      "loss": 4,
+      "loss": 5,
       "goals_for": 16,
-      "goals_against": 16,
+      "goals_against": 17,
       "points": 13,
       "recent_form": ""
     },

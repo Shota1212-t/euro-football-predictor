@@ -8,7 +8,7 @@
     "season_end": "2027-05-30",
     "current_matchday": 14,
     "source": "football-data.org",
-    "updated_at": "2026-12-04T01:28:26.626450+00:00",
+    "updated_at": "2026-12-05T08:24:11.398504+00:00",
     "state": "available",
     "message": null,
     "available_types": [
@@ -496,6 +496,17 @@
       "value": 3
     },
     {
+      "player_id": "fdp-99013",
+      "football_data_player_id": 99013,
+      "player_name": "Tommaso Pobega",
+      "team_id": "fd-103",
+      "football_data_team_id": 103,
+      "team_name": "Bologna FC 1909",
+      "position": null,
+      "nationality": "Italy",
+      "value": 3
+    },
+    {
       "player_id": "fdp-120722",
       "football_data_player_id": 120722,
       "player_name": "Tomáš Bobček",
@@ -966,17 +977,6 @@
       "team_name": "US Lecce",
       "position": null,
       "nationality": "Portugal",
-      "value": 2
-    },
-    {
-      "player_id": "fdp-99013",
-      "football_data_player_id": 99013,
-      "player_name": "Tommaso Pobega",
-      "team_id": "fd-103",
-      "football_data_team_id": 103,
-      "team_name": "Bologna FC 1909",
-      "position": null,
-      "nationality": "Italy",
       "value": 2
     },
     {
@@ -1732,6 +1732,94 @@
   ],
   "appearances": [
     {
+      "player_id": "fdp-290391",
+      "football_data_player_id": 290391,
+      "player_name": "Emanuele Lulli",
+      "team_id": "fd-100",
+      "football_data_team_id": 100,
+      "team_name": "AS Roma",
+      "position": null,
+      "nationality": "Italy",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-2040",
+      "football_data_player_id": 2040,
+      "player_name": "Federico Bernardeschi",
+      "team_id": "fd-103",
+      "football_data_team_id": 103,
+      "team_name": "Bologna FC 1909",
+      "position": null,
+      "nationality": "Italy",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-32703",
+      "football_data_player_id": 32703,
+      "player_name": "Mario Hermoso",
+      "team_id": "fd-100",
+      "football_data_team_id": 100,
+      "team_name": "AS Roma",
+      "position": null,
+      "nationality": "Spain",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-171121",
+      "football_data_player_id": 171121,
+      "player_name": "Matias Soule",
+      "team_id": "fd-100",
+      "football_data_team_id": 100,
+      "team_name": "AS Roma",
+      "position": null,
+      "nationality": "Argentina",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-192382",
+      "football_data_player_id": 192382,
+      "player_name": "Niccolo Pisilli",
+      "team_id": "fd-100",
+      "football_data_team_id": 100,
+      "team_name": "AS Roma",
+      "position": null,
+      "nationality": "Italy",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-261273",
+      "football_data_player_id": 261273,
+      "player_name": "Rodrigo Mora",
+      "team_id": "fd-100",
+      "football_data_team_id": 100,
+      "team_name": "AS Roma",
+      "position": null,
+      "nationality": "Portugal",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-170891",
+      "football_data_player_id": 170891,
+      "player_name": "Santiago Castro",
+      "team_id": "fd-100",
+      "football_data_team_id": 100,
+      "team_name": "AS Roma",
+      "position": null,
+      "nationality": "Argentina",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-99013",
+      "football_data_player_id": 99013,
+      "player_name": "Tommaso Pobega",
+      "team_id": "fd-103",
+      "football_data_team_id": 103,
+      "team_name": "Bologna FC 1909",
+      "position": null,
+      "nationality": "Italy",
+      "value": 14
+    },
+    {
       "player_id": "fdp-82132",
       "football_data_player_id": 82132,
       "player_name": "Akor Adams",
@@ -1897,25 +1985,14 @@
       "value": 13
     },
     {
-      "player_id": "fdp-290391",
-      "football_data_player_id": 290391,
-      "player_name": "Emanuele Lulli",
+      "player_id": "fdp-7457",
+      "football_data_player_id": 7457,
+      "player_name": "Donyell Malen",
       "team_id": "fd-100",
       "football_data_team_id": 100,
       "team_name": "AS Roma",
       "position": null,
-      "nationality": "Italy",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-2040",
-      "football_data_player_id": 2040,
-      "player_name": "Federico Bernardeschi",
-      "team_id": "fd-103",
-      "football_data_team_id": 103,
-      "team_name": "Bologna FC 1909",
-      "position": null,
-      "nationality": "Italy",
+      "nationality": "Netherlands",
       "value": 13
     },
     {
@@ -2062,6 +2139,17 @@
       "value": 13
     },
     {
+      "player_id": "fdp-82020",
+      "football_data_player_id": 82020,
+      "player_name": "Leonardo Balerdi",
+      "team_id": "fd-100",
+      "football_data_team_id": 100,
+      "team_name": "AS Roma",
+      "position": null,
+      "nationality": "Argentina",
+      "value": 13
+    },
+    {
       "player_id": "fdp-124620",
       "football_data_player_id": 124620,
       "player_name": "Lucas Da Cunha",
@@ -2081,17 +2169,6 @@
       "team_name": "FC Internazionale Milano",
       "position": null,
       "nationality": "France",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-32703",
-      "football_data_player_id": 32703,
-      "player_name": "Mario Hermoso",
-      "team_id": "fd-100",
-      "football_data_team_id": 100,
-      "team_name": "AS Roma",
-      "position": null,
-      "nationality": "Spain",
       "value": 13
     },
     {
@@ -2117,17 +2194,6 @@
       "value": 13
     },
     {
-      "player_id": "fdp-171121",
-      "football_data_player_id": 171121,
-      "player_name": "Matias Soule",
-      "team_id": "fd-100",
-      "football_data_team_id": 100,
-      "team_name": "AS Roma",
-      "position": null,
-      "nationality": "Argentina",
-      "value": 13
-    },
-    {
       "player_id": "fdp-2193",
       "football_data_player_id": 2193,
       "player_name": "Matteo Politano",
@@ -2147,17 +2213,6 @@
       "team_name": "Genoa CFC",
       "position": null,
       "nationality": "Iceland",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-192382",
-      "football_data_player_id": 192382,
-      "player_name": "Niccolo Pisilli",
-      "team_id": "fd-100",
-      "football_data_team_id": 100,
-      "team_name": "AS Roma",
-      "position": null,
-      "nationality": "Italy",
       "value": 13
     },
     {
@@ -2238,17 +2293,6 @@
       "value": 13
     },
     {
-      "player_id": "fdp-261273",
-      "football_data_player_id": 261273,
-      "player_name": "Rodrigo Mora",
-      "team_id": "fd-100",
-      "football_data_team_id": 100,
-      "team_name": "AS Roma",
-      "position": null,
-      "nationality": "Portugal",
-      "value": 13
-    },
-    {
       "player_id": "fdp-16346",
       "football_data_player_id": 16346,
       "player_name": "Romano Schmid",
@@ -2268,17 +2312,6 @@
       "team_name": "Torino FC",
       "position": null,
       "nationality": "Croatia",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-170891",
-      "football_data_player_id": 170891,
-      "player_name": "Santiago Castro",
-      "team_id": "fd-100",
-      "football_data_team_id": 100,
-      "team_name": "AS Roma",
-      "position": null,
-      "nationality": "Argentina",
       "value": 13
     },
     {
@@ -2315,17 +2348,6 @@
       "value": 13
     },
     {
-      "player_id": "fdp-99013",
-      "football_data_player_id": 99013,
-      "player_name": "Tommaso Pobega",
-      "team_id": "fd-103",
-      "football_data_team_id": 103,
-      "team_name": "Bologna FC 1909",
-      "position": null,
-      "nationality": "Italy",
-      "value": 13
-    },
-    {
       "player_id": "fdp-193",
       "football_data_player_id": 193,
       "player_name": "Yann Aurel Bisseck",
@@ -2357,17 +2379,6 @@
       "position": null,
       "nationality": "Brazil",
       "value": 13
-    },
-    {
-      "player_id": "fdp-7457",
-      "football_data_player_id": 7457,
-      "player_name": "Donyell Malen",
-      "team_id": "fd-100",
-      "football_data_team_id": 100,
-      "team_name": "AS Roma",
-      "position": null,
-      "nationality": "Netherlands",
-      "value": 12
     },
     {
       "player_id": "fdp-8990",
@@ -2444,17 +2455,6 @@
       "team_name": "US Sassuolo Calcio",
       "position": null,
       "nationality": "Norway",
-      "value": 12
-    },
-    {
-      "player_id": "fdp-82020",
-      "football_data_player_id": 82020,
-      "player_name": "Leonardo Balerdi",
-      "team_id": "fd-100",
-      "football_data_team_id": 100,
-      "team_name": "AS Roma",
-      "position": null,
-      "nationality": "Argentina",
       "value": 12
     },
     {
@@ -2601,6 +2601,17 @@
       "value": 11
     },
     {
+      "player_id": "fdp-217678",
+      "football_data_player_id": 217678,
+      "player_name": "Samuel Mbangula",
+      "team_id": "fd-103",
+      "football_data_team_id": 103,
+      "team_name": "Bologna FC 1909",
+      "position": null,
+      "nationality": "Belgium",
+      "value": 11
+    },
+    {
       "player_id": "fdp-114054",
       "football_data_player_id": 114054,
       "player_name": "Sebastiano Esposito",
@@ -2689,14 +2700,14 @@
       "value": 10
     },
     {
-      "player_id": "fdp-217678",
-      "football_data_player_id": 217678,
-      "player_name": "Samuel Mbangula",
-      "team_id": "fd-103",
-      "football_data_team_id": 103,
-      "team_name": "Bologna FC 1909",
+      "player_id": "fdp-102395",
+      "football_data_player_id": 102395,
+      "player_name": "Manu Koné",
+      "team_id": "fd-100",
+      "football_data_team_id": 100,
+      "team_name": "AS Roma",
       "position": null,
-      "nationality": "Belgium",
+      "nationality": "France",
       "value": 10
     },
     {
@@ -2722,14 +2733,14 @@
       "value": 9
     },
     {
-      "player_id": "fdp-102395",
-      "football_data_player_id": 102395,
-      "player_name": "Manu Koné",
-      "team_id": "fd-100",
-      "football_data_team_id": 100,
-      "team_name": "AS Roma",
+      "player_id": "fdp-1886",
+      "football_data_player_id": 1886,
+      "player_name": "Riccardo Orsolini",
+      "team_id": "fd-103",
+      "football_data_team_id": 103,
+      "team_name": "Bologna FC 1909",
       "position": null,
-      "nationality": "France",
+      "nationality": "Italy",
       "value": 9
     },
     {
@@ -2761,17 +2772,6 @@
       "team_id": "fd-115",
       "football_data_team_id": 115,
       "team_name": "Udinese Calcio",
-      "position": null,
-      "nationality": "Italy",
-      "value": 8
-    },
-    {
-      "player_id": "fdp-1886",
-      "football_data_player_id": 1886,
-      "player_name": "Riccardo Orsolini",
-      "team_id": "fd-103",
-      "football_data_team_id": 103,
-      "team_name": "Bologna FC 1909",
       "position": null,
       "nationality": "Italy",
       "value": 8

@@ -8,7 +8,7 @@
     "season_end": "2027-05-22",
     "current_matchday": 12,
     "source": "football-data.org",
-    "updated_at": "2026-12-04T01:28:34.225960+00:00",
+    "updated_at": "2026-12-05T08:24:18.703932+00:00",
     "state": "available",
     "message": null,
     "available_types": [
@@ -53,6 +53,17 @@
       "team_name": "FC Augsburg",
       "position": null,
       "nationality": "Austria",
+      "value": 7
+    },
+    {
+      "player_id": "fdp-113765",
+      "football_data_player_id": 113765,
+      "player_name": "Michael Olise",
+      "team_id": "fd-5",
+      "football_data_team_id": 5,
+      "team_name": "FC Bayern München",
+      "position": null,
+      "nationality": "France",
       "value": 7
     },
     {
@@ -119,17 +130,6 @@
       "team_name": "Eintracht Frankfurt",
       "position": null,
       "nationality": "Germany",
-      "value": 6
-    },
-    {
-      "player_id": "fdp-113765",
-      "football_data_player_id": 113765,
-      "player_name": "Michael Olise",
-      "team_id": "fd-5",
-      "football_data_team_id": 5,
-      "team_name": "FC Bayern München",
-      "position": null,
-      "nationality": "France",
       "value": 6
     },
     {
@@ -1631,6 +1631,17 @@
       "value": 1
     },
     {
+      "player_id": "fdp-277592",
+      "football_data_player_id": 277592,
+      "player_name": "Lennart Karl",
+      "team_id": "fd-5",
+      "football_data_team_id": 5,
+      "team_name": "FC Bayern München",
+      "position": null,
+      "nationality": "Germany",
+      "value": 1
+    },
+    {
       "player_id": "fdp-152811",
       "football_data_player_id": 152811,
       "player_name": "Leopold Querfeld",
@@ -1743,6 +1754,50 @@
   ],
   "appearances": [
     {
+      "player_id": "fdp-277592",
+      "football_data_player_id": 277592,
+      "player_name": "Lennart Karl",
+      "team_id": "fd-5",
+      "football_data_team_id": 5,
+      "team_name": "FC Bayern München",
+      "position": null,
+      "nationality": "Germany",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-184533",
+      "football_data_player_id": 184533,
+      "player_name": "Nathaniel Brown",
+      "team_id": "fd-5",
+      "football_data_team_id": 5,
+      "team_name": "FC Bayern München",
+      "position": null,
+      "nationality": "Germany",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-176617",
+      "football_data_player_id": 176617,
+      "player_name": "Stefano Marino",
+      "team_id": "fd-29",
+      "football_data_team_id": 29,
+      "team_name": "SC Paderborn 07",
+      "position": null,
+      "nationality": "Germany",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-10561",
+      "football_data_player_id": 10561,
+      "player_name": "Steffen Tigges",
+      "team_id": "fd-29",
+      "football_data_team_id": 29,
+      "team_name": "SC Paderborn 07",
+      "position": null,
+      "nationality": "Germany",
+      "value": 12
+    },
+    {
       "player_id": "fdp-182004",
       "football_data_player_id": 182004,
       "player_name": "Adam Daghim",
@@ -1784,6 +1839,17 @@
       "team_name": "Bayer 04 Leverkusen",
       "position": null,
       "nationality": "Portugal",
+      "value": 11
+    },
+    {
+      "player_id": "fdp-202665",
+      "football_data_player_id": 202665,
+      "player_name": "Aleksandar Pavlović",
+      "team_id": "fd-5",
+      "football_data_team_id": 5,
+      "team_name": "FC Bayern München",
+      "position": null,
+      "nationality": "Germany",
       "value": 11
     },
     {
@@ -2029,17 +2095,6 @@
       "value": 11
     },
     {
-      "player_id": "fdp-277592",
-      "football_data_player_id": 277592,
-      "player_name": "Lennart Karl",
-      "team_id": "fd-5",
-      "football_data_team_id": 5,
-      "team_name": "FC Bayern München",
-      "position": null,
-      "nationality": "Germany",
-      "value": 11
-    },
-    {
       "player_id": "fdp-206319",
       "football_data_player_id": 206319,
       "player_name": "Leon Avdullahu",
@@ -2150,14 +2205,14 @@
       "value": 11
     },
     {
-      "player_id": "fdp-184533",
-      "football_data_player_id": 184533,
-      "player_name": "Nathaniel Brown",
+      "player_id": "fdp-113765",
+      "football_data_player_id": 113765,
+      "player_name": "Michael Olise",
       "team_id": "fd-5",
       "football_data_team_id": 5,
       "team_name": "FC Bayern München",
       "position": null,
-      "nationality": "Germany",
+      "nationality": "France",
       "value": 11
     },
     {
@@ -2271,28 +2326,6 @@
       "value": 11
     },
     {
-      "player_id": "fdp-176617",
-      "football_data_player_id": 176617,
-      "player_name": "Stefano Marino",
-      "team_id": "fd-29",
-      "football_data_team_id": 29,
-      "team_name": "SC Paderborn 07",
-      "position": null,
-      "nationality": "Germany",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-10561",
-      "football_data_player_id": 10561,
-      "player_name": "Steffen Tigges",
-      "team_id": "fd-29",
-      "football_data_team_id": 29,
-      "team_name": "SC Paderborn 07",
-      "position": null,
-      "nationality": "Germany",
-      "value": 11
-    },
-    {
       "player_id": "fdp-113427",
       "football_data_player_id": 113427,
       "player_name": "Terem Moffi",
@@ -2359,17 +2392,6 @@
       "value": 11
     },
     {
-      "player_id": "fdp-202665",
-      "football_data_player_id": 202665,
-      "player_name": "Aleksandar Pavlović",
-      "team_id": "fd-5",
-      "football_data_team_id": 5,
-      "team_name": "FC Bayern München",
-      "position": null,
-      "nationality": "Germany",
-      "value": 10
-    },
-    {
       "player_id": "fdp-150647",
       "football_data_player_id": 150647,
       "player_name": "Benedict Hollerbach",
@@ -2433,17 +2455,6 @@
       "team_name": "VfB Stuttgart",
       "position": null,
       "nationality": "Germany",
-      "value": 10
-    },
-    {
-      "player_id": "fdp-113765",
-      "football_data_player_id": 113765,
-      "player_name": "Michael Olise",
-      "team_id": "fd-5",
-      "football_data_team_id": 5,
-      "team_name": "FC Bayern München",
-      "position": null,
-      "nationality": "France",
       "value": 10
     },
     {
@@ -2656,6 +2667,17 @@
       "value": 8
     },
     {
+      "player_id": "fdp-22396",
+      "football_data_player_id": 22396,
+      "player_name": "Luis Díaz",
+      "team_id": "fd-5",
+      "football_data_team_id": 5,
+      "team_name": "FC Bayern München",
+      "position": null,
+      "nationality": "Colombia",
+      "value": 8
+    },
+    {
       "player_id": "fdp-150517",
       "football_data_player_id": 150517,
       "player_name": "Rocco Reitz",
@@ -2708,17 +2730,6 @@
       "team_name": "Borussia Mönchengladbach",
       "position": null,
       "nationality": "Sweden",
-      "value": 7
-    },
-    {
-      "player_id": "fdp-22396",
-      "football_data_player_id": 22396,
-      "player_name": "Luis Díaz",
-      "team_id": "fd-5",
-      "football_data_team_id": 5,
-      "team_name": "FC Bayern München",
-      "position": null,
-      "nationality": "Colombia",
       "value": 7
     },
     {

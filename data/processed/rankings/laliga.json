@@ -8,7 +8,7 @@
     "season_end": "2027-05-30",
     "current_matchday": 23,
     "source": "football-data.org",
-    "updated_at": "2026-12-04T01:28:18.875233+00:00",
+    "updated_at": "2026-12-05T08:24:04.634532+00:00",
     "state": "available",
     "message": null,
     "available_types": [
@@ -89,6 +89,17 @@
       "value": 8
     },
     {
+      "player_id": "fdp-180218",
+      "football_data_player_id": 180218,
+      "player_name": "Roberto Fernández",
+      "team_id": "fd-80",
+      "football_data_team_id": 80,
+      "team_name": "RCD Espanyol de Barcelona",
+      "position": null,
+      "nationality": "Spain",
+      "value": 8
+    },
+    {
       "player_id": "fdp-221308",
       "football_data_player_id": 221308,
       "player_name": "Adrián",
@@ -100,14 +111,14 @@
       "value": 7
     },
     {
-      "player_id": "fdp-180218",
-      "football_data_player_id": 180218,
-      "player_name": "Roberto Fernández",
-      "team_id": "fd-80",
-      "football_data_team_id": 80,
-      "team_name": "RCD Espanyol de Barcelona",
+      "player_id": "fdp-11113",
+      "football_data_player_id": 11113,
+      "player_name": "Lucas Boyé",
+      "team_id": "fd-263",
+      "football_data_team_id": 263,
+      "team_name": "Deportivo Alavés",
       "position": null,
-      "nationality": "Spain",
+      "nationality": "Argentina",
       "value": 7
     },
     {
@@ -141,17 +152,6 @@
       "team_name": "Elche CF",
       "position": null,
       "nationality": "Spain",
-      "value": 6
-    },
-    {
-      "player_id": "fdp-11113",
-      "football_data_player_id": 11113,
-      "player_name": "Lucas Boyé",
-      "team_id": "fd-263",
-      "football_data_team_id": 263,
-      "team_name": "Deportivo Alavés",
-      "position": null,
-      "nationality": "Argentina",
       "value": 6
     },
     {
@@ -804,6 +804,17 @@
       "value": 2
     },
     {
+      "player_id": "fdp-11733",
+      "football_data_player_id": 11733,
+      "player_name": "Toni Martínez",
+      "team_id": "fd-263",
+      "football_data_team_id": 263,
+      "team_name": "Deportivo Alavés",
+      "position": null,
+      "nationality": "Spain",
+      "value": 2
+    },
+    {
       "player_id": "fdp-7672",
       "football_data_player_id": 7672,
       "player_name": "Umar Sadiq",
@@ -955,17 +966,6 @@
       "team_name": "CA Osasuna",
       "position": null,
       "nationality": "Spain",
-      "value": 1
-    },
-    {
-      "player_id": "fdp-188897",
-      "football_data_player_id": 188897,
-      "player_name": "Lucas Stassin",
-      "team_id": "fd-559",
-      "football_data_team_id": 559,
-      "team_name": "Sevilla FC",
-      "position": null,
-      "nationality": "Belgium",
       "value": 1
     },
     {
@@ -1697,17 +1697,6 @@
       "value": 1
     },
     {
-      "player_id": "fdp-188897",
-      "football_data_player_id": 188897,
-      "player_name": "Lucas Stassin",
-      "team_id": "fd-559",
-      "football_data_team_id": 559,
-      "team_name": "Sevilla FC",
-      "position": null,
-      "nationality": "Belgium",
-      "value": 1
-    },
-    {
       "player_id": "fdp-8412",
       "football_data_player_id": 8412,
       "player_name": "Nicolas Pépé",
@@ -1886,6 +1875,39 @@
       "value": 15
     },
     {
+      "player_id": "fdp-8474",
+      "football_data_player_id": 8474,
+      "player_name": "Mariano Díaz",
+      "team_id": "fd-263",
+      "football_data_team_id": 263,
+      "team_name": "Deportivo Alavés",
+      "position": null,
+      "nationality": "Dominican Republic",
+      "value": 15
+    },
+    {
+      "player_id": "fdp-46123",
+      "football_data_player_id": 46123,
+      "player_name": "Nahuel Tenaglia",
+      "team_id": "fd-263",
+      "football_data_team_id": 263,
+      "team_name": "Deportivo Alavés",
+      "position": null,
+      "nationality": "Argentina",
+      "value": 15
+    },
+    {
+      "player_id": "fdp-173617",
+      "football_data_player_id": 173617,
+      "player_name": "Pablo Ibáñez Tébar",
+      "team_id": "fd-263",
+      "football_data_team_id": 263,
+      "team_name": "Deportivo Alavés",
+      "position": null,
+      "nationality": "Spain",
+      "value": 15
+    },
+    {
       "player_id": "fdp-133860",
       "football_data_player_id": 133860,
       "player_name": "Pedri",
@@ -1894,6 +1916,28 @@
       "team_name": "FC Barcelona",
       "position": null,
       "nationality": "Spain",
+      "value": 15
+    },
+    {
+      "player_id": "fdp-180218",
+      "football_data_player_id": 180218,
+      "player_name": "Roberto Fernández",
+      "team_id": "fd-80",
+      "football_data_team_id": 80,
+      "team_name": "RCD Espanyol de Barcelona",
+      "position": null,
+      "nationality": "Spain",
+      "value": 15
+    },
+    {
+      "player_id": "fdp-149049",
+      "football_data_player_id": 149049,
+      "player_name": "Tyrhys Dolan",
+      "team_id": "fd-80",
+      "football_data_team_id": 80,
+      "team_name": "RCD Espanyol de Barcelona",
+      "position": null,
+      "nationality": "England",
       "value": 15
     },
     {
@@ -2095,6 +2139,17 @@
       "value": 14
     },
     {
+      "player_id": "fdp-11113",
+      "football_data_player_id": 11113,
+      "player_name": "Lucas Boyé",
+      "team_id": "fd-263",
+      "football_data_team_id": 263,
+      "team_name": "Deportivo Alavés",
+      "position": null,
+      "nationality": "Argentina",
+      "value": 14
+    },
+    {
       "player_id": "fdp-176255",
       "football_data_player_id": 176255,
       "player_name": "Luismi Cruz",
@@ -2103,17 +2158,6 @@
       "team_name": "RC Deportivo La Coruña",
       "position": null,
       "nationality": "Spain",
-      "value": 14
-    },
-    {
-      "player_id": "fdp-8474",
-      "football_data_player_id": 8474,
-      "player_name": "Mariano Díaz",
-      "team_id": "fd-263",
-      "football_data_team_id": 263,
-      "team_name": "Deportivo Alavés",
-      "position": null,
-      "nationality": "Dominican Republic",
       "value": 14
     },
     {
@@ -2150,17 +2194,6 @@
       "value": 14
     },
     {
-      "player_id": "fdp-46123",
-      "football_data_player_id": 46123,
-      "player_name": "Nahuel Tenaglia",
-      "team_id": "fd-263",
-      "football_data_team_id": 263,
-      "team_name": "Deportivo Alavés",
-      "position": null,
-      "nationality": "Argentina",
-      "value": 14
-    },
-    {
       "player_id": "fdp-288836",
       "football_data_player_id": 288836,
       "player_name": "Nsongo Tonfack",
@@ -2183,17 +2216,6 @@
       "value": 14
     },
     {
-      "player_id": "fdp-173617",
-      "football_data_player_id": 173617,
-      "player_name": "Pablo Ibáñez Tébar",
-      "team_id": "fd-263",
-      "football_data_team_id": 263,
-      "team_name": "Deportivo Alavés",
-      "position": null,
-      "nationality": "Spain",
-      "value": 14
-    },
-    {
       "player_id": "fdp-37428",
       "football_data_player_id": 37428,
       "player_name": "Raphinha",
@@ -2202,17 +2224,6 @@
       "team_name": "FC Barcelona",
       "position": null,
       "nationality": "Brazil",
-      "value": 14
-    },
-    {
-      "player_id": "fdp-180218",
-      "football_data_player_id": 180218,
-      "player_name": "Roberto Fernández",
-      "team_id": "fd-80",
-      "football_data_team_id": 80,
-      "team_name": "RCD Espanyol de Barcelona",
-      "position": null,
-      "nationality": "Spain",
       "value": 14
     },
     {
@@ -2249,14 +2260,14 @@
       "value": 14
     },
     {
-      "player_id": "fdp-149049",
-      "football_data_player_id": 149049,
-      "player_name": "Tyrhys Dolan",
-      "team_id": "fd-80",
-      "football_data_team_id": 80,
-      "team_name": "RCD Espanyol de Barcelona",
+      "player_id": "fdp-11733",
+      "football_data_player_id": 11733,
+      "player_name": "Toni Martínez",
+      "team_id": "fd-263",
+      "football_data_team_id": 263,
+      "team_name": "Deportivo Alavés",
       "position": null,
-      "nationality": "England",
+      "nationality": "Spain",
       "value": 14
     },
     {
@@ -2277,6 +2288,17 @@
       "team_id": "fd-77",
       "football_data_team_id": 77,
       "team_name": "Athletic Club",
+      "position": null,
+      "nationality": "Spain",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-226202",
+      "football_data_player_id": 226202,
+      "player_name": "Ángel Pérez",
+      "team_id": "fd-263",
+      "football_data_team_id": 263,
+      "team_name": "Deportivo Alavés",
       "position": null,
       "nationality": "Spain",
       "value": 14
@@ -2392,17 +2414,6 @@
       "value": 13
     },
     {
-      "player_id": "fdp-11113",
-      "football_data_player_id": 11113,
-      "player_name": "Lucas Boyé",
-      "team_id": "fd-263",
-      "football_data_team_id": 263,
-      "team_name": "Deportivo Alavés",
-      "position": null,
-      "nationality": "Argentina",
-      "value": 13
-    },
-    {
       "player_id": "fdp-176745",
       "football_data_player_id": 176745,
       "player_name": "Marc Pubill",
@@ -2475,17 +2486,6 @@
       "team_id": "fd-87",
       "football_data_team_id": 87,
       "team_name": "Rayo Vallecano de Madrid",
-      "position": null,
-      "nationality": "Spain",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-226202",
-      "football_data_player_id": 226202,
-      "player_name": "Ángel Pérez",
-      "team_id": "fd-263",
-      "football_data_team_id": 263,
-      "team_name": "Deportivo Alavés",
       "position": null,
       "nationality": "Spain",
       "value": 13
@@ -2775,17 +2775,6 @@
       "position": null,
       "nationality": "Spain",
       "value": 10
-    },
-    {
-      "player_id": "fdp-188897",
-      "football_data_player_id": 188897,
-      "player_name": "Lucas Stassin",
-      "team_id": "fd-559",
-      "football_data_team_id": 559,
-      "team_name": "Sevilla FC",
-      "position": null,
-      "nationality": "Belgium",
-      "value": 9
     },
     {
       "player_id": "fdp-226950",
