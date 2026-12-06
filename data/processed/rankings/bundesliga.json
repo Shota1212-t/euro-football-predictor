@@ -8,7 +8,7 @@
     "season_end": "2027-05-22",
     "current_matchday": 12,
     "source": "football-data.org",
-    "updated_at": "2026-12-05T08:24:18.703932+00:00",
+    "updated_at": "2026-12-06T08:07:49.916245+00:00",
     "state": "available",
     "message": null,
     "available_types": [
@@ -23,6 +23,17 @@
   },
   "goals": [
     {
+      "player_id": "fdp-1826",
+      "football_data_player_id": 1826,
+      "player_name": "Patrik Schick",
+      "team_id": "fd-3",
+      "football_data_team_id": 3,
+      "team_name": "Bayer 04 Leverkusen",
+      "position": null,
+      "nationality": "Czech Republic",
+      "value": 13
+    },
+    {
       "player_id": "fdp-304",
       "football_data_player_id": 304,
       "player_name": "Niclas Füllkrug",
@@ -34,15 +45,15 @@
       "value": 11
     },
     {
-      "player_id": "fdp-1826",
-      "football_data_player_id": 1826,
-      "player_name": "Patrik Schick",
-      "team_id": "fd-3",
-      "football_data_team_id": 3,
-      "team_name": "Bayer 04 Leverkusen",
+      "player_id": "fdp-45593",
+      "football_data_player_id": 45593,
+      "player_name": "Phillip Tietz",
+      "team_id": "fd-15",
+      "football_data_team_id": 15,
+      "team_name": "1. FSV Mainz 05",
       "position": null,
-      "nationality": "Czech Republic",
-      "value": 10
+      "nationality": "Germany",
+      "value": 8
     },
     {
       "player_id": "fdp-6661",
@@ -64,17 +75,6 @@
       "team_name": "FC Bayern München",
       "position": null,
       "nationality": "France",
-      "value": 7
-    },
-    {
-      "player_id": "fdp-45593",
-      "football_data_player_id": 45593,
-      "player_name": "Phillip Tietz",
-      "team_id": "fd-15",
-      "football_data_team_id": 15,
-      "team_name": "1. FSV Mainz 05",
-      "position": null,
-      "nationality": "Germany",
       "value": 7
     },
     {
@@ -276,6 +276,17 @@
       "value": 4
     },
     {
+      "player_id": "fdp-182004",
+      "football_data_player_id": 182004,
+      "player_name": "Adam Daghim",
+      "team_id": "fd-2",
+      "football_data_team_id": 2,
+      "team_name": "TSG 1899 Hoffenheim",
+      "position": null,
+      "nationality": "Denmark",
+      "value": 3
+    },
+    {
       "player_id": "fdp-56829",
       "football_data_player_id": 56829,
       "player_name": "Christoph Baumgartner",
@@ -397,6 +408,17 @@
       "value": 3
     },
     {
+      "player_id": "fdp-150517",
+      "football_data_player_id": 150517,
+      "player_name": "Rocco Reitz",
+      "team_id": "fd-721",
+      "football_data_team_id": 721,
+      "team_name": "RB Leipzig",
+      "position": null,
+      "nationality": "Germany",
+      "value": 3
+    },
+    {
       "player_id": "fdp-211",
       "football_data_player_id": 211,
       "player_name": "Sehrou Guirassy",
@@ -430,6 +452,17 @@
       "value": 3
     },
     {
+      "player_id": "fdp-282450",
+      "football_data_player_id": 282450,
+      "player_name": "Wael Mohya",
+      "team_id": "fd-18",
+      "football_data_team_id": 18,
+      "team_name": "Borussia Mönchengladbach",
+      "position": null,
+      "nationality": "Germany",
+      "value": 3
+    },
+    {
       "player_id": "fdp-246041",
       "football_data_player_id": 246041,
       "player_name": "Abdulay Bah",
@@ -438,17 +471,6 @@
       "team_name": "FC Augsburg",
       "position": null,
       "nationality": "Sierra Leone",
-      "value": 2
-    },
-    {
-      "player_id": "fdp-182004",
-      "football_data_player_id": 182004,
-      "player_name": "Adam Daghim",
-      "team_id": "fd-2",
-      "football_data_team_id": 2,
-      "team_name": "TSG 1899 Hoffenheim",
-      "position": null,
-      "nationality": "Denmark",
       "value": 2
     },
     {
@@ -672,6 +694,17 @@
       "value": 2
     },
     {
+      "player_id": "fdp-179889",
+      "football_data_player_id": 179889,
+      "player_name": "Jae-sung Lee",
+      "team_id": "fd-15",
+      "football_data_team_id": 15,
+      "team_name": "1. FSV Mainz 05",
+      "position": null,
+      "nationality": "South Korea",
+      "value": 2
+    },
+    {
       "player_id": "fdp-6523",
       "football_data_player_id": 6523,
       "player_name": "Josha Vagnoman",
@@ -760,6 +793,17 @@
       "value": 2
     },
     {
+      "player_id": "fdp-192654",
+      "football_data_player_id": 192654,
+      "player_name": "Mert Kömür",
+      "team_id": "fd-16",
+      "football_data_team_id": 16,
+      "team_name": "FC Augsburg",
+      "position": null,
+      "nationality": "Germany",
+      "value": 2
+    },
+    {
       "player_id": "fdp-184533",
       "football_data_player_id": 184533,
       "player_name": "Nathaniel Brown",
@@ -771,6 +815,17 @@
       "value": 2
     },
     {
+      "player_id": "fdp-102974",
+      "football_data_player_id": 102974,
+      "player_name": "Nicolás Capaldo",
+      "team_id": "fd-7",
+      "football_data_team_id": 7,
+      "team_name": "Hamburger SV",
+      "position": null,
+      "nationality": "Argentina",
+      "value": 2
+    },
+    {
       "player_id": "fdp-137302",
       "football_data_player_id": 137302,
       "player_name": "Ransford Königsdörffer",
@@ -779,17 +834,6 @@
       "team_name": "1. FSV Mainz 05",
       "position": null,
       "nationality": "Ghana",
-      "value": 2
-    },
-    {
-      "player_id": "fdp-150517",
-      "football_data_player_id": 150517,
-      "player_name": "Rocco Reitz",
-      "team_id": "fd-721",
-      "football_data_team_id": 721,
-      "team_name": "RB Leipzig",
-      "position": null,
-      "nationality": "Germany",
       "value": 2
     },
     {
@@ -870,17 +914,6 @@
       "value": 2
     },
     {
-      "player_id": "fdp-282450",
-      "football_data_player_id": 282450,
-      "player_name": "Wael Mohya",
-      "team_id": "fd-18",
-      "football_data_team_id": 18,
-      "team_name": "Borussia Mönchengladbach",
-      "position": null,
-      "nationality": "Germany",
-      "value": 2
-    },
-    {
       "player_id": "fdp-123277",
       "football_data_player_id": 123277,
       "player_name": "Yannik Engelhardt",
@@ -947,17 +980,6 @@
       "value": 1
     },
     {
-      "player_id": "fdp-152726",
-      "football_data_player_id": 152726,
-      "player_name": "Eric Martel",
-      "team_id": "fd-15",
-      "football_data_team_id": 15,
-      "team_name": "1. FSV Mainz 05",
-      "position": null,
-      "nationality": "Germany",
-      "value": 1
-    },
-    {
       "player_id": "fdp-46125",
       "football_data_player_id": 46125,
       "player_name": "Facundo Medina",
@@ -988,17 +1010,6 @@
       "team_name": "Borussia Dortmund",
       "position": null,
       "nationality": "Greece",
-      "value": 1
-    },
-    {
-      "player_id": "fdp-44463",
-      "football_data_player_id": 44463,
-      "player_name": "Isac Lidberg",
-      "team_id": "fd-18",
-      "football_data_team_id": 18,
-      "team_name": "Borussia Mönchengladbach",
-      "position": null,
-      "nationality": "Sweden",
       "value": 1
     },
     {
@@ -1054,17 +1065,6 @@
       "team_name": "FC Schalke 04",
       "position": null,
       "nationality": "Austria",
-      "value": 1
-    },
-    {
-      "player_id": "fdp-102974",
-      "football_data_player_id": 102974,
-      "player_name": "Nicolás Capaldo",
-      "team_id": "fd-7",
-      "football_data_team_id": 7,
-      "team_name": "Hamburger SV",
-      "position": null,
-      "nationality": "Argentina",
       "value": 1
     },
     {
@@ -1444,6 +1444,28 @@
       "value": 2
     },
     {
+      "player_id": "fdp-192207",
+      "football_data_player_id": 192207,
+      "player_name": "Younes Ebnoutalib",
+      "team_id": "fd-19",
+      "football_data_team_id": 19,
+      "team_name": "Eintracht Frankfurt",
+      "position": null,
+      "nationality": "Germany",
+      "value": 2
+    },
+    {
+      "player_id": "fdp-246041",
+      "football_data_player_id": 246041,
+      "player_name": "Abdulay Bah",
+      "team_id": "fd-16",
+      "football_data_team_id": 16,
+      "team_name": "FC Augsburg",
+      "position": null,
+      "nationality": "Sierra Leone",
+      "value": 1
+    },
+    {
       "player_id": "fdp-99042",
       "football_data_player_id": 99042,
       "player_name": "Adam Hložek",
@@ -1532,6 +1554,17 @@
       "value": 1
     },
     {
+      "player_id": "fdp-1858",
+      "football_data_player_id": 1858,
+      "player_name": "Emmanuel Latte Lath",
+      "team_id": "fd-28",
+      "football_data_team_id": 28,
+      "team_name": "1. FC Union Berlin",
+      "position": null,
+      "nationality": "Ivory Coast",
+      "value": 1
+    },
+    {
       "player_id": "fdp-150733",
       "football_data_player_id": 150733,
       "player_name": "Eren Dinkci",
@@ -1595,6 +1628,17 @@
       "team_name": "SC Freiburg",
       "position": null,
       "nationality": "Croatia",
+      "value": 1
+    },
+    {
+      "player_id": "fdp-179889",
+      "football_data_player_id": 179889,
+      "player_name": "Jae-sung Lee",
+      "team_id": "fd-15",
+      "football_data_team_id": 15,
+      "team_name": "1. FSV Mainz 05",
+      "position": null,
+      "nationality": "South Korea",
       "value": 1
     },
     {
@@ -1730,6 +1774,17 @@
       "value": 1
     },
     {
+      "player_id": "fdp-48988",
+      "football_data_player_id": 48988,
+      "player_name": "Shuto Machino",
+      "team_id": "fd-18",
+      "football_data_team_id": 18,
+      "team_name": "Borussia Mönchengladbach",
+      "position": null,
+      "nationality": "Japan",
+      "value": 1
+    },
+    {
       "player_id": "fdp-7029",
       "football_data_player_id": 7029,
       "player_name": "Tim Skarke",
@@ -1739,20 +1794,185 @@
       "position": null,
       "nationality": "Germany",
       "value": 1
+    }
+  ],
+  "appearances": [
+    {
+      "player_id": "fdp-182004",
+      "football_data_player_id": 182004,
+      "player_name": "Adam Daghim",
+      "team_id": "fd-2",
+      "football_data_team_id": 2,
+      "team_name": "TSG 1899 Hoffenheim",
+      "position": null,
+      "nationality": "Denmark",
+      "value": 12
     },
     {
-      "player_id": "fdp-192207",
-      "football_data_player_id": 192207,
-      "player_name": "Younes Ebnoutalib",
+      "player_id": "fdp-99042",
+      "football_data_player_id": 99042,
+      "player_name": "Adam Hložek",
+      "team_id": "fd-2",
+      "football_data_team_id": 2,
+      "team_name": "TSG 1899 Hoffenheim",
+      "position": null,
+      "nationality": "Czech Republic",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-204136",
+      "football_data_player_id": 204136,
+      "player_name": "Afonso Moreira",
+      "team_id": "fd-3",
+      "football_data_team_id": 3,
+      "team_name": "Bayer 04 Leverkusen",
+      "position": null,
+      "nationality": "Portugal",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-8785",
+      "football_data_player_id": 8785,
+      "player_name": "Anthony Caci",
+      "team_id": "fd-15",
+      "football_data_team_id": 15,
+      "team_name": "1. FSV Mainz 05",
+      "position": null,
+      "nationality": "France",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-169295",
+      "football_data_player_id": 169295,
+      "player_name": "Antonio Nusa",
+      "team_id": "fd-721",
+      "football_data_team_id": 721,
+      "team_name": "RB Leipzig",
+      "position": null,
+      "nationality": "Norway",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-176899",
+      "football_data_player_id": 176899,
+      "player_name": "Arijon Ibrahimovic",
+      "team_id": "fd-16",
+      "football_data_team_id": 16,
+      "team_name": "FC Augsburg",
+      "position": null,
+      "nationality": "Germany",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-264833",
+      "football_data_player_id": 264833,
+      "player_name": "Dariusz Stalmach",
+      "team_id": "fd-12",
+      "football_data_team_id": 12,
+      "team_name": "SV Werder Bremen",
+      "position": null,
+      "nationality": "Poland",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-150733",
+      "football_data_player_id": 150733,
+      "player_name": "Eren Dinkci",
+      "team_id": "fd-12",
+      "football_data_team_id": 12,
+      "team_name": "SV Werder Bremen",
+      "position": null,
+      "nationality": "Turkey",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-175951",
+      "football_data_player_id": 175951,
+      "player_name": "Ezechiel Banzuzi",
+      "team_id": "fd-721",
+      "football_data_team_id": 721,
+      "team_name": "RB Leipzig",
+      "position": null,
+      "nationality": "Netherlands",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-152692",
+      "football_data_player_id": 152692,
+      "player_name": "Fabian Rieder",
+      "team_id": "fd-16",
+      "football_data_team_id": 16,
+      "team_name": "FC Augsburg",
+      "position": null,
+      "nationality": "Switzerland",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-202532",
+      "football_data_player_id": 202532,
+      "player_name": "Ibrahim Maza",
+      "team_id": "fd-3",
+      "football_data_team_id": 3,
+      "team_name": "Bayer 04 Leverkusen",
+      "position": null,
+      "nationality": "Algeria",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-156629",
+      "football_data_player_id": 156629,
+      "player_name": "Igor Matanovic",
+      "team_id": "fd-17",
+      "football_data_team_id": 17,
+      "team_name": "SC Freiburg",
+      "position": null,
+      "nationality": "Croatia",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-179889",
+      "football_data_player_id": 179889,
+      "player_name": "Jae-sung Lee",
+      "team_id": "fd-15",
+      "football_data_team_id": 15,
+      "team_name": "1. FSV Mainz 05",
+      "position": null,
+      "nationality": "South Korea",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-9489",
+      "football_data_player_id": 9489,
+      "player_name": "Janik Haberer",
+      "team_id": "fd-28",
+      "football_data_team_id": 28,
+      "team_name": "1. FC Union Berlin",
+      "position": null,
+      "nationality": "Germany",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-82404",
+      "football_data_player_id": 82404,
+      "player_name": "Jonathan Burkardt",
       "team_id": "fd-19",
       "football_data_team_id": 19,
       "team_name": "Eintracht Frankfurt",
       "position": null,
       "nationality": "Germany",
-      "value": 1
-    }
-  ],
-  "appearances": [
+      "value": 12
+    },
+    {
+      "player_id": "fdp-82442",
+      "football_data_player_id": 82442,
+      "player_name": "Joseph Scally",
+      "team_id": "fd-18",
+      "football_data_team_id": 18,
+      "team_name": "Borussia Mönchengladbach",
+      "position": null,
+      "nationality": "USA",
+      "value": 12
+    },
     {
       "player_id": "fdp-277592",
       "football_data_player_id": 277592,
@@ -1765,6 +1985,94 @@
       "value": 12
     },
     {
+      "player_id": "fdp-206319",
+      "football_data_player_id": 206319,
+      "player_name": "Leon Avdullahu",
+      "team_id": "fd-2",
+      "football_data_team_id": 2,
+      "team_name": "TSG 1899 Hoffenheim",
+      "position": null,
+      "nationality": "Kosovo",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-152811",
+      "football_data_player_id": 152811,
+      "player_name": "Leopold Querfeld",
+      "team_id": "fd-28",
+      "football_data_team_id": 28,
+      "team_name": "1. FC Union Berlin",
+      "position": null,
+      "nationality": "Austria",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-327",
+      "football_data_player_id": 327,
+      "player_name": "Linton Maina",
+      "team_id": "fd-1",
+      "football_data_team_id": 1,
+      "team_name": "1. FC Köln",
+      "position": null,
+      "nationality": "Germany",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-7532",
+      "football_data_player_id": 7532,
+      "player_name": "Ludovit Reis",
+      "team_id": "fd-12",
+      "football_data_team_id": 12,
+      "team_name": "SV Werder Bremen",
+      "position": null,
+      "nationality": "Netherlands",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-65441",
+      "football_data_player_id": 65441,
+      "player_name": "Marius Bülter",
+      "team_id": "fd-1",
+      "football_data_team_id": 1,
+      "team_name": "1. FC Köln",
+      "position": null,
+      "nationality": "Germany",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-9452",
+      "football_data_player_id": 9452,
+      "player_name": "Maximilian Eggestein",
+      "team_id": "fd-17",
+      "football_data_team_id": 17,
+      "team_name": "SC Freiburg",
+      "position": null,
+      "nationality": "Germany",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-192654",
+      "football_data_player_id": 192654,
+      "player_name": "Mert Kömür",
+      "team_id": "fd-16",
+      "football_data_team_id": 16,
+      "team_name": "FC Augsburg",
+      "position": null,
+      "nationality": "Germany",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-6661",
+      "football_data_player_id": 6661,
+      "player_name": "Michael Gregoritsch",
+      "team_id": "fd-16",
+      "football_data_team_id": 16,
+      "team_name": "FC Augsburg",
+      "position": null,
+      "nationality": "Austria",
+      "value": 12
+    },
+    {
       "player_id": "fdp-184533",
       "football_data_player_id": 184533,
       "player_name": "Nathaniel Brown",
@@ -1773,6 +2081,116 @@
       "team_name": "FC Bayern München",
       "position": null,
       "nationality": "Germany",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-304",
+      "football_data_player_id": 304,
+      "player_name": "Niclas Füllkrug",
+      "team_id": "fd-12",
+      "football_data_team_id": 12,
+      "team_name": "SV Werder Bremen",
+      "position": null,
+      "nationality": "Germany",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-154228",
+      "football_data_player_id": 154228,
+      "player_name": "Nicolás Ezequiel Fernández",
+      "team_id": "fd-3",
+      "football_data_team_id": 3,
+      "team_name": "Bayer 04 Leverkusen",
+      "position": null,
+      "nationality": "Argentina",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-1826",
+      "football_data_player_id": 1826,
+      "player_name": "Patrik Schick",
+      "team_id": "fd-3",
+      "football_data_team_id": 3,
+      "team_name": "Bayer 04 Leverkusen",
+      "position": null,
+      "nationality": "Czech Republic",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-45593",
+      "football_data_player_id": 45593,
+      "player_name": "Phillip Tietz",
+      "team_id": "fd-15",
+      "football_data_team_id": 15,
+      "team_name": "1. FSV Mainz 05",
+      "position": null,
+      "nationality": "Germany",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-137302",
+      "football_data_player_id": 137302,
+      "player_name": "Ransford Königsdörffer",
+      "team_id": "fd-15",
+      "football_data_team_id": 15,
+      "team_name": "1. FSV Mainz 05",
+      "position": null,
+      "nationality": "Ghana",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-6634",
+      "football_data_player_id": 6634,
+      "player_name": "Ridle Baku",
+      "team_id": "fd-721",
+      "football_data_team_id": 721,
+      "team_name": "RB Leipzig",
+      "position": null,
+      "nationality": "Germany",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-65692",
+      "football_data_player_id": 65692,
+      "player_name": "Robin Fellhauer",
+      "team_id": "fd-16",
+      "football_data_team_id": 16,
+      "team_name": "FC Augsburg",
+      "position": null,
+      "nationality": "Germany",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-178772",
+      "football_data_player_id": 178772,
+      "player_name": "Rodrigo Ribeiro",
+      "team_id": "fd-16",
+      "football_data_team_id": 16,
+      "team_name": "FC Augsburg",
+      "position": null,
+      "nationality": "Portugal",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-7633",
+      "football_data_player_id": 7633,
+      "player_name": "Sheraldo Becker",
+      "team_id": "fd-15",
+      "football_data_team_id": 15,
+      "team_name": "1. FSV Mainz 05",
+      "position": null,
+      "nationality": "Suriname",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-48988",
+      "football_data_player_id": 48988,
+      "player_name": "Shuto Machino",
+      "team_id": "fd-18",
+      "football_data_team_id": 18,
+      "team_name": "Borussia Mönchengladbach",
+      "position": null,
+      "nationality": "Japan",
       "value": 12
     },
     {
@@ -1798,26 +2216,70 @@
       "value": 12
     },
     {
-      "player_id": "fdp-182004",
-      "football_data_player_id": 182004,
-      "player_name": "Adam Daghim",
-      "team_id": "fd-2",
-      "football_data_team_id": 2,
-      "team_name": "TSG 1899 Hoffenheim",
+      "player_id": "fdp-113427",
+      "football_data_player_id": 113427,
+      "player_name": "Terem Moffi",
+      "team_id": "fd-7",
+      "football_data_team_id": 7,
+      "team_name": "Hamburger SV",
       "position": null,
-      "nationality": "Denmark",
-      "value": 11
+      "nationality": "Nigeria",
+      "value": 12
     },
     {
-      "player_id": "fdp-99042",
-      "football_data_player_id": 99042,
-      "player_name": "Adam Hložek",
-      "team_id": "fd-2",
-      "football_data_team_id": 2,
-      "team_name": "TSG 1899 Hoffenheim",
+      "player_id": "fdp-211796",
+      "football_data_player_id": 211796,
+      "player_name": "Tidiam Gomis",
+      "team_id": "fd-721",
+      "football_data_team_id": 721,
+      "team_name": "RB Leipzig",
       "position": null,
-      "nationality": "Czech Republic",
-      "value": 11
+      "nationality": "France",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-7029",
+      "football_data_player_id": 7029,
+      "player_name": "Tim Skarke",
+      "team_id": "fd-28",
+      "football_data_team_id": 28,
+      "team_name": "1. FC Union Berlin",
+      "position": null,
+      "nationality": "Germany",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-282450",
+      "football_data_player_id": 282450,
+      "player_name": "Wael Mohya",
+      "team_id": "fd-18",
+      "football_data_team_id": 18,
+      "team_name": "Borussia Mönchengladbach",
+      "position": null,
+      "nationality": "Germany",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-9537",
+      "football_data_player_id": 9537,
+      "player_name": "Willi Orban",
+      "team_id": "fd-721",
+      "football_data_team_id": 721,
+      "team_name": "RB Leipzig",
+      "position": null,
+      "nationality": "Hungary",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-192207",
+      "football_data_player_id": 192207,
+      "player_name": "Younes Ebnoutalib",
+      "team_id": "fd-19",
+      "football_data_team_id": 19,
+      "team_name": "Eintracht Frankfurt",
+      "position": null,
+      "nationality": "Germany",
+      "value": 12
     },
     {
       "player_id": "fdp-128453",
@@ -1828,17 +2290,6 @@
       "team_name": "FC Schalke 04",
       "position": null,
       "nationality": "Algeria",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-204136",
-      "football_data_player_id": 204136,
-      "player_name": "Afonso Moreira",
-      "team_id": "fd-3",
-      "football_data_team_id": 3,
-      "team_name": "Bayer 04 Leverkusen",
-      "position": null,
-      "nationality": "Portugal",
       "value": 11
     },
     {
@@ -1853,34 +2304,12 @@
       "value": 11
     },
     {
-      "player_id": "fdp-8785",
-      "football_data_player_id": 8785,
-      "player_name": "Anthony Caci",
+      "player_id": "fdp-150647",
+      "football_data_player_id": 150647,
+      "player_name": "Benedict Hollerbach",
       "team_id": "fd-15",
       "football_data_team_id": 15,
       "team_name": "1. FSV Mainz 05",
-      "position": null,
-      "nationality": "France",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-169295",
-      "football_data_player_id": 169295,
-      "player_name": "Antonio Nusa",
-      "team_id": "fd-721",
-      "football_data_team_id": 721,
-      "team_name": "RB Leipzig",
-      "position": null,
-      "nationality": "Norway",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-176899",
-      "football_data_player_id": 176899,
-      "player_name": "Arijon Ibrahimovic",
-      "team_id": "fd-16",
-      "football_data_team_id": 16,
-      "team_name": "FC Augsburg",
       "position": null,
       "nationality": "Germany",
       "value": 11
@@ -1897,14 +2326,14 @@
       "value": 11
     },
     {
-      "player_id": "fdp-264833",
-      "football_data_player_id": 264833,
-      "player_name": "Dariusz Stalmach",
-      "team_id": "fd-12",
-      "football_data_team_id": 12,
-      "team_name": "SV Werder Bremen",
+      "player_id": "fdp-8484",
+      "football_data_player_id": 8484,
+      "player_name": "Christopher Nkunku",
+      "team_id": "fd-721",
+      "football_data_team_id": 721,
+      "team_name": "RB Leipzig",
       "position": null,
-      "nationality": "Poland",
+      "nationality": "France",
       "value": 11
     },
     {
@@ -1941,17 +2370,6 @@
       "value": 11
     },
     {
-      "player_id": "fdp-150733",
-      "football_data_player_id": 150733,
-      "player_name": "Eren Dinkci",
-      "team_id": "fd-12",
-      "football_data_team_id": 12,
-      "team_name": "SV Werder Bremen",
-      "position": null,
-      "nationality": "Turkey",
-      "value": 11
-    },
-    {
       "player_id": "fdp-33242",
       "football_data_player_id": 33242,
       "player_name": "Ermedin Demirovic",
@@ -1960,28 +2378,6 @@
       "team_name": "VfB Stuttgart",
       "position": null,
       "nationality": "Bosnia-Herzegovina",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-175951",
-      "football_data_player_id": 175951,
-      "player_name": "Ezechiel Banzuzi",
-      "team_id": "fd-721",
-      "football_data_team_id": 721,
-      "team_name": "RB Leipzig",
-      "position": null,
-      "nationality": "Netherlands",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-152692",
-      "football_data_player_id": 152692,
-      "player_name": "Fabian Rieder",
-      "team_id": "fd-16",
-      "football_data_team_id": 16,
-      "team_name": "FC Augsburg",
-      "position": null,
-      "nationality": "Switzerland",
       "value": 11
     },
     {
@@ -2040,105 +2436,6 @@
       "value": 11
     },
     {
-      "player_id": "fdp-202532",
-      "football_data_player_id": 202532,
-      "player_name": "Ibrahim Maza",
-      "team_id": "fd-3",
-      "football_data_team_id": 3,
-      "team_name": "Bayer 04 Leverkusen",
-      "position": null,
-      "nationality": "Algeria",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-156629",
-      "football_data_player_id": 156629,
-      "player_name": "Igor Matanovic",
-      "team_id": "fd-17",
-      "football_data_team_id": 17,
-      "team_name": "SC Freiburg",
-      "position": null,
-      "nationality": "Croatia",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-9489",
-      "football_data_player_id": 9489,
-      "player_name": "Janik Haberer",
-      "team_id": "fd-28",
-      "football_data_team_id": 28,
-      "team_name": "1. FC Union Berlin",
-      "position": null,
-      "nationality": "Germany",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-82404",
-      "football_data_player_id": 82404,
-      "player_name": "Jonathan Burkardt",
-      "team_id": "fd-19",
-      "football_data_team_id": 19,
-      "team_name": "Eintracht Frankfurt",
-      "position": null,
-      "nationality": "Germany",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-82442",
-      "football_data_player_id": 82442,
-      "player_name": "Joseph Scally",
-      "team_id": "fd-18",
-      "football_data_team_id": 18,
-      "team_name": "Borussia Mönchengladbach",
-      "position": null,
-      "nationality": "USA",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-206319",
-      "football_data_player_id": 206319,
-      "player_name": "Leon Avdullahu",
-      "team_id": "fd-2",
-      "football_data_team_id": 2,
-      "team_name": "TSG 1899 Hoffenheim",
-      "position": null,
-      "nationality": "Kosovo",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-152811",
-      "football_data_player_id": 152811,
-      "player_name": "Leopold Querfeld",
-      "team_id": "fd-28",
-      "football_data_team_id": 28,
-      "team_name": "1. FC Union Berlin",
-      "position": null,
-      "nationality": "Austria",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-327",
-      "football_data_player_id": 327,
-      "player_name": "Linton Maina",
-      "team_id": "fd-1",
-      "football_data_team_id": 1,
-      "team_name": "1. FC Köln",
-      "position": null,
-      "nationality": "Germany",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-7532",
-      "football_data_player_id": 7532,
-      "player_name": "Ludovit Reis",
-      "team_id": "fd-12",
-      "football_data_team_id": 12,
-      "team_name": "SV Werder Bremen",
-      "position": null,
-      "nationality": "Netherlands",
-      "value": 11
-    },
-    {
       "player_id": "fdp-98330",
       "football_data_player_id": 98330,
       "player_name": "Lukas Petkov",
@@ -2147,17 +2444,6 @@
       "team_name": "SV 07 Elversberg",
       "position": null,
       "nationality": "Bulgaria",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-65441",
-      "football_data_player_id": 65441,
-      "player_name": "Marius Bülter",
-      "team_id": "fd-1",
-      "football_data_team_id": 1,
-      "team_name": "1. FC Köln",
-      "position": null,
-      "nationality": "Germany",
       "value": 11
     },
     {
@@ -2183,28 +2469,6 @@
       "value": 11
     },
     {
-      "player_id": "fdp-9452",
-      "football_data_player_id": 9452,
-      "player_name": "Maximilian Eggestein",
-      "team_id": "fd-17",
-      "football_data_team_id": 17,
-      "team_name": "SC Freiburg",
-      "position": null,
-      "nationality": "Germany",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-6661",
-      "football_data_player_id": 6661,
-      "player_name": "Michael Gregoritsch",
-      "team_id": "fd-16",
-      "football_data_team_id": 16,
-      "team_name": "FC Augsburg",
-      "position": null,
-      "nationality": "Austria",
-      "value": 11
-    },
-    {
       "player_id": "fdp-113765",
       "football_data_player_id": 113765,
       "player_name": "Michael Olise",
@@ -2216,201 +2480,58 @@
       "value": 11
     },
     {
-      "player_id": "fdp-304",
-      "football_data_player_id": 304,
-      "player_name": "Niclas Füllkrug",
-      "team_id": "fd-12",
-      "football_data_team_id": 12,
-      "team_name": "SV Werder Bremen",
+      "player_id": "fdp-247659",
+      "football_data_player_id": 247659,
+      "player_name": "Said El Mala",
+      "team_id": "fd-1",
+      "football_data_team_id": 1,
+      "team_name": "1. FC Köln",
       "position": null,
       "nationality": "Germany",
       "value": 11
     },
     {
-      "player_id": "fdp-154228",
-      "football_data_player_id": 154228,
-      "player_name": "Nicolás Ezequiel Fernández",
-      "team_id": "fd-3",
-      "football_data_team_id": 3,
-      "team_name": "Bayer 04 Leverkusen",
-      "position": null,
-      "nationality": "Argentina",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-1826",
-      "football_data_player_id": 1826,
-      "player_name": "Patrik Schick",
-      "team_id": "fd-3",
-      "football_data_team_id": 3,
-      "team_name": "Bayer 04 Leverkusen",
-      "position": null,
-      "nationality": "Czech Republic",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-45593",
-      "football_data_player_id": 45593,
-      "player_name": "Phillip Tietz",
-      "team_id": "fd-15",
-      "football_data_team_id": 15,
-      "team_name": "1. FSV Mainz 05",
+      "player_id": "fdp-123277",
+      "football_data_player_id": 123277,
+      "player_name": "Yannik Engelhardt",
+      "team_id": "fd-17",
+      "football_data_team_id": 17,
+      "team_name": "SC Freiburg",
       "position": null,
       "nationality": "Germany",
       "value": 11
     },
     {
-      "player_id": "fdp-137302",
-      "football_data_player_id": 137302,
-      "player_name": "Ransford Königsdörffer",
-      "team_id": "fd-15",
-      "football_data_team_id": 15,
-      "team_name": "1. FSV Mainz 05",
-      "position": null,
-      "nationality": "Ghana",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-6634",
-      "football_data_player_id": 6634,
-      "player_name": "Ridle Baku",
-      "team_id": "fd-721",
-      "football_data_team_id": 721,
-      "team_name": "RB Leipzig",
-      "position": null,
-      "nationality": "Germany",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-65692",
-      "football_data_player_id": 65692,
-      "player_name": "Robin Fellhauer",
-      "team_id": "fd-16",
-      "football_data_team_id": 16,
-      "team_name": "FC Augsburg",
-      "position": null,
-      "nationality": "Germany",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-178772",
-      "football_data_player_id": 178772,
-      "player_name": "Rodrigo Ribeiro",
-      "team_id": "fd-16",
-      "football_data_team_id": 16,
-      "team_name": "FC Augsburg",
-      "position": null,
-      "nationality": "Portugal",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-7633",
-      "football_data_player_id": 7633,
-      "player_name": "Sheraldo Becker",
-      "team_id": "fd-15",
-      "football_data_team_id": 15,
-      "team_name": "1. FSV Mainz 05",
-      "position": null,
-      "nationality": "Suriname",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-48988",
-      "football_data_player_id": 48988,
-      "player_name": "Shuto Machino",
-      "team_id": "fd-18",
-      "football_data_team_id": 18,
-      "team_name": "Borussia Mönchengladbach",
+      "player_id": "fdp-145293",
+      "football_data_player_id": 145293,
+      "player_name": "Yuito Suzuki",
+      "team_id": "fd-17",
+      "football_data_team_id": 17,
+      "team_name": "SC Freiburg",
       "position": null,
       "nationality": "Japan",
       "value": 11
     },
     {
-      "player_id": "fdp-113427",
-      "football_data_player_id": 113427,
-      "player_name": "Terem Moffi",
-      "team_id": "fd-7",
-      "football_data_team_id": 7,
-      "team_name": "Hamburger SV",
-      "position": null,
-      "nationality": "Nigeria",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-211796",
-      "football_data_player_id": 211796,
-      "player_name": "Tidiam Gomis",
-      "team_id": "fd-721",
-      "football_data_team_id": 721,
-      "team_name": "RB Leipzig",
-      "position": null,
-      "nationality": "France",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-7029",
-      "football_data_player_id": 7029,
-      "player_name": "Tim Skarke",
-      "team_id": "fd-28",
-      "football_data_team_id": 28,
-      "team_name": "1. FC Union Berlin",
-      "position": null,
-      "nationality": "Germany",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-282450",
-      "football_data_player_id": 282450,
-      "player_name": "Wael Mohya",
-      "team_id": "fd-18",
-      "football_data_team_id": 18,
-      "team_name": "Borussia Mönchengladbach",
-      "position": null,
-      "nationality": "Germany",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-9537",
-      "football_data_player_id": 9537,
-      "player_name": "Willi Orban",
-      "team_id": "fd-721",
-      "football_data_team_id": 721,
-      "team_name": "RB Leipzig",
-      "position": null,
-      "nationality": "Hungary",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-192207",
-      "football_data_player_id": 192207,
-      "player_name": "Younes Ebnoutalib",
-      "team_id": "fd-19",
-      "football_data_team_id": 19,
-      "team_name": "Eintracht Frankfurt",
-      "position": null,
-      "nationality": "Germany",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-150647",
-      "football_data_player_id": 150647,
-      "player_name": "Benedict Hollerbach",
-      "team_id": "fd-15",
-      "football_data_team_id": 15,
-      "team_name": "1. FSV Mainz 05",
+      "player_id": "fdp-177525",
+      "football_data_player_id": 177525,
+      "player_name": "Bambase Conte",
+      "team_id": "fd-2",
+      "football_data_team_id": 2,
+      "team_name": "TSG 1899 Hoffenheim",
       "position": null,
       "nationality": "Germany",
       "value": 10
     },
     {
-      "player_id": "fdp-8484",
-      "football_data_player_id": 8484,
-      "player_name": "Christopher Nkunku",
-      "team_id": "fd-721",
-      "football_data_team_id": 721,
-      "team_name": "RB Leipzig",
+      "player_id": "fdp-193605",
+      "football_data_player_id": 193605,
+      "player_name": "Can Uzun",
+      "team_id": "fd-19",
+      "football_data_team_id": 19,
+      "team_name": "Eintracht Frankfurt",
       "position": null,
-      "nationality": "France",
+      "nationality": "Turkey",
       "value": 10
     },
     {
@@ -2425,6 +2546,28 @@
       "value": 10
     },
     {
+      "player_id": "fdp-1858",
+      "football_data_player_id": 1858,
+      "player_name": "Emmanuel Latte Lath",
+      "team_id": "fd-28",
+      "football_data_team_id": 28,
+      "team_name": "1. FC Union Berlin",
+      "position": null,
+      "nationality": "Ivory Coast",
+      "value": 10
+    },
+    {
+      "player_id": "fdp-9522",
+      "football_data_player_id": 9522,
+      "player_name": "Florian Neuhaus",
+      "team_id": "fd-18",
+      "football_data_team_id": 18,
+      "team_name": "Borussia Mönchengladbach",
+      "position": null,
+      "nationality": "Germany",
+      "value": 10
+    },
+    {
       "player_id": "fdp-8004",
       "football_data_player_id": 8004,
       "player_name": "Harry Kane",
@@ -2436,14 +2579,14 @@
       "value": 10
     },
     {
-      "player_id": "fdp-44463",
-      "football_data_player_id": 44463,
-      "player_name": "Isac Lidberg",
-      "team_id": "fd-18",
-      "football_data_team_id": 18,
-      "team_name": "Borussia Mönchengladbach",
+      "player_id": "fdp-61630",
+      "football_data_player_id": 61630,
+      "player_name": "Marco Grüll",
+      "team_id": "fd-12",
+      "football_data_team_id": 12,
+      "team_name": "SV Werder Bremen",
       "position": null,
-      "nationality": "Sweden",
+      "nationality": "Austria",
       "value": 10
     },
     {
@@ -2469,6 +2612,17 @@
       "value": 10
     },
     {
+      "player_id": "fdp-6576",
+      "football_data_player_id": 6576,
+      "player_name": "Philipp Mwene",
+      "team_id": "fd-15",
+      "football_data_team_id": 15,
+      "team_name": "1. FSV Mainz 05",
+      "position": null,
+      "nationality": "Austria",
+      "value": 10
+    },
+    {
       "player_id": "fdp-1847",
       "football_data_player_id": 1847,
       "player_name": "Robin Gosens",
@@ -2480,105 +2634,6 @@
       "value": 10
     },
     {
-      "player_id": "fdp-247659",
-      "football_data_player_id": 247659,
-      "player_name": "Said El Mala",
-      "team_id": "fd-1",
-      "football_data_team_id": 1,
-      "team_name": "1. FC Köln",
-      "position": null,
-      "nationality": "Germany",
-      "value": 10
-    },
-    {
-      "player_id": "fdp-123277",
-      "football_data_player_id": 123277,
-      "player_name": "Yannik Engelhardt",
-      "team_id": "fd-17",
-      "football_data_team_id": 17,
-      "team_name": "SC Freiburg",
-      "position": null,
-      "nationality": "Germany",
-      "value": 10
-    },
-    {
-      "player_id": "fdp-145293",
-      "football_data_player_id": 145293,
-      "player_name": "Yuito Suzuki",
-      "team_id": "fd-17",
-      "football_data_team_id": 17,
-      "team_name": "SC Freiburg",
-      "position": null,
-      "nationality": "Japan",
-      "value": 10
-    },
-    {
-      "player_id": "fdp-177525",
-      "football_data_player_id": 177525,
-      "player_name": "Bambase Conte",
-      "team_id": "fd-2",
-      "football_data_team_id": 2,
-      "team_name": "TSG 1899 Hoffenheim",
-      "position": null,
-      "nationality": "Germany",
-      "value": 9
-    },
-    {
-      "player_id": "fdp-193605",
-      "football_data_player_id": 193605,
-      "player_name": "Can Uzun",
-      "team_id": "fd-19",
-      "football_data_team_id": 19,
-      "team_name": "Eintracht Frankfurt",
-      "position": null,
-      "nationality": "Turkey",
-      "value": 9
-    },
-    {
-      "player_id": "fdp-1858",
-      "football_data_player_id": 1858,
-      "player_name": "Emmanuel Latte Lath",
-      "team_id": "fd-28",
-      "football_data_team_id": 28,
-      "team_name": "1. FC Union Berlin",
-      "position": null,
-      "nationality": "Ivory Coast",
-      "value": 9
-    },
-    {
-      "player_id": "fdp-9522",
-      "football_data_player_id": 9522,
-      "player_name": "Florian Neuhaus",
-      "team_id": "fd-18",
-      "football_data_team_id": 18,
-      "team_name": "Borussia Mönchengladbach",
-      "position": null,
-      "nationality": "Germany",
-      "value": 9
-    },
-    {
-      "player_id": "fdp-61630",
-      "football_data_player_id": 61630,
-      "player_name": "Marco Grüll",
-      "team_id": "fd-12",
-      "football_data_team_id": 12,
-      "team_name": "SV Werder Bremen",
-      "position": null,
-      "nationality": "Austria",
-      "value": 9
-    },
-    {
-      "player_id": "fdp-6576",
-      "football_data_player_id": 6576,
-      "player_name": "Philipp Mwene",
-      "team_id": "fd-15",
-      "football_data_team_id": 15,
-      "team_name": "1. FSV Mainz 05",
-      "position": null,
-      "nationality": "Austria",
-      "value": 9
-    },
-    {
       "player_id": "fdp-178783",
       "football_data_player_id": 178783,
       "player_name": "Romulo Cruz",
@@ -2587,6 +2642,50 @@
       "team_name": "RB Leipzig",
       "position": null,
       "nationality": "Brazil",
+      "value": 10
+    },
+    {
+      "player_id": "fdp-144433",
+      "football_data_player_id": 144433,
+      "player_name": "Tim Lemperle",
+      "team_id": "fd-2",
+      "football_data_team_id": 2,
+      "team_name": "TSG 1899 Hoffenheim",
+      "position": null,
+      "nationality": "Germany",
+      "value": 10
+    },
+    {
+      "player_id": "fdp-246041",
+      "football_data_player_id": 246041,
+      "player_name": "Abdulay Bah",
+      "team_id": "fd-16",
+      "football_data_team_id": 16,
+      "team_name": "FC Augsburg",
+      "position": null,
+      "nationality": "Sierra Leone",
+      "value": 9
+    },
+    {
+      "player_id": "fdp-175963",
+      "football_data_player_id": 175963,
+      "player_name": "Anton Kade",
+      "team_id": "fd-16",
+      "football_data_team_id": 16,
+      "team_name": "FC Augsburg",
+      "position": null,
+      "nationality": "Germany",
+      "value": 9
+    },
+    {
+      "player_id": "fdp-150517",
+      "football_data_player_id": 150517,
+      "player_name": "Rocco Reitz",
+      "team_id": "fd-721",
+      "football_data_team_id": 721,
+      "team_name": "RB Leipzig",
+      "position": null,
+      "nationality": "Germany",
       "value": 9
     },
     {
@@ -2601,47 +2700,36 @@
       "value": 9
     },
     {
-      "player_id": "fdp-144433",
-      "football_data_player_id": 144433,
-      "player_name": "Tim Lemperle",
-      "team_id": "fd-2",
-      "football_data_team_id": 2,
-      "team_name": "TSG 1899 Hoffenheim",
-      "position": null,
-      "nationality": "Germany",
-      "value": 9
-    },
-    {
-      "player_id": "fdp-246041",
-      "football_data_player_id": 246041,
-      "player_name": "Abdulay Bah",
+      "player_id": "fdp-608",
+      "football_data_player_id": 608,
+      "player_name": "Alexis Claude Maurice",
       "team_id": "fd-16",
       "football_data_team_id": 16,
       "team_name": "FC Augsburg",
       "position": null,
-      "nationality": "Sierra Leone",
+      "nationality": "France",
       "value": 8
     },
     {
-      "player_id": "fdp-175963",
-      "football_data_player_id": 175963,
-      "player_name": "Anton Kade",
-      "team_id": "fd-16",
-      "football_data_team_id": 16,
-      "team_name": "FC Augsburg",
+      "player_id": "fdp-727",
+      "football_data_player_id": 727,
+      "player_name": "Franck Honorat",
+      "team_id": "fd-18",
+      "football_data_team_id": 18,
+      "team_name": "Borussia Mönchengladbach",
       "position": null,
-      "nationality": "Germany",
+      "nationality": "France",
       "value": 8
     },
     {
-      "player_id": "fdp-152726",
-      "football_data_player_id": 152726,
-      "player_name": "Eric Martel",
-      "team_id": "fd-15",
-      "football_data_team_id": 15,
-      "team_name": "1. FSV Mainz 05",
+      "player_id": "fdp-188201",
+      "football_data_player_id": 188201,
+      "player_name": "Hugo Bolin",
+      "team_id": "fd-18",
+      "football_data_team_id": 18,
+      "team_name": "Borussia Mönchengladbach",
       "position": null,
-      "nationality": "Germany",
+      "nationality": "Sweden",
       "value": 8
     },
     {
@@ -2678,14 +2766,14 @@
       "value": 8
     },
     {
-      "player_id": "fdp-150517",
-      "football_data_player_id": 150517,
-      "player_name": "Rocco Reitz",
-      "team_id": "fd-721",
-      "football_data_team_id": 721,
-      "team_name": "RB Leipzig",
+      "player_id": "fdp-102974",
+      "football_data_player_id": 102974,
+      "player_name": "Nicolás Capaldo",
+      "team_id": "fd-7",
+      "football_data_team_id": 7,
+      "team_name": "Hamburger SV",
       "position": null,
-      "nationality": "Germany",
+      "nationality": "Argentina",
       "value": 8
     },
     {
@@ -2700,50 +2788,6 @@
       "value": 8
     },
     {
-      "player_id": "fdp-608",
-      "football_data_player_id": 608,
-      "player_name": "Alexis Claude Maurice",
-      "team_id": "fd-16",
-      "football_data_team_id": 16,
-      "team_name": "FC Augsburg",
-      "position": null,
-      "nationality": "France",
-      "value": 7
-    },
-    {
-      "player_id": "fdp-727",
-      "football_data_player_id": 727,
-      "player_name": "Franck Honorat",
-      "team_id": "fd-18",
-      "football_data_team_id": 18,
-      "team_name": "Borussia Mönchengladbach",
-      "position": null,
-      "nationality": "France",
-      "value": 7
-    },
-    {
-      "player_id": "fdp-188201",
-      "football_data_player_id": 188201,
-      "player_name": "Hugo Bolin",
-      "team_id": "fd-18",
-      "football_data_team_id": 18,
-      "team_name": "Borussia Mönchengladbach",
-      "position": null,
-      "nationality": "Sweden",
-      "value": 7
-    },
-    {
-      "player_id": "fdp-102974",
-      "football_data_player_id": 102974,
-      "player_name": "Nicolás Capaldo",
-      "team_id": "fd-7",
-      "football_data_team_id": 7,
-      "team_name": "Hamburger SV",
-      "position": null,
-      "nationality": "Argentina",
-      "value": 7
-    },
-    {
       "player_id": "fdp-113457",
       "football_data_player_id": 113457,
       "player_name": "Alexander Prass",
@@ -2752,7 +2796,7 @@
       "team_name": "TSG 1899 Hoffenheim",
       "position": null,
       "nationality": "Austria",
-      "value": 6
+      "value": 7
     },
     {
       "player_id": "fdp-274045",
@@ -2763,6 +2807,28 @@
       "team_name": "Bayer 04 Leverkusen",
       "position": null,
       "nationality": "Cameroon",
+      "value": 7
+    },
+    {
+      "player_id": "fdp-7772",
+      "football_data_player_id": 7772,
+      "player_name": "Ragnar Ache",
+      "team_id": "fd-1",
+      "football_data_team_id": 1,
+      "team_name": "1. FC Köln",
+      "position": null,
+      "nationality": "Germany",
+      "value": 7
+    },
+    {
+      "player_id": "fdp-56829",
+      "football_data_player_id": 56829,
+      "player_name": "Christoph Baumgartner",
+      "team_id": "fd-721",
+      "football_data_team_id": 721,
+      "team_name": "RB Leipzig",
+      "position": null,
+      "nationality": "Austria",
       "value": 6
     },
     {
@@ -2786,28 +2852,6 @@
       "position": null,
       "nationality": "Switzerland",
       "value": 6
-    },
-    {
-      "player_id": "fdp-7772",
-      "football_data_player_id": 7772,
-      "player_name": "Ragnar Ache",
-      "team_id": "fd-1",
-      "football_data_team_id": 1,
-      "team_name": "1. FC Köln",
-      "position": null,
-      "nationality": "Germany",
-      "value": 6
-    },
-    {
-      "player_id": "fdp-56829",
-      "football_data_player_id": 56829,
-      "player_name": "Christoph Baumgartner",
-      "team_id": "fd-721",
-      "football_data_team_id": 721,
-      "team_name": "RB Leipzig",
-      "position": null,
-      "nationality": "Austria",
-      "value": 5
     },
     {
       "player_id": "fdp-144393",
