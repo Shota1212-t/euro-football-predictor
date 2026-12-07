@@ -8,7 +8,7 @@
     "season_end": "2027-05-30",
     "current_matchday": 14,
     "source": "football-data.org",
-    "updated_at": "2026-12-06T08:07:24.756145+00:00",
+    "updated_at": "2026-12-07T08:55:04.603702+00:00",
     "state": "available",
     "message": null,
     "available_types": [
@@ -53,6 +53,17 @@
       "team_name": "Leeds United FC",
       "position": null,
       "nationality": "England",
+      "value": 7
+    },
+    {
+      "player_id": "fdp-171995",
+      "football_data_player_id": 171995,
+      "player_name": "Thierno Barry",
+      "team_id": "fd-62",
+      "football_data_team_id": 62,
+      "team_name": "Everton FC",
+      "position": null,
+      "nationality": "France",
       "value": 7
     },
     {
@@ -108,17 +119,6 @@
       "team_name": "Hull City AFC",
       "position": null,
       "nationality": "Scotland",
-      "value": 6
-    },
-    {
-      "player_id": "fdp-171995",
-      "football_data_player_id": 171995,
-      "player_name": "Thierno Barry",
-      "team_id": "fd-62",
-      "football_data_team_id": 62,
-      "team_name": "Everton FC",
-      "position": null,
-      "nationality": "France",
       "value": 6
     },
     {
@@ -240,6 +240,17 @@
       "team_name": "Brentford FC",
       "position": null,
       "nationality": "Germany",
+      "value": 4
+    },
+    {
+      "player_id": "fdp-140194",
+      "football_data_player_id": 140194,
+      "player_name": "Kiernan Dewsbury Hall",
+      "team_id": "fd-62",
+      "football_data_team_id": 62,
+      "team_name": "Everton FC",
+      "position": null,
+      "nationality": "England",
       "value": 4
     },
     {
@@ -438,17 +449,6 @@
       "team_name": "Crystal Palace FC",
       "position": null,
       "nationality": "Norway",
-      "value": 3
-    },
-    {
-      "player_id": "fdp-140194",
-      "football_data_player_id": 140194,
-      "player_name": "Kiernan Dewsbury Hall",
-      "team_id": "fd-62",
-      "football_data_team_id": 62,
-      "team_name": "Everton FC",
-      "position": null,
-      "nationality": "England",
       "value": 3
     },
     {
@@ -727,6 +727,17 @@
       "value": 2
     },
     {
+      "player_id": "fdp-23128",
+      "football_data_player_id": 23128,
+      "player_name": "Gabriel Magalhães",
+      "team_id": "fd-57",
+      "football_data_team_id": 57,
+      "team_name": "Arsenal FC",
+      "position": null,
+      "nationality": "Brazil",
+      "value": 2
+    },
+    {
       "player_id": "fdp-256339",
       "football_data_player_id": 256339,
       "player_name": "Igor Jesus",
@@ -977,17 +988,6 @@
       "team_name": "Leeds United FC",
       "position": null,
       "nationality": "Germany",
-      "value": 1
-    },
-    {
-      "player_id": "fdp-9053",
-      "football_data_player_id": 9053,
-      "player_name": "Chuba Akpom",
-      "team_id": "fd-349",
-      "football_data_team_id": 349,
-      "team_name": "Ipswich Town FC",
-      "position": null,
-      "nationality": "England",
       "value": 1
     },
     {
@@ -1741,6 +1741,17 @@
       "value": 1
     },
     {
+      "player_id": "fdp-138036",
+      "football_data_player_id": 138036,
+      "player_name": "Rodrigo Muniz",
+      "team_id": "fd-63",
+      "football_data_team_id": 63,
+      "team_name": "Fulham FC",
+      "position": null,
+      "nationality": "Brazil",
+      "value": 1
+    },
+    {
       "player_id": "fdp-172738",
       "football_data_player_id": 172738,
       "player_name": "Romeo Lavia",
@@ -1897,6 +1908,28 @@
       "value": 14
     },
     {
+      "player_id": "fdp-7878",
+      "football_data_player_id": 7878,
+      "player_name": "Dominic Solanke",
+      "team_id": "fd-73",
+      "football_data_team_id": 73,
+      "team_name": "Tottenham Hotspur FC",
+      "position": null,
+      "nationality": "England",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-4032",
+      "football_data_player_id": 4032,
+      "player_name": "Eberechi Eze",
+      "team_id": "fd-57",
+      "football_data_team_id": 57,
+      "team_name": "Arsenal FC",
+      "position": null,
+      "nationality": "England",
+      "value": 14
+    },
+    {
       "player_id": "fdp-176628",
       "football_data_player_id": 176628,
       "player_name": "Emersonn",
@@ -1952,6 +1985,39 @@
       "value": 14
     },
     {
+      "player_id": "fdp-23128",
+      "football_data_player_id": 23128,
+      "player_name": "Gabriel Magalhães",
+      "team_id": "fd-57",
+      "football_data_team_id": 57,
+      "team_name": "Arsenal FC",
+      "position": null,
+      "nationality": "Brazil",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-217658",
+      "football_data_player_id": 217658,
+      "player_name": "Gonzalo García",
+      "team_id": "fd-63",
+      "football_data_team_id": 63,
+      "team_name": "Fulham FC",
+      "position": null,
+      "nationality": "Spain",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-8076",
+      "football_data_player_id": 8076,
+      "player_name": "Harvey Barnes",
+      "team_id": "fd-67",
+      "football_data_team_id": 67,
+      "team_name": "Newcastle United FC",
+      "position": null,
+      "nationality": "England",
+      "value": 14
+    },
+    {
       "player_id": "fdp-4158",
       "football_data_player_id": 4158,
       "player_name": "Jack Clarke",
@@ -1974,6 +2040,28 @@
       "value": 14
     },
     {
+      "player_id": "fdp-98566",
+      "football_data_player_id": 98566,
+      "player_name": "Jan Paul van Hecke",
+      "team_id": "fd-73",
+      "football_data_team_id": 73,
+      "team_name": "Tottenham Hotspur FC",
+      "position": null,
+      "nationality": "Netherlands",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-7798",
+      "football_data_player_id": 7798,
+      "player_name": "Joe Willock",
+      "team_id": "fd-67",
+      "football_data_team_id": 67,
+      "team_name": "Newcastle United FC",
+      "position": null,
+      "nationality": "England",
+      "value": 14
+    },
+    {
       "player_id": "fdp-34646",
       "football_data_player_id": 34646,
       "player_name": "John McGinn",
@@ -1982,6 +2070,17 @@
       "team_name": "Aston Villa FC",
       "position": null,
       "nationality": "Scotland",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-246418",
+      "football_data_player_id": 246418,
+      "player_name": "Joshua King",
+      "team_id": "fd-63",
+      "football_data_team_id": 63,
+      "team_name": "Fulham FC",
+      "position": null,
+      "nationality": "England",
       "value": 14
     },
     {
@@ -2007,6 +2106,17 @@
       "value": 14
     },
     {
+      "player_id": "fdp-171",
+      "football_data_player_id": 171,
+      "player_name": "Kai Havertz",
+      "team_id": "fd-57",
+      "football_data_team_id": 57,
+      "team_name": "Arsenal FC",
+      "position": null,
+      "nationality": "Germany",
+      "value": 14
+    },
+    {
       "player_id": "fdp-101910",
       "football_data_player_id": 101910,
       "player_name": "Keane Lewis-Potter",
@@ -2026,6 +2136,17 @@
       "team_name": "Brentford FC",
       "position": null,
       "nationality": "Germany",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-140194",
+      "football_data_player_id": 140194,
+      "player_name": "Kiernan Dewsbury Hall",
+      "team_id": "fd-62",
+      "football_data_team_id": 62,
+      "team_name": "Everton FC",
+      "position": null,
+      "nationality": "England",
       "value": 14
     },
     {
@@ -2073,6 +2194,17 @@
       "value": 14
     },
     {
+      "player_id": "fdp-7427",
+      "football_data_player_id": 7427,
+      "player_name": "Martin Ødegaard",
+      "team_id": "fd-57",
+      "football_data_team_id": 57,
+      "team_name": "Arsenal FC",
+      "position": null,
+      "nationality": "Norway",
+      "value": 14
+    },
+    {
       "player_id": "fdp-30842",
       "football_data_player_id": 30842,
       "player_name": "Matheus Cunha",
@@ -2117,6 +2249,28 @@
       "value": 14
     },
     {
+      "player_id": "fdp-187375",
+      "football_data_player_id": 187375,
+      "player_name": "Nilson Angulo",
+      "team_id": "fd-71",
+      "football_data_team_id": 71,
+      "team_name": "Sunderland AFC",
+      "position": null,
+      "nationality": "Ecuador",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-167720",
+      "football_data_player_id": 167720,
+      "player_name": "Noni Madueke",
+      "team_id": "fd-57",
+      "football_data_team_id": 57,
+      "team_name": "Arsenal FC",
+      "position": null,
+      "nationality": "England",
+      "value": 14
+    },
+    {
       "player_id": "fdp-8273",
       "football_data_player_id": 8273,
       "player_name": "Pascal Groß",
@@ -2136,6 +2290,17 @@
       "team_name": "Chelsea FC",
       "position": null,
       "nationality": "Portugal",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-138036",
+      "football_data_player_id": 138036,
+      "player_name": "Rodrigo Muniz",
+      "team_id": "fd-63",
+      "football_data_team_id": 63,
+      "team_name": "Fulham FC",
+      "position": null,
+      "nationality": "Brazil",
       "value": 14
     },
     {
@@ -2183,6 +2348,28 @@
       "value": 14
     },
     {
+      "player_id": "fdp-171995",
+      "football_data_player_id": 171995,
+      "player_name": "Thierno Barry",
+      "team_id": "fd-62",
+      "football_data_team_id": 62,
+      "team_name": "Everton FC",
+      "position": null,
+      "nationality": "France",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-612",
+      "football_data_player_id": 612,
+      "player_name": "Yoane Wissa",
+      "team_id": "fd-67",
+      "football_data_team_id": 67,
+      "team_name": "Newcastle United FC",
+      "position": null,
+      "nationality": "Congo DR",
+      "value": 14
+    },
+    {
       "player_id": "fdp-6486",
       "football_data_player_id": 6486,
       "player_name": "Alexander Isak",
@@ -2216,36 +2403,14 @@
       "value": 13
     },
     {
-      "player_id": "fdp-9053",
-      "football_data_player_id": 9053,
-      "player_name": "Chuba Akpom",
-      "team_id": "fd-349",
-      "football_data_team_id": 349,
-      "team_name": "Ipswich Town FC",
-      "position": null,
-      "nationality": "England",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-7878",
-      "football_data_player_id": 7878,
-      "player_name": "Dominic Solanke",
-      "team_id": "fd-73",
-      "football_data_team_id": 73,
-      "team_name": "Tottenham Hotspur FC",
-      "position": null,
-      "nationality": "England",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-4032",
-      "football_data_player_id": 4032,
-      "player_name": "Eberechi Eze",
+      "player_id": "fdp-1684",
+      "football_data_player_id": 1684,
+      "player_name": "Bruno Guimarães",
       "team_id": "fd-57",
       "football_data_team_id": 57,
       "team_name": "Arsenal FC",
       "position": null,
-      "nationality": "England",
+      "nationality": "Brazil",
       "value": 13
     },
     {
@@ -2260,39 +2425,6 @@
       "value": 13
     },
     {
-      "player_id": "fdp-217658",
-      "football_data_player_id": 217658,
-      "player_name": "Gonzalo García",
-      "team_id": "fd-63",
-      "football_data_team_id": 63,
-      "team_name": "Fulham FC",
-      "position": null,
-      "nationality": "Spain",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-8076",
-      "football_data_player_id": 8076,
-      "player_name": "Harvey Barnes",
-      "team_id": "fd-67",
-      "football_data_team_id": 67,
-      "team_name": "Newcastle United FC",
-      "position": null,
-      "nationality": "England",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-98566",
-      "football_data_player_id": 98566,
-      "player_name": "Jan Paul van Hecke",
-      "team_id": "fd-73",
-      "football_data_team_id": 73,
-      "team_name": "Tottenham Hotspur FC",
-      "position": null,
-      "nationality": "Netherlands",
-      "value": 13
-    },
-    {
       "player_id": "fdp-4184",
       "football_data_player_id": 4184,
       "player_name": "Jayden Bogle",
@@ -2301,61 +2433,6 @@
       "team_name": "Leeds United FC",
       "position": null,
       "nationality": "England",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-7798",
-      "football_data_player_id": 7798,
-      "player_name": "Joe Willock",
-      "team_id": "fd-67",
-      "football_data_team_id": 67,
-      "team_name": "Newcastle United FC",
-      "position": null,
-      "nationality": "England",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-246418",
-      "football_data_player_id": 246418,
-      "player_name": "Joshua King",
-      "team_id": "fd-63",
-      "football_data_team_id": 63,
-      "team_name": "Fulham FC",
-      "position": null,
-      "nationality": "England",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-171",
-      "football_data_player_id": 171,
-      "player_name": "Kai Havertz",
-      "team_id": "fd-57",
-      "football_data_team_id": 57,
-      "team_name": "Arsenal FC",
-      "position": null,
-      "nationality": "Germany",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-140194",
-      "football_data_player_id": 140194,
-      "player_name": "Kiernan Dewsbury Hall",
-      "team_id": "fd-62",
-      "football_data_team_id": 62,
-      "team_name": "Everton FC",
-      "position": null,
-      "nationality": "England",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-7427",
-      "football_data_player_id": 7427,
-      "player_name": "Martin Ødegaard",
-      "team_id": "fd-57",
-      "football_data_team_id": 57,
-      "team_name": "Arsenal FC",
-      "position": null,
-      "nationality": "Norway",
       "value": 13
     },
     {
@@ -2392,17 +2469,6 @@
       "value": 13
     },
     {
-      "player_id": "fdp-187375",
-      "football_data_player_id": 187375,
-      "player_name": "Nilson Angulo",
-      "team_id": "fd-71",
-      "football_data_team_id": 71,
-      "team_name": "Sunderland AFC",
-      "position": null,
-      "nationality": "Ecuador",
-      "value": 13
-    },
-    {
       "player_id": "fdp-16058",
       "football_data_player_id": 16058,
       "player_name": "Noah Okafor",
@@ -2411,17 +2477,6 @@
       "team_name": "Leeds United FC",
       "position": null,
       "nationality": "Switzerland",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-167720",
-      "football_data_player_id": 167720,
-      "player_name": "Noni Madueke",
-      "team_id": "fd-57",
-      "football_data_team_id": 57,
-      "team_name": "Arsenal FC",
-      "position": null,
-      "nationality": "England",
       "value": 13
     },
     {
@@ -2442,28 +2497,6 @@
       "team_id": "fd-65",
       "football_data_team_id": 65,
       "team_name": "Manchester City FC",
-      "position": null,
-      "nationality": "France",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-138036",
-      "football_data_player_id": 138036,
-      "player_name": "Rodrigo Muniz",
-      "team_id": "fd-63",
-      "football_data_team_id": 63,
-      "team_name": "Fulham FC",
-      "position": null,
-      "nationality": "Brazil",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-171995",
-      "football_data_player_id": 171995,
-      "player_name": "Thierno Barry",
-      "team_id": "fd-62",
-      "football_data_team_id": 62,
-      "team_name": "Everton FC",
       "position": null,
       "nationality": "France",
       "value": 13
@@ -2522,28 +2555,6 @@
       "position": null,
       "nationality": "Spain",
       "value": 13
-    },
-    {
-      "player_id": "fdp-612",
-      "football_data_player_id": 612,
-      "player_name": "Yoane Wissa",
-      "team_id": "fd-67",
-      "football_data_team_id": 67,
-      "team_name": "Newcastle United FC",
-      "position": null,
-      "nationality": "Congo DR",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-1684",
-      "football_data_player_id": 1684,
-      "player_name": "Bruno Guimarães",
-      "team_id": "fd-57",
-      "football_data_team_id": 57,
-      "team_name": "Arsenal FC",
-      "position": null,
-      "nationality": "Brazil",
-      "value": 12
     },
     {
       "player_id": "fdp-8251",
@@ -2612,6 +2623,17 @@
       "value": 12
     },
     {
+      "player_id": "fdp-83599",
+      "football_data_player_id": 83599,
+      "player_name": "Wilson Isidor",
+      "team_id": "fd-71",
+      "football_data_team_id": 71,
+      "team_name": "Sunderland AFC",
+      "position": null,
+      "nationality": "Haiti",
+      "value": 12
+    },
+    {
       "player_id": "fdp-67893",
       "football_data_player_id": 67893,
       "player_name": "Zian Flemming",
@@ -2621,6 +2643,17 @@
       "position": null,
       "nationality": "Netherlands",
       "value": 12
+    },
+    {
+      "player_id": "fdp-3992",
+      "football_data_player_id": 3992,
+      "player_name": "James Maddison",
+      "team_id": "fd-73",
+      "football_data_team_id": 73,
+      "team_name": "Tottenham Hotspur FC",
+      "position": null,
+      "nationality": "England",
+      "value": 11
     },
     {
       "player_id": "fdp-3316",
@@ -2689,17 +2722,6 @@
       "value": 11
     },
     {
-      "player_id": "fdp-83599",
-      "football_data_player_id": 83599,
-      "player_name": "Wilson Isidor",
-      "team_id": "fd-71",
-      "football_data_team_id": 71,
-      "team_name": "Sunderland AFC",
-      "position": null,
-      "nationality": "Haiti",
-      "value": 11
-    },
-    {
       "player_id": "fdp-161088",
       "football_data_player_id": 161088,
       "player_name": "Alex Scott",
@@ -2708,6 +2730,17 @@
       "team_name": "AFC Bournemouth",
       "position": null,
       "nationality": "England",
+      "value": 10
+    },
+    {
+      "player_id": "fdp-166376",
+      "football_data_player_id": 166376,
+      "player_name": "Anthony Elanga",
+      "team_id": "fd-67",
+      "football_data_team_id": 67,
+      "team_name": "Newcastle United FC",
+      "position": null,
+      "nationality": "Sweden",
       "value": 10
     },
     {
@@ -2733,17 +2766,6 @@
       "value": 10
     },
     {
-      "player_id": "fdp-3992",
-      "football_data_player_id": 3992,
-      "player_name": "James Maddison",
-      "team_id": "fd-73",
-      "football_data_team_id": 73,
-      "team_name": "Tottenham Hotspur FC",
-      "position": null,
-      "nationality": "England",
-      "value": 10
-    },
-    {
       "player_id": "fdp-246670",
       "football_data_player_id": 246670,
       "player_name": "Malick Yalcouyé",
@@ -2753,17 +2775,6 @@
       "position": null,
       "nationality": "Mali",
       "value": 10
-    },
-    {
-      "player_id": "fdp-166376",
-      "football_data_player_id": 166376,
-      "player_name": "Anthony Elanga",
-      "team_id": "fd-67",
-      "football_data_team_id": 67,
-      "team_name": "Newcastle United FC",
-      "position": null,
-      "nationality": "Sweden",
-      "value": 9
     },
     {
       "player_id": "fdp-4417",

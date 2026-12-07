@@ -8,7 +8,7 @@
     "season_end": "2027-05-29",
     "current_matchday": 13,
     "source": "football-data.org",
-    "updated_at": "2026-12-06T08:07:57.771968+00:00",
+    "updated_at": "2026-12-07T08:55:55.409696+00:00",
     "state": "available",
     "message": null,
     "available_types": [
@@ -23,17 +23,6 @@
   },
   "goals": [
     {
-      "player_id": "fdp-8476",
-      "football_data_player_id": 8476,
-      "player_name": "Amine Gouiri",
-      "team_id": "fd-516",
-      "football_data_team_id": 516,
-      "team_name": "Olympique de Marseille",
-      "position": null,
-      "nationality": "Algeria",
-      "value": 9
-    },
-    {
       "player_id": "fdp-149850",
       "football_data_player_id": 149850,
       "player_name": "Esteban Lepaul",
@@ -42,6 +31,17 @@
       "team_name": "Stade Rennais FC 1901",
       "position": null,
       "nationality": "France",
+      "value": 11
+    },
+    {
+      "player_id": "fdp-8476",
+      "football_data_player_id": 8476,
+      "player_name": "Amine Gouiri",
+      "team_id": "fd-516",
+      "football_data_team_id": 516,
+      "team_name": "Olympique de Marseille",
+      "position": null,
+      "nationality": "Algeria",
       "value": 9
     },
     {
@@ -133,6 +133,17 @@
       "value": 6
     },
     {
+      "player_id": "fdp-723",
+      "football_data_player_id": 723,
+      "player_name": "Ludovic Ajorque",
+      "team_id": "fd-512",
+      "football_data_team_id": 512,
+      "team_name": "Stade Brestois 29",
+      "position": null,
+      "nationality": "France",
+      "value": 6
+    },
+    {
       "player_id": "fdp-137515",
       "football_data_player_id": 137515,
       "player_name": "Amine El Ouazzani",
@@ -163,17 +174,6 @@
       "team_name": "Le Havre AC",
       "position": null,
       "nationality": "Nigeria",
-      "value": 5
-    },
-    {
-      "player_id": "fdp-723",
-      "football_data_player_id": 723,
-      "player_name": "Ludovic Ajorque",
-      "team_id": "fd-512",
-      "football_data_team_id": 512,
-      "team_name": "Stade Brestois 29",
-      "position": null,
-      "nationality": "France",
       "value": 5
     },
     {
@@ -617,6 +617,17 @@
       "value": 2
     },
     {
+      "player_id": "fdp-178696",
+      "football_data_player_id": 178696,
+      "player_name": "Lucas Maronnier",
+      "team_id": "fd-531",
+      "football_data_team_id": 531,
+      "team_name": "ES Troyes AC",
+      "position": null,
+      "nationality": "France",
+      "value": 2
+    },
+    {
       "player_id": "fdp-43707",
       "football_data_player_id": 43707,
       "player_name": "Mama Baldé",
@@ -702,6 +713,17 @@
       "team_name": "Stade Brestois 29",
       "position": null,
       "nationality": "Senegal",
+      "value": 2
+    },
+    {
+      "player_id": "fdp-8093",
+      "football_data_player_id": 8093,
+      "player_name": "Pierre Emile Højbjerg",
+      "team_id": "fd-516",
+      "football_data_team_id": 516,
+      "team_name": "Olympique de Marseille",
+      "position": null,
+      "nationality": "Denmark",
       "value": 2
     },
     {
@@ -969,17 +991,6 @@
       "value": 1
     },
     {
-      "player_id": "fdp-178696",
-      "football_data_player_id": 178696,
-      "player_name": "Lucas Maronnier",
-      "team_id": "fd-531",
-      "football_data_team_id": 531,
-      "team_name": "ES Troyes AC",
-      "position": null,
-      "nationality": "France",
-      "value": 1
-    },
-    {
       "player_id": "fdp-187065",
       "football_data_player_id": 187065,
       "player_name": "Malick Fofana",
@@ -997,17 +1008,6 @@
       "team_id": "fd-523",
       "football_data_team_id": 523,
       "team_name": "Olympique Lyonnais",
-      "position": null,
-      "nationality": "Denmark",
-      "value": 1
-    },
-    {
-      "player_id": "fdp-8093",
-      "football_data_player_id": 8093,
-      "player_name": "Pierre Emile Højbjerg",
-      "team_id": "fd-516",
-      "football_data_team_id": 516,
-      "team_name": "Olympique de Marseille",
       "position": null,
       "nationality": "Denmark",
       "value": 1
@@ -1158,6 +1158,17 @@
       "value": 4
     },
     {
+      "player_id": "fdp-366",
+      "football_data_player_id": 366,
+      "player_name": "Corentin Tolisso",
+      "team_id": "fd-523",
+      "football_data_team_id": 523,
+      "team_name": "Olympique Lyonnais",
+      "position": null,
+      "nationality": "France",
+      "value": 4
+    },
+    {
       "player_id": "fdp-245336",
       "football_data_player_id": 245336,
       "player_name": "Gessime Yassine",
@@ -1191,6 +1202,17 @@
       "value": 3
     },
     {
+      "player_id": "fdp-8706",
+      "football_data_player_id": 8706,
+      "player_name": "Adrien Thomasson",
+      "team_id": "fd-529",
+      "football_data_team_id": 529,
+      "team_name": "Stade Rennais FC 1901",
+      "position": null,
+      "nationality": "France",
+      "value": 3
+    },
+    {
       "player_id": "fdp-53397",
       "football_data_player_id": 53397,
       "player_name": "Branco van den Boomen",
@@ -1199,17 +1221,6 @@
       "team_name": "Angers SCO",
       "position": null,
       "nationality": "Netherlands",
-      "value": 3
-    },
-    {
-      "player_id": "fdp-366",
-      "football_data_player_id": 366,
-      "player_name": "Corentin Tolisso",
-      "team_id": "fd-523",
-      "football_data_team_id": 523,
-      "team_name": "Olympique Lyonnais",
-      "position": null,
-      "nationality": "France",
       "value": 3
     },
     {
@@ -1301,17 +1312,6 @@
       "value": 2
     },
     {
-      "player_id": "fdp-8706",
-      "football_data_player_id": 8706,
-      "player_name": "Adrien Thomasson",
-      "team_id": "fd-529",
-      "football_data_team_id": 529,
-      "team_name": "Stade Rennais FC 1901",
-      "position": null,
-      "nationality": "France",
-      "value": 2
-    },
-    {
       "player_id": "fdp-3714",
       "football_data_player_id": 3714,
       "player_name": "Amine Harit",
@@ -1356,6 +1356,17 @@
       "value": 2
     },
     {
+      "player_id": "fdp-723",
+      "football_data_player_id": 723,
+      "player_name": "Ludovic Ajorque",
+      "team_id": "fd-512",
+      "football_data_team_id": 512,
+      "team_name": "Stade Brestois 29",
+      "position": null,
+      "nationality": "France",
+      "value": 2
+    },
+    {
       "player_id": "fdp-8352",
       "football_data_player_id": 8352,
       "player_name": "Maxime López",
@@ -1392,6 +1403,17 @@
       "player_id": "fdp-3540",
       "football_data_player_id": 3540,
       "player_name": "Przemysław Frankowski",
+      "team_id": "fd-529",
+      "football_data_team_id": 529,
+      "team_name": "Stade Rennais FC 1901",
+      "position": null,
+      "nationality": "Poland",
+      "value": 2
+    },
+    {
+      "player_id": "fdp-10201",
+      "football_data_player_id": 10201,
+      "player_name": "Sebastian Szymański",
       "team_id": "fd-529",
       "football_data_team_id": 529,
       "team_name": "Stade Rennais FC 1901",
@@ -1540,6 +1562,17 @@
       "team_name": "Olympique Lyonnais",
       "position": null,
       "nationality": "Ghana",
+      "value": 1
+    },
+    {
+      "player_id": "fdp-149850",
+      "football_data_player_id": 149850,
+      "player_name": "Esteban Lepaul",
+      "team_id": "fd-529",
+      "football_data_team_id": 529,
+      "team_name": "Stade Rennais FC 1901",
+      "position": null,
+      "nationality": "France",
       "value": 1
     },
     {
@@ -1609,17 +1642,6 @@
       "value": 1
     },
     {
-      "player_id": "fdp-723",
-      "football_data_player_id": 723,
-      "player_name": "Ludovic Ajorque",
-      "team_id": "fd-512",
-      "football_data_team_id": 512,
-      "team_name": "Stade Brestois 29",
-      "position": null,
-      "nationality": "France",
-      "value": 1
-    },
-    {
       "player_id": "fdp-43707",
       "football_data_player_id": 43707,
       "player_name": "Mama Baldé",
@@ -1719,17 +1741,6 @@
       "value": 1
     },
     {
-      "player_id": "fdp-10201",
-      "football_data_player_id": 10201,
-      "player_name": "Sebastian Szymański",
-      "team_id": "fd-529",
-      "football_data_team_id": 529,
-      "team_name": "Stade Rennais FC 1901",
-      "position": null,
-      "nationality": "Poland",
-      "value": 1
-    },
-    {
       "player_id": "fdp-274822",
       "football_data_player_id": 274822,
       "player_name": "Sion Oppong",
@@ -1787,6 +1798,39 @@
   ],
   "appearances": [
     {
+      "player_id": "fdp-8476",
+      "football_data_player_id": 8476,
+      "player_name": "Amine Gouiri",
+      "team_id": "fd-516",
+      "football_data_team_id": 516,
+      "team_name": "Olympique de Marseille",
+      "position": null,
+      "nationality": "Algeria",
+      "value": 13
+    },
+    {
+      "player_id": "fdp-3714",
+      "football_data_player_id": 3714,
+      "player_name": "Amine Harit",
+      "team_id": "fd-516",
+      "football_data_team_id": 516,
+      "team_name": "Olympique de Marseille",
+      "position": null,
+      "nationality": "Morocco",
+      "value": 13
+    },
+    {
+      "player_id": "fdp-134600",
+      "football_data_player_id": 134600,
+      "player_name": "Antoine Mille",
+      "team_id": "fd-531",
+      "football_data_team_id": 531,
+      "team_name": "ES Troyes AC",
+      "position": null,
+      "nationality": "France",
+      "value": 13
+    },
+    {
       "player_id": "fdp-53397",
       "football_data_player_id": 53397,
       "player_name": "Branco van den Boomen",
@@ -1820,6 +1864,17 @@
       "value": 13
     },
     {
+      "player_id": "fdp-366",
+      "football_data_player_id": 366,
+      "player_name": "Corentin Tolisso",
+      "team_id": "fd-523",
+      "football_data_team_id": 523,
+      "team_name": "Olympique Lyonnais",
+      "position": null,
+      "nationality": "France",
+      "value": 13
+    },
+    {
       "player_id": "fdp-82197",
       "football_data_player_id": 82197,
       "player_name": "Dame Guèye",
@@ -1839,6 +1894,28 @@
       "team_name": "RC Strasbourg Alsace",
       "position": null,
       "nationality": "Portugal",
+      "value": 13
+    },
+    {
+      "player_id": "fdp-184726",
+      "football_data_player_id": 184726,
+      "player_name": "Ernest Nuamah",
+      "team_id": "fd-523",
+      "football_data_team_id": 523,
+      "team_name": "Olympique Lyonnais",
+      "position": null,
+      "nationality": "Ghana",
+      "value": 13
+    },
+    {
+      "player_id": "fdp-75196",
+      "football_data_player_id": 75196,
+      "player_name": "Felix Bacher",
+      "team_id": "fd-523",
+      "football_data_team_id": 523,
+      "team_name": "Olympique Lyonnais",
+      "position": null,
+      "nationality": "Austria",
       "value": 13
     },
     {
@@ -1886,6 +1963,17 @@
       "value": 13
     },
     {
+      "player_id": "fdp-80754",
+      "football_data_player_id": 80754,
+      "player_name": "Himad Abdelli",
+      "team_id": "fd-516",
+      "football_data_team_id": 516,
+      "team_name": "Olympique de Marseille",
+      "position": null,
+      "nationality": "Algeria",
+      "value": 13
+    },
+    {
       "player_id": "fdp-213221",
       "football_data_player_id": 213221,
       "player_name": "Hákon Haraldsson",
@@ -1894,6 +1982,17 @@
       "team_name": "Lille OSC",
       "position": null,
       "nationality": "Iceland",
+      "value": 13
+    },
+    {
+      "player_id": "fdp-119703",
+      "football_data_player_id": 119703,
+      "player_name": "Igor Paixão",
+      "team_id": "fd-516",
+      "football_data_team_id": 516,
+      "team_name": "Olympique de Marseille",
+      "position": null,
+      "nationality": "Brazil",
       "value": 13
     },
     {
@@ -1925,6 +2024,17 @@
       "team_id": "fd-525",
       "football_data_team_id": 525,
       "team_name": "FC Lorient",
+      "position": null,
+      "nationality": "France",
+      "value": 13
+    },
+    {
+      "player_id": "fdp-1023",
+      "football_data_player_id": 1023,
+      "player_name": "Jonathan Clauss",
+      "team_id": "fd-522",
+      "football_data_team_id": 522,
+      "team_name": "OGC Nice",
       "position": null,
       "nationality": "France",
       "value": 13
@@ -1963,6 +2073,28 @@
       "value": 13
     },
     {
+      "player_id": "fdp-178696",
+      "football_data_player_id": 178696,
+      "player_name": "Lucas Maronnier",
+      "team_id": "fd-531",
+      "football_data_team_id": 531,
+      "team_name": "ES Troyes AC",
+      "position": null,
+      "nationality": "France",
+      "value": 13
+    },
+    {
+      "player_id": "fdp-723",
+      "football_data_player_id": 723,
+      "player_name": "Ludovic Ajorque",
+      "team_id": "fd-512",
+      "football_data_team_id": 512,
+      "team_name": "Stade Brestois 29",
+      "position": null,
+      "nationality": "France",
+      "value": 13
+    },
+    {
       "player_id": "fdp-8352",
       "football_data_player_id": 8352,
       "player_name": "Maxime López",
@@ -1982,6 +2114,28 @@
       "team_name": "Paris Saint-Germain FC",
       "position": null,
       "nationality": "Belgium",
+      "value": 13
+    },
+    {
+      "player_id": "fdp-187038",
+      "football_data_player_id": 187038,
+      "player_name": "Mouhamed Diop",
+      "team_id": "fd-531",
+      "football_data_team_id": 531,
+      "team_name": "ES Troyes AC",
+      "position": null,
+      "nationality": "Senegal",
+      "value": 13
+    },
+    {
+      "player_id": "fdp-215864",
+      "football_data_player_id": 215864,
+      "player_name": "Noah Nartey",
+      "team_id": "fd-523",
+      "football_data_team_id": 523,
+      "team_name": "Olympique Lyonnais",
+      "position": null,
+      "nationality": "Denmark",
       "value": 13
     },
     {
@@ -2007,6 +2161,17 @@
       "value": 13
     },
     {
+      "player_id": "fdp-218249",
+      "football_data_player_id": 218249,
+      "player_name": "Pathé Mboup",
+      "team_id": "fd-512",
+      "football_data_team_id": 512,
+      "team_name": "Stade Brestois 29",
+      "position": null,
+      "nationality": "Senegal",
+      "value": 13
+    },
+    {
       "player_id": "fdp-278087",
       "football_data_player_id": 278087,
       "player_name": "Prosper Peter",
@@ -2015,6 +2180,28 @@
       "team_name": "Angers SCO",
       "position": null,
       "nationality": "Nigeria",
+      "value": 13
+    },
+    {
+      "player_id": "fdp-851",
+      "football_data_player_id": 851,
+      "player_name": "Renaud Ripart",
+      "team_id": "fd-531",
+      "football_data_team_id": 531,
+      "team_name": "ES Troyes AC",
+      "position": null,
+      "nationality": "France",
+      "value": 13
+    },
+    {
+      "player_id": "fdp-10201",
+      "football_data_player_id": 10201,
+      "player_name": "Sebastian Szymański",
+      "team_id": "fd-529",
+      "football_data_team_id": 529,
+      "team_name": "Stade Rennais FC 1901",
+      "position": null,
+      "nationality": "Poland",
       "value": 13
     },
     {
@@ -2029,6 +2216,17 @@
       "value": 13
     },
     {
+      "player_id": "fdp-8695",
+      "football_data_player_id": 8695,
+      "player_name": "Valentin Rongier",
+      "team_id": "fd-529",
+      "football_data_team_id": 529,
+      "team_name": "Stade Rennais FC 1901",
+      "position": null,
+      "nationality": "France",
+      "value": 13
+    },
+    {
       "player_id": "fdp-178722",
       "football_data_player_id": 178722,
       "player_name": "Vitinha",
@@ -2040,45 +2238,23 @@
       "value": 13
     },
     {
-      "player_id": "fdp-8476",
-      "football_data_player_id": 8476,
-      "player_name": "Amine Gouiri",
-      "team_id": "fd-516",
-      "football_data_team_id": 516,
-      "team_name": "Olympique de Marseille",
-      "position": null,
-      "nationality": "Algeria",
-      "value": 12
-    },
-    {
-      "player_id": "fdp-3714",
-      "football_data_player_id": 3714,
-      "player_name": "Amine Harit",
-      "team_id": "fd-516",
-      "football_data_team_id": 516,
-      "team_name": "Olympique de Marseille",
-      "position": null,
-      "nationality": "Morocco",
-      "value": 12
-    },
-    {
-      "player_id": "fdp-134600",
-      "football_data_player_id": 134600,
-      "player_name": "Antoine Mille",
-      "team_id": "fd-531",
-      "football_data_team_id": 531,
-      "team_name": "ES Troyes AC",
-      "position": null,
-      "nationality": "France",
-      "value": 12
-    },
-    {
-      "player_id": "fdp-366",
-      "football_data_player_id": 366,
-      "player_name": "Corentin Tolisso",
+      "player_id": "fdp-256424",
+      "football_data_player_id": 256424,
+      "player_name": "Zachary Athekame",
       "team_id": "fd-523",
       "football_data_team_id": 523,
       "team_name": "Olympique Lyonnais",
+      "position": null,
+      "nationality": "Switzerland",
+      "value": 13
+    },
+    {
+      "player_id": "fdp-8706",
+      "football_data_player_id": 8706,
+      "player_name": "Adrien Thomasson",
+      "team_id": "fd-529",
+      "football_data_team_id": 529,
+      "team_name": "Stade Rennais FC 1901",
       "position": null,
       "nationality": "France",
       "value": 12
@@ -2095,17 +2271,6 @@
       "value": 12
     },
     {
-      "player_id": "fdp-184726",
-      "football_data_player_id": 184726,
-      "player_name": "Ernest Nuamah",
-      "team_id": "fd-523",
-      "football_data_team_id": 523,
-      "team_name": "Olympique Lyonnais",
-      "position": null,
-      "nationality": "Ghana",
-      "value": 12
-    },
-    {
       "player_id": "fdp-218468",
       "football_data_player_id": 218468,
       "player_name": "Ethan Mbappé",
@@ -2114,17 +2279,6 @@
       "team_name": "Lille OSC",
       "position": null,
       "nationality": "France",
-      "value": 12
-    },
-    {
-      "player_id": "fdp-75196",
-      "football_data_player_id": 75196,
-      "player_name": "Felix Bacher",
-      "team_id": "fd-523",
-      "football_data_team_id": 523,
-      "team_name": "Olympique Lyonnais",
-      "position": null,
-      "nationality": "Austria",
       "value": 12
     },
     {
@@ -2150,28 +2304,6 @@
       "value": 12
     },
     {
-      "player_id": "fdp-80754",
-      "football_data_player_id": 80754,
-      "player_name": "Himad Abdelli",
-      "team_id": "fd-516",
-      "football_data_team_id": 516,
-      "team_name": "Olympique de Marseille",
-      "position": null,
-      "nationality": "Algeria",
-      "value": 12
-    },
-    {
-      "player_id": "fdp-119703",
-      "football_data_player_id": 119703,
-      "player_name": "Igor Paixão",
-      "team_id": "fd-516",
-      "football_data_team_id": 516,
-      "team_name": "Olympique de Marseille",
-      "position": null,
-      "nationality": "Brazil",
-      "value": 12
-    },
-    {
       "player_id": "fdp-143573",
       "football_data_player_id": 143573,
       "player_name": "Illia Zabarnyi",
@@ -2183,36 +2315,36 @@
       "value": 12
     },
     {
-      "player_id": "fdp-1023",
-      "football_data_player_id": 1023,
-      "player_name": "Jonathan Clauss",
-      "team_id": "fd-522",
-      "football_data_team_id": 522,
-      "team_name": "OGC Nice",
-      "position": null,
-      "nationality": "France",
-      "value": 12
-    },
-    {
-      "player_id": "fdp-178696",
-      "football_data_player_id": 178696,
-      "player_name": "Lucas Maronnier",
-      "team_id": "fd-531",
-      "football_data_team_id": 531,
-      "team_name": "ES Troyes AC",
-      "position": null,
-      "nationality": "France",
-      "value": 12
-    },
-    {
-      "player_id": "fdp-723",
-      "football_data_player_id": 723,
-      "player_name": "Ludovic Ajorque",
+      "player_id": "fdp-175942",
+      "football_data_player_id": 175942,
+      "player_name": "Kamory Doumbia",
       "team_id": "fd-512",
       "football_data_team_id": 512,
       "team_name": "Stade Brestois 29",
       "position": null,
+      "nationality": "Mali",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-250795",
+      "football_data_player_id": 250795,
+      "player_name": "Keyliane Abdallah",
+      "team_id": "fd-516",
+      "football_data_team_id": 516,
+      "team_name": "Olympique de Marseille",
+      "position": null,
       "nationality": "France",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-43707",
+      "football_data_player_id": 43707,
+      "player_name": "Mama Baldé",
+      "team_id": "fd-512",
+      "football_data_team_id": 512,
+      "team_name": "Stade Brestois 29",
+      "position": null,
+      "nationality": "Guinea-Bissau",
       "value": 12
     },
     {
@@ -2260,36 +2392,14 @@
       "value": 12
     },
     {
-      "player_id": "fdp-187038",
-      "football_data_player_id": 187038,
-      "player_name": "Mouhamed Diop",
-      "team_id": "fd-531",
-      "football_data_team_id": 531,
-      "team_name": "ES Troyes AC",
+      "player_id": "fdp-3540",
+      "football_data_player_id": 3540,
+      "player_name": "Przemysław Frankowski",
+      "team_id": "fd-529",
+      "football_data_team_id": 529,
+      "team_name": "Stade Rennais FC 1901",
       "position": null,
-      "nationality": "Senegal",
-      "value": 12
-    },
-    {
-      "player_id": "fdp-215864",
-      "football_data_player_id": 215864,
-      "player_name": "Noah Nartey",
-      "team_id": "fd-523",
-      "football_data_team_id": 523,
-      "team_name": "Olympique Lyonnais",
-      "position": null,
-      "nationality": "Denmark",
-      "value": 12
-    },
-    {
-      "player_id": "fdp-218249",
-      "football_data_player_id": 218249,
-      "player_name": "Pathé Mboup",
-      "team_id": "fd-512",
-      "football_data_team_id": 512,
-      "team_name": "Stade Brestois 29",
-      "position": null,
-      "nationality": "Senegal",
+      "nationality": "Poland",
       "value": 12
     },
     {
@@ -2299,17 +2409,6 @@
       "team_id": "fd-533",
       "football_data_team_id": 533,
       "team_name": "Le Havre AC",
-      "position": null,
-      "nationality": "France",
-      "value": 12
-    },
-    {
-      "player_id": "fdp-851",
-      "football_data_player_id": 851,
-      "player_name": "Renaud Ripart",
-      "team_id": "fd-531",
-      "football_data_team_id": 531,
-      "team_name": "ES Troyes AC",
       "position": null,
       "nationality": "France",
       "value": 12
@@ -2337,14 +2436,14 @@
       "value": 12
     },
     {
-      "player_id": "fdp-10201",
-      "football_data_player_id": 10201,
-      "player_name": "Sebastian Szymański",
-      "team_id": "fd-529",
-      "football_data_team_id": 529,
-      "team_name": "Stade Rennais FC 1901",
+      "player_id": "fdp-156808",
+      "football_data_player_id": 156808,
+      "player_name": "Sepe Elye Wahi",
+      "team_id": "fd-522",
+      "football_data_team_id": 522,
+      "team_name": "OGC Nice",
       "position": null,
-      "nationality": "Poland",
+      "nationality": "Ivory Coast",
       "value": 12
     },
     {
@@ -2359,28 +2458,6 @@
       "value": 12
     },
     {
-      "player_id": "fdp-8695",
-      "football_data_player_id": 8695,
-      "player_name": "Valentin Rongier",
-      "team_id": "fd-529",
-      "football_data_team_id": 529,
-      "team_name": "Stade Rennais FC 1901",
-      "position": null,
-      "nationality": "France",
-      "value": 12
-    },
-    {
-      "player_id": "fdp-256424",
-      "football_data_player_id": 256424,
-      "player_name": "Zachary Athekame",
-      "team_id": "fd-523",
-      "football_data_team_id": 523,
-      "team_name": "Olympique Lyonnais",
-      "position": null,
-      "nationality": "Switzerland",
-      "value": 12
-    },
-    {
       "player_id": "fdp-53",
       "football_data_player_id": 53,
       "player_name": "Achraf Hakimi",
@@ -2392,17 +2469,6 @@
       "value": 11
     },
     {
-      "player_id": "fdp-8706",
-      "football_data_player_id": 8706,
-      "player_name": "Adrien Thomasson",
-      "team_id": "fd-529",
-      "football_data_team_id": 529,
-      "team_name": "Stade Rennais FC 1901",
-      "position": null,
-      "nationality": "France",
-      "value": 11
-    },
-    {
       "player_id": "fdp-137515",
       "football_data_player_id": 137515,
       "player_name": "Amine El Ouazzani",
@@ -2411,6 +2477,17 @@
       "team_name": "Angers SCO",
       "position": null,
       "nationality": "France",
+      "value": 11
+    },
+    {
+      "player_id": "fdp-98299",
+      "football_data_player_id": 98299,
+      "player_name": "Boulaye Dia",
+      "team_id": "fd-529",
+      "football_data_team_id": 529,
+      "team_name": "Stade Rennais FC 1901",
+      "position": null,
+      "nationality": "Senegal",
       "value": 11
     },
     {
@@ -2480,28 +2557,6 @@
       "value": 11
     },
     {
-      "player_id": "fdp-175942",
-      "football_data_player_id": 175942,
-      "player_name": "Kamory Doumbia",
-      "team_id": "fd-512",
-      "football_data_team_id": 512,
-      "team_name": "Stade Brestois 29",
-      "position": null,
-      "nationality": "Mali",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-250795",
-      "football_data_player_id": 250795,
-      "player_name": "Keyliane Abdallah",
-      "team_id": "fd-516",
-      "football_data_team_id": 516,
-      "team_name": "Olympique de Marseille",
-      "position": null,
-      "nationality": "France",
-      "value": 11
-    },
-    {
       "player_id": "fdp-177412",
       "football_data_player_id": 177412,
       "player_name": "Lamine Sy",
@@ -2524,36 +2579,14 @@
       "value": 11
     },
     {
-      "player_id": "fdp-43707",
-      "football_data_player_id": 43707,
-      "player_name": "Mama Baldé",
-      "team_id": "fd-512",
-      "football_data_team_id": 512,
-      "team_name": "Stade Brestois 29",
-      "position": null,
-      "nationality": "Guinea-Bissau",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-3540",
-      "football_data_player_id": 3540,
-      "player_name": "Przemysław Frankowski",
-      "team_id": "fd-529",
-      "football_data_team_id": 529,
-      "team_name": "Stade Rennais FC 1901",
-      "position": null,
-      "nationality": "Poland",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-156808",
-      "football_data_player_id": 156808,
-      "player_name": "Sepe Elye Wahi",
+      "player_id": "fdp-180827",
+      "football_data_player_id": 180827,
+      "player_name": "Mohammed Amoura",
       "team_id": "fd-522",
       "football_data_team_id": 522,
       "team_name": "OGC Nice",
       "position": null,
-      "nationality": "Ivory Coast",
+      "nationality": "Algeria",
       "value": 11
     },
     {
@@ -2566,17 +2599,6 @@
       "position": null,
       "nationality": "Sweden",
       "value": 11
-    },
-    {
-      "player_id": "fdp-98299",
-      "football_data_player_id": 98299,
-      "player_name": "Boulaye Dia",
-      "team_id": "fd-529",
-      "football_data_team_id": 529,
-      "team_name": "Stade Rennais FC 1901",
-      "position": null,
-      "nationality": "Senegal",
-      "value": 10
     },
     {
       "player_id": "fdp-4289",
@@ -2596,6 +2618,17 @@
       "team_id": "fd-548",
       "football_data_team_id": 548,
       "team_name": "AS Monaco FC",
+      "position": null,
+      "nationality": "France",
+      "value": 10
+    },
+    {
+      "player_id": "fdp-149850",
+      "football_data_player_id": 149850,
+      "player_name": "Esteban Lepaul",
+      "team_id": "fd-529",
+      "football_data_team_id": 529,
+      "team_name": "Stade Rennais FC 1901",
       "position": null,
       "nationality": "France",
       "value": 10
@@ -2623,14 +2656,14 @@
       "value": 10
     },
     {
-      "player_id": "fdp-180827",
-      "football_data_player_id": 180827,
-      "player_name": "Mohammed Amoura",
-      "team_id": "fd-522",
-      "football_data_team_id": 522,
-      "team_name": "OGC Nice",
+      "player_id": "fdp-8093",
+      "football_data_player_id": 8093,
+      "player_name": "Pierre Emile Højbjerg",
+      "team_id": "fd-516",
+      "football_data_team_id": 516,
+      "team_name": "Olympique de Marseille",
       "position": null,
-      "nationality": "Algeria",
+      "nationality": "Denmark",
       "value": 10
     },
     {
@@ -2667,17 +2700,6 @@
       "value": 9
     },
     {
-      "player_id": "fdp-149850",
-      "football_data_player_id": 149850,
-      "player_name": "Esteban Lepaul",
-      "team_id": "fd-529",
-      "football_data_team_id": 529,
-      "team_name": "Stade Rennais FC 1901",
-      "position": null,
-      "nationality": "France",
-      "value": 9
-    },
-    {
       "player_id": "fdp-170398",
       "football_data_player_id": 170398,
       "player_name": "Ibrahima Baldé",
@@ -2700,6 +2722,17 @@
       "value": 9
     },
     {
+      "player_id": "fdp-212975",
+      "football_data_player_id": 212975,
+      "player_name": "Noah Edjouma",
+      "team_id": "fd-512",
+      "football_data_team_id": 512,
+      "team_name": "Stade Brestois 29",
+      "position": null,
+      "nationality": "France",
+      "value": 9
+    },
+    {
       "player_id": "fdp-244696",
       "football_data_player_id": 244696,
       "player_name": "Paris Brunner",
@@ -2708,17 +2741,6 @@
       "team_name": "AS Monaco FC",
       "position": null,
       "nationality": "Germany",
-      "value": 9
-    },
-    {
-      "player_id": "fdp-8093",
-      "football_data_player_id": 8093,
-      "player_name": "Pierre Emile Højbjerg",
-      "team_id": "fd-516",
-      "football_data_team_id": 516,
-      "team_name": "Olympique de Marseille",
-      "position": null,
-      "nationality": "Denmark",
       "value": 9
     },
     {
@@ -2763,17 +2785,6 @@
       "team_name": "Racing Club de Lens",
       "position": null,
       "nationality": "Senegal",
-      "value": 8
-    },
-    {
-      "player_id": "fdp-212975",
-      "football_data_player_id": 212975,
-      "player_name": "Noah Edjouma",
-      "team_id": "fd-512",
-      "football_data_team_id": 512,
-      "team_name": "Stade Brestois 29",
-      "position": null,
-      "nationality": "France",
       "value": 8
     },
     {
