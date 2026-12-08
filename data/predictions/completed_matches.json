@@ -1,5 +1,106 @@
 [
   {
+    "id": "564769",
+    "league_id": "laliga",
+    "league_name": "La Liga",
+    "kickoff": "2026-12-07T20:00:00Z",
+    "home_team": {
+      "id": "fd-559",
+      "api_id": 559,
+      "name": "Sevilla FC",
+      "short": "SEV"
+    },
+    "away_team": {
+      "id": "fd-84",
+      "api_id": 84,
+      "name": "Málaga CF",
+      "short": "MAL"
+    },
+    "home_score": 6,
+    "away_score": 1,
+    "actual_result": "Home Win",
+    "prediction_status": "missing",
+    "prediction_available": false,
+    "predicted_result": null,
+    "home_win_probability": null,
+    "draw_probability": null,
+    "away_win_probability": null,
+    "is_correct": null,
+    "confidence": null,
+    "data_quality": null,
+    "model_version": null
+  },
+  {
+    "id": "558503",
+    "league_id": "seriea",
+    "league_name": "Serie A",
+    "kickoff": "2026-12-07T19:45:00Z",
+    "home_team": {
+      "id": "fd-99",
+      "api_id": 99,
+      "name": "ACF Fiorentina",
+      "short": "FIO",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-104",
+      "api_id": 104,
+      "name": "Cagliari Calcio",
+      "short": "CAG",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "home_score": 3,
+    "away_score": 1,
+    "actual_result": "Home Win",
+    "prediction_status": "recorded",
+    "prediction_available": true,
+    "predicted_result": "Draw",
+    "home_win_probability": 9.1,
+    "draw_probability": 49.6,
+    "away_win_probability": 41.3,
+    "is_correct": false,
+    "confidence": "Low",
+    "data_quality": "full_history",
+    "model_version": "lightgbm_no_odds_uncalibrated_v2"
+  },
+  {
+    "id": "558506",
+    "league_id": "seriea",
+    "league_name": "Serie A",
+    "kickoff": "2026-12-07T17:30:00Z",
+    "home_team": {
+      "id": "fd-454",
+      "api_id": 454,
+      "name": "Venezia FC",
+      "short": "VEN",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-471",
+      "api_id": 471,
+      "name": "US Sassuolo Calcio",
+      "short": "SAS",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "home_score": 2,
+    "away_score": 1,
+    "actual_result": "Home Win",
+    "prediction_status": "recorded",
+    "prediction_available": true,
+    "predicted_result": "Draw",
+    "home_win_probability": 25.4,
+    "draw_probability": 55.5,
+    "away_win_probability": 19.0,
+    "is_correct": false,
+    "confidence": "High",
+    "data_quality": "full_history",
+    "model_version": "lightgbm_no_odds_uncalibrated_v2"
+  },
+  {
     "id": "564771",
     "league_id": "laliga",
     "league_name": "La Liga",
