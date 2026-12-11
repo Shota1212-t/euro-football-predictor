@@ -31,6 +31,37 @@
     "recorded_at": "2026-12-08T11:16:12.903275+00:00"
   },
   {
+    "id": "564778",
+    "league_id": "laliga",
+    "league_name": "La Liga",
+    "kickoff": "2026-12-14T20:00:00Z",
+    "home_team": {
+      "id": "fd-80",
+      "api_id": 80,
+      "name": "RCD Espanyol de Barcelona",
+      "short": "ESP",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-558",
+      "api_id": 558,
+      "name": "RC Celta de Vigo",
+      "short": "CEL",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "home_win_probability": 47.3,
+    "draw_probability": 27.4,
+    "away_win_probability": 25.3,
+    "predicted_result": "Home Win",
+    "confidence": "Medium",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_uncalibrated_v2",
+    "recorded_at": "2026-12-11T15:45:05.407180+00:00"
+  },
+  {
     "id": "558496",
     "league_id": "seriea",
     "league_name": "Serie A",
@@ -91,6 +122,37 @@
     "history_source": "initial_prediction",
     "model_version": "lightgbm_no_odds_uncalibrated_v2",
     "recorded_at": "2026-12-09T11:58:30.678005+00:00"
+  },
+  {
+    "id": "564780",
+    "league_id": "laliga",
+    "league_name": "La Liga",
+    "kickoff": "2026-12-13T20:00:00Z",
+    "home_team": {
+      "id": "fd-86",
+      "api_id": 86,
+      "name": "Real Madrid CF",
+      "short": "RMA",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-79",
+      "api_id": 79,
+      "name": "CA Osasuna",
+      "short": "OSA",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "home_win_probability": 70.6,
+    "draw_probability": 17.5,
+    "away_win_probability": 11.9,
+    "predicted_result": "Home Win",
+    "confidence": "High",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_uncalibrated_v2",
+    "recorded_at": "2026-12-11T15:45:05.407177+00:00"
   },
   {
     "id": "559594",
@@ -217,6 +279,37 @@
     "recorded_at": "2026-12-08T11:16:12.903269+00:00"
   },
   {
+    "id": "564786",
+    "league_id": "laliga",
+    "league_name": "La Liga",
+    "kickoff": "2026-12-13T17:30:00Z",
+    "home_team": {
+      "id": "fd-92",
+      "api_id": 92,
+      "name": "Real Sociedad de Fútbol",
+      "short": "RSO",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-82",
+      "api_id": 82,
+      "name": "Getafe CF",
+      "short": "GET",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "home_win_probability": 17.7,
+    "draw_probability": 58.7,
+    "away_win_probability": 23.6,
+    "predicted_result": "Draw",
+    "confidence": "High",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_uncalibrated_v2",
+    "recorded_at": "2026-12-11T15:45:05.407174+00:00"
+  },
+  {
     "id": "558493",
     "league_id": "seriea",
     "league_name": "Serie A",
@@ -339,6 +432,37 @@
     "history_source": "initial_prediction",
     "model_version": "lightgbm_no_odds_uncalibrated_v2",
     "recorded_at": "2026-12-08T11:16:12.903263+00:00"
+  },
+  {
+    "id": "564781",
+    "league_id": "laliga",
+    "league_name": "La Liga",
+    "kickoff": "2026-12-13T15:15:00Z",
+    "home_team": {
+      "id": "fd-560",
+      "api_id": 560,
+      "name": "RC Deportivo La Coruña",
+      "short": "DEP",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-77",
+      "api_id": 77,
+      "name": "Athletic Club",
+      "short": "ATH",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "home_win_probability": 20.6,
+    "draw_probability": 58.6,
+    "away_win_probability": 20.8,
+    "predicted_result": "Draw",
+    "confidence": "High",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_uncalibrated_v2",
+    "recorded_at": "2026-12-11T15:45:05.407169+00:00"
   },
   {
     "id": "565889",
@@ -527,6 +651,37 @@
     "recorded_at": "2026-12-09T11:58:30.677997+00:00"
   },
   {
+    "id": "564787",
+    "league_id": "laliga",
+    "league_name": "La Liga",
+    "kickoff": "2026-12-13T13:00:00Z",
+    "home_team": {
+      "id": "fd-78",
+      "api_id": 78,
+      "name": "Club Atlético de Madrid",
+      "short": "ATL",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-95",
+      "api_id": 95,
+      "name": "Valencia CF",
+      "short": "VAL",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "home_win_probability": 23.0,
+    "draw_probability": 27.9,
+    "away_win_probability": 49.1,
+    "predicted_result": "Away Win",
+    "confidence": "High",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_uncalibrated_v2",
+    "recorded_at": "2026-12-11T15:45:05.407167+00:00"
+  },
+  {
     "id": "558498",
     "league_id": "seriea",
     "league_name": "Serie A",
@@ -556,6 +711,37 @@
     "history_source": "initial_prediction",
     "model_version": "lightgbm_no_odds_uncalibrated_v2",
     "recorded_at": "2026-12-09T11:58:30.677995+00:00"
+  },
+  {
+    "id": "564785",
+    "league_id": "laliga",
+    "league_name": "La Liga",
+    "kickoff": "2026-12-12T20:00:00Z",
+    "home_team": {
+      "id": "fd-90",
+      "api_id": 90,
+      "name": "Real Betis Balompié",
+      "short": "BET",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-5335",
+      "api_id": 5335,
+      "name": "Real Racing Club de Santander",
+      "short": "SAN",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "home_win_probability": 54.4,
+    "draw_probability": 24.5,
+    "away_win_probability": 21.1,
+    "predicted_result": "Home Win",
+    "confidence": "High",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_uncalibrated_v2",
+    "recorded_at": "2026-12-11T15:45:05.407165+00:00"
   },
   {
     "id": "559595",
@@ -775,6 +961,37 @@
     "recorded_at": "2026-12-08T11:16:12.903242+00:00"
   },
   {
+    "id": "564779",
+    "league_id": "laliga",
+    "league_name": "La Liga",
+    "kickoff": "2026-12-12T17:30:00Z",
+    "home_team": {
+      "id": "fd-84",
+      "api_id": 84,
+      "name": "Málaga CF",
+      "short": "MAL",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-81",
+      "api_id": 81,
+      "name": "FC Barcelona",
+      "short": "FCB",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "home_win_probability": 14.5,
+    "draw_probability": 65.4,
+    "away_win_probability": 20.1,
+    "predicted_result": "Draw",
+    "confidence": "High",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_uncalibrated_v2",
+    "recorded_at": "2026-12-11T15:45:05.407162+00:00"
+  },
+  {
     "id": "558492",
     "league_id": "seriea",
     "league_name": "Serie A",
@@ -835,6 +1052,37 @@
     "history_source": "initial_prediction",
     "model_version": "lightgbm_no_odds_uncalibrated_v2",
     "recorded_at": "2026-12-08T11:16:12.903238+00:00"
+  },
+  {
+    "id": "564784",
+    "league_id": "laliga",
+    "league_name": "La Liga",
+    "kickoff": "2026-12-12T15:15:00Z",
+    "home_team": {
+      "id": "fd-94",
+      "api_id": 94,
+      "name": "Villarreal CF",
+      "short": "VIL",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-87",
+      "api_id": 87,
+      "name": "Rayo Vallecano de Madrid",
+      "short": "RAY",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "home_win_probability": 33.9,
+    "draw_probability": 9.1,
+    "away_win_probability": 57.0,
+    "predicted_result": "Away Win",
+    "confidence": "High",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_uncalibrated_v2",
+    "recorded_at": "2026-12-11T15:45:05.407159+00:00"
   },
   {
     "id": "560686",
@@ -1083,6 +1331,68 @@
     "history_source": "initial_prediction",
     "model_version": "lightgbm_no_odds_uncalibrated_v2",
     "recorded_at": "2026-12-09T11:58:30.677987+00:00"
+  },
+  {
+    "id": "564782",
+    "league_id": "laliga",
+    "league_name": "La Liga",
+    "kickoff": "2026-12-12T13:00:00Z",
+    "home_team": {
+      "id": "fd-88",
+      "api_id": 88,
+      "name": "Levante UD",
+      "short": "LEV",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-263",
+      "api_id": 263,
+      "name": "Deportivo Alavés",
+      "short": "ALA",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "home_win_probability": 50.6,
+    "draw_probability": 36.7,
+    "away_win_probability": 12.7,
+    "predicted_result": "Home Win",
+    "confidence": "Medium",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_uncalibrated_v2",
+    "recorded_at": "2026-12-11T15:45:05.407154+00:00"
+  },
+  {
+    "id": "564783",
+    "league_id": "laliga",
+    "league_name": "La Liga",
+    "kickoff": "2026-12-11T20:00:00Z",
+    "home_team": {
+      "id": "fd-285",
+      "api_id": 285,
+      "name": "Elche CF",
+      "short": "ELC",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-559",
+      "api_id": 559,
+      "name": "Sevilla FC",
+      "short": "SEV",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "home_win_probability": 20.6,
+    "draw_probability": 46.3,
+    "away_win_probability": 33.1,
+    "predicted_result": "Draw",
+    "confidence": "Medium",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_uncalibrated_v2",
+    "recorded_at": "2026-12-11T15:45:05.407139+00:00"
   },
   {
     "id": "559602",
