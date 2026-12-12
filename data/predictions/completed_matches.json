@@ -1,5 +1,40 @@
 [
   {
+    "id": "565888",
+    "league_id": "bundesliga",
+    "league_name": "Bundesliga",
+    "kickoff": "2026-12-11T19:30:00Z",
+    "home_team": {
+      "id": "fd-7",
+      "api_id": 7,
+      "name": "Hamburger SV",
+      "short": "HSV",
+      "league_id": "bundesliga",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-6",
+      "api_id": 6,
+      "name": "FC Schalke 04",
+      "short": "S04",
+      "league_id": "bundesliga",
+      "color": "#334155"
+    },
+    "home_score": 1,
+    "away_score": 3,
+    "actual_result": "Away Win",
+    "prediction_status": "recorded",
+    "prediction_available": true,
+    "predicted_result": "Home Win",
+    "home_win_probability": 45.7,
+    "draw_probability": 39.9,
+    "away_win_probability": 14.4,
+    "is_correct": false,
+    "confidence": "Low",
+    "data_quality": "full_history",
+    "model_version": "lightgbm_no_odds_uncalibrated_v2"
+  },
+  {
     "id": "564698",
     "league_id": "laliga",
     "league_name": "La Liga",
