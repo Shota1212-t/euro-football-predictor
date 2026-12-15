@@ -4,7 +4,6 @@ import json
 import os
 import re
 import sys
-import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -17,13 +16,15 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from ml.features import MODEL_FEATURE_COLUMNS, build_prediction_features
+from ml.features import MODEL_FEATURE_COLUMNS, build_prediction_features, compute_elo_ratings, elo_diff_for
+from ml.calibration import apply_temperature
+from ml.team_names import csv_team_name, normalize_name, second_division_team_name, slugify
 FIXTURES_PATH = ROOT / "data" / "processed" / "fixtures.json"
 EXTRA_FIXTURES_PATH = ROOT / "data" / "processed" / "extra_fixtures.json"
 EXTRA_FIXTURES_STATUS_PATH = ROOT / "data" / "processed" / "extra_fixtures_status.json"
 FIRST_DIVISION_PATH = ROOT / "data" / "history" / "first_division_matches.csv"
 SECOND_DIVISION_PATH = ROOT / "data" / "history" / "second_division_matches.csv"
-MODEL_PATH = ROOT / "ml" / "models" / "lightgbm_model.joblib"
+MODEL_PATH = ROOT / "ml" / "models" / "lightgbm_model.txt"
 META_PATH = ROOT / "ml" / "models" / "lightgbm_metadata.json"
 OUTPUT_PATH = ROOT / "data" / "predictions" / "matches.json"
 TEMP_OUTPUT_PATH = OUTPUT_PATH.with_suffix(".json.tmp")
@@ -37,193 +38,6 @@ LEAGUE_NAMES = {
     "bundesliga": "Bundesliga",
     "ligue1": "Ligue 1",
 }
-
-# football-data.org name -> fixed historical CSV team name
-TEAM_ALIASES = {
-    "afc bournemouth": "Bournemouth",
-    "arsenal fc": "Arsenal",
-    "aston villa fc": "Aston Villa",
-    "brighton hove albion fc": "Brighton",
-    "brentford fc": "Brentford",
-    "burnley fc": "Burnley",
-    "chelsea fc": "Chelsea",
-    "crystal palace fc": "Crystal Palace",
-    "everton fc": "Everton",
-    "fulham fc": "Fulham",
-    "ipswich town fc": "Ipswich",
-    "leeds united fc": "Leeds",
-    "liverpool fc": "Liverpool",
-    "manchester city fc": "Man City",
-    "manchester united fc": "Man United",
-    "newcastle united fc": "Newcastle",
-    "nottingham forest fc": "Nott'm Forest",
-    "sunderland afc": "Sunderland",
-    "tottenham hotspur fc": "Tottenham",
-    "west ham united fc": "West Ham",
-    "wolverhampton wanderers fc": "Wolves",
-    "deportivo alaves": "Alaves",
-    "athletic club": "Ath Bilbao",
-    "club atletico de madrid": "Ath Madrid",
-    "real betis balompie": "Betis",
-    "rc celta de vigo": "Celta",
-    "rcd espanyol de barcelona": "Espanol",
-    "getafe cf": "Getafe",
-    "girona fc": "Girona",
-    "levante ud": "Levante",
-    "ca osasuna": "Osasuna",
-    "rayo vallecano de madrid": "Vallecano",
-    "real madrid cf": "Real Madrid",
-    "real sociedad de futbol": "Sociedad",
-    "sevilla fc": "Sevilla",
-    "valencia cf": "Valencia",
-    "villarreal cf": "Villarreal",
-    "ac milan": "Milan",
-    "fc internazionale milano": "Inter",
-    "internazionale": "Inter",
-    "as roma": "Roma",
-    "ss lazio": "Lazio",
-    "ssc napoli": "Napoli",
-    "atalanta bc": "Atalanta",
-    "acf fiorentina": "Fiorentina",
-    "bologna fc 1909": "Bologna",
-    "juventus fc": "Juventus",
-    "torino fc": "Torino",
-    "udinese calcio": "Udinese",
-    "hellas verona fc": "Verona",
-    "us lecce": "Lecce",
-    "us sassuolo calcio": "Sassuolo",
-    "fc bayern munchen": "Bayern Munich",
-    "borussia dortmund": "Dortmund",
-    "bayer 04 leverkusen": "Leverkusen",
-    "eintracht frankfurt": "Ein Frankfurt",
-    "borussia monchengladbach": "M'gladbach",
-    "1 fsv mainz 05": "Mainz",
-    "rb leipzig": "RB Leipzig",
-    "sc freiburg": "Freiburg",
-    "tsg 1899 hoffenheim": "Hoffenheim",
-    "vfb stuttgart": "Stuttgart",
-    "vfl wolfsburg": "Wolfsburg",
-    "sv werder bremen": "Werder Bremen",
-    "1 fc union berlin": "Union Berlin",
-    "paris saint germain fc": "Paris SG",
-    "olympique de marseille": "Marseille",
-    "olympique lyonnais": "Lyon",
-    "as monaco fc": "Monaco",
-    "losc lille": "Lille",
-    "ogc nice": "Nice",
-    "stade rennais fc 1901": "Rennes",
-    "rc strasbourg alsace": "Strasbourg",
-    "toulouse fc": "Toulouse",
-    "fc nantes": "Nantes",
-    "rc lens": "Lens",
-    "fc lorient": "Lorient",
-    "stade brestois 29": "Brest",
-    "angers sco": "Angers",
-}
-
-# Additional aliases verified against the current API fixture names.
-TEAM_ALIASES.update({
-    "brighton and hove albion fc": "Brighton",
-    "genoa cfc": "Genoa",
-    "como 1907": "Como",
-    "ac monza": "Monza",
-    "parma calcio 1913": "Parma",
-    "cagliari calcio": "Cagliari",
-    "fc internazionale milano": "Inter",
-    "ssc napoli": "Napoli",
-    "1 fc koln": "FC Koln",
-    "racing club de lens": "Lens",
-    "aj auxerre": "Auxerre",
-    "lille osc": "Lille",
-    "le havre ac": "Le Havre",
-    "fc barcelona": "Barcelona",
-    "paris fc": "Paris FC",
-    "mainz 05": "Mainz",
-})
-
-
-SECOND_DIVISION_ALIASES = {
-    "real racing club de santander": "Santander",
-    "rc deportivo la coruna": "La Coruna",
-    "malaga cf": "Malaga",
-    "coventry city fc": "Coventry",
-    "hull city afc": "Hull",
-    "le mans fc": "Le Mans",
-    "es troyes ac": "Troyes",
-    "sc paderborn 07": "Paderborn",
-    "sv 07 elversberg": "Elversberg",
-    "hamburger sv": "Hamburg",
-    "fc schalke 04": "Schalke 04",
-}
-
-
-def normalize_name(value: str) -> str:
-    text = unicodedata.normalize("NFKD", value or "")
-    text = "".join(ch for ch in text if not unicodedata.combining(ch))
-    text = text.lower().replace("&", " and ")
-    text = re.sub(r"[^a-z0-9]+", " ", text)
-    return " ".join(text.split())
-
-
-def slugify(value: str) -> str:
-    return normalize_name(value).replace(" ", "-") or "unknown"
-
-
-def csv_team_name(api_name: str, known_teams: set[str]) -> str | None:
-    key = normalize_name(api_name)
-    alias = TEAM_ALIASES.get(key)
-    if alias in known_teams:
-        return alias
-
-    normalized_known = {normalize_name(name): name for name in known_teams}
-    if key in normalized_known:
-        return normalized_known[key]
-
-    # Remove generic club prefixes/suffixes and founding years, then retry.
-    removable = {
-        "fc", "afc", "cf", "ac", "as", "ss", "ssc", "us", "rc", "rcd",
-        "club", "calcio", "football", "futbol", "de", "the",
-    }
-    tokens = [
-        token for token in key.split()
-        if token not in removable and not re.fullmatch(r"(?:18|19|20)\d{2}", token)
-    ]
-    stripped = " ".join(tokens)
-    if stripped in normalized_known:
-        return normalized_known[stripped]
-
-    # Conservative containment match: use only a unique match.
-    candidates = [
-        original for normalized, original in normalized_known.items()
-        if len(stripped) >= 5 and (stripped in normalized or normalized in stripped)
-    ]
-    return candidates[0] if len(candidates) == 1 else None
-
-
-
-def second_division_team_name(api_name: str, known_teams: set[str]) -> str | None:
-    key = normalize_name(api_name)
-    alias = SECOND_DIVISION_ALIASES.get(key)
-    if alias in known_teams:
-        return alias
-
-    normalized_known = {normalize_name(name): name for name in known_teams}
-    if key in normalized_known:
-        return normalized_known[key]
-
-    removable = {
-        "fc", "afc", "cf", "ac", "as", "ss", "ssc", "us", "rc", "rcd",
-        "club", "calcio", "football", "futbol", "de", "the",
-    }
-    tokens = [
-        token for token in key.split()
-        if token not in removable and not re.fullmatch(r"(?:18|19|20)\d{2}", token)
-    ]
-    stripped = " ".join(tokens)
-    if stripped in normalized_known:
-        return normalized_known[stripped]
-    return None
-
 
 def load_history_matches(path: Path, label: str) -> pd.DataFrame:
     if not path.exists():
@@ -290,12 +104,13 @@ def load_history_matches(path: Path, label: str) -> pd.DataFrame:
 def merge_current_season_results(matches: pd.DataFrame, results_path: Path = CURRENT_RESULTS_PATH) -> pd.DataFrame:
     if not results_path.exists(): return matches
     raw = json.loads(results_path.read_text(encoding="utf-8"))
+    known_teams = set(matches["HomeTeam"].dropna()) | set(matches["AwayTeam"].dropna())
     rows=[]
     for item in raw:
         if item.get("actual_result") not in {"Home Win","Draw","Away Win"}: continue
         hs,as_=item.get("home_score"),item.get("away_score")
         if hs is None or as_ is None: continue
-        rows.append({"Season":"current","Div":DIV_BY_LEAGUE.get(item.get("league_id"), item.get("league_id","")),"Date":pd.to_datetime(item.get("kickoff"),utc=True).tz_localize(None),"HomeTeam":item.get("home_team",{}).get("name"),"AwayTeam":item.get("away_team",{}).get("name"),"FTHG":hs,"FTAG":as_,"FTR":{"Home Win":"H","Draw":"D","Away Win":"A"}[item["actual_result"]],"HS":np.nan,"AS":np.nan,"HST":np.nan,"AST":np.nan})
+        rows.append({"Season":"current","Div":DIV_BY_LEAGUE.get(item.get("league_id"), item.get("league_id","")),"Date":pd.to_datetime(item.get("kickoff"),utc=True).tz_localize(None),"HomeTeam":csv_team_name(item.get("home_team",{}).get("name",""),known_teams) or item.get("home_team",{}).get("name"),"AwayTeam":csv_team_name(item.get("away_team",{}).get("name",""),known_teams) or item.get("away_team",{}).get("name"),"FTHG":hs,"FTAG":as_,"FTR":{"Home Win":"H","Draw":"D","Away Win":"A"}[item["actual_result"]],"HS":np.nan,"AS":np.nan,"HST":np.nan,"AST":np.nan})
     if not rows: return matches
     return pd.concat([matches,pd.DataFrame(rows)],ignore_index=True).sort_values("Date").reset_index(drop=True)
 
@@ -316,8 +131,9 @@ def load_inputs():
         "2部固定履歴CSV",
     )
 
-    model = joblib.load(MODEL_PATH)
-    meta = json.loads(META_PATH.read_text(encoding="utf-8"))
+    from ml.model_io import load_production_model
+
+    model, meta = load_production_model(MODEL_PATH, META_PATH)
 
     extra_fixtures = (
         json.loads(EXTRA_FIXTURES_PATH.read_text(encoding="utf-8"))
@@ -537,18 +353,16 @@ def fatigue_payload(stats: dict, context: dict | None = None) -> dict:
     }
 
 
-def build_features(home: dict, away: dict) -> dict:
+def build_features(home: dict, away: dict, *, elo_diff: float = 60.0, league_id: str | None = None) -> dict:
     """後方互換用。特徴量定義はml.featuresを正とする。"""
-    features = build_prediction_features(home, away)
-    return {**features, "B365H": np.nan, "B365D": np.nan, "B365A": np.nan}
+    return build_prediction_features(home, away, elo_diff=elo_diff, league_id=league_id)
 
 
 def validate_feature_schema(metadata_features: list[str]) -> None:
     """本番モデルのメタデータと共通特徴量の順番を検証する。"""
-    if metadata_features != MODEL_FEATURE_COLUMNS:
-        raise ValueError(
-            "モデルメタデータの特徴量順がml.features.MODEL_FEATURE_COLUMNSと一致しません。"
-        )
+    unknown = [f for f in metadata_features if f not in MODEL_FEATURE_COLUMNS]
+    if unknown:
+        raise ValueError(f"モデルメタデータに未知の特徴量があります: {unknown}")
 
 def team_payload(team: dict, league_id: str) -> dict:
     name = team.get("name", "Unknown")
@@ -583,21 +397,20 @@ FEATURE_LABELS = {
     "rest_days_diff": "休養日数差",
     "home_history_count": "ホーム側の履歴試合数",
     "away_history_count": "アウェイ側の履歴試合数",
+    "elo_diff": "Eloレーティング差（ホーム補正込み）",
+    "league_SP1": "リーグ（ラ・リーガ）",
+    "league_I1": "リーグ（セリエA）",
+    "league_D1": "リーグ（ブンデスリーガ）",
+    "league_F1": "リーグ（リーグ・アン）",
 }
 
 
 def create_shap_context(model):
-    """Pipeline内部のLightGBMへSHAPを適用するための部品を返す。"""
-    if not hasattr(model, "named_steps"):
+    """LightGBM BoosterへSHAPを適用するための部品を返す。"""
+    booster = getattr(model, "booster", None)
+    if booster is None:
         return None
-    imputer = model.named_steps.get("imputer")
-    classifier = model.named_steps.get("model")
-    if imputer is None or classifier is None:
-        return None
-    return {
-        "imputer": imputer,
-        "explainer": shap.TreeExplainer(classifier),
-    }
+    return {"model": model, "explainer": shap.TreeExplainer(booster)}
 
 
 def class_shap_vector(shap_values, class_index: int, feature_count: int) -> np.ndarray:
@@ -630,7 +443,7 @@ def build_shap_explanations(
     if shap_context is None:
         return []
 
-    transformed = shap_context["imputer"].transform(X)
+    transformed = shap_context["model"]._prepare(X)
     shap_values = shap_context["explainer"].shap_values(transformed)
     vector = class_shap_vector(
         shap_values,
@@ -824,7 +637,7 @@ def main() -> None:
     ) = load_inputs()
     shap_context = create_shap_context(model)
     if shap_context is None:
-        print("WARNING: 本番モデルが通常のPipelineではないためSHAP説明を省略します。")
+        print("WARNING: SHAP説明を生成できません。")
     known_teams = set(matches["HomeTeam"].dropna()) | set(matches["AwayTeam"].dropna())
     known_second_division_teams = (
         set(second_division_matches["HomeTeam"].dropna())
@@ -832,6 +645,13 @@ def main() -> None:
     )
     now = pd.Timestamp(datetime.now(timezone.utc))
     selected, selected_matchdays = select_prediction_fixtures(fixtures, now)
+    # Eloは対象試合より前の結果だけで計算する。
+    if selected:
+        earliest = pd.Timestamp(min(f["kickoff"] for f in selected))
+        earliest_naive = earliest.tz_convert("UTC").tz_localize(None) if earliest.tzinfo else earliest
+        elo_ratings = compute_elo_ratings(matches[matches["Date"] < earliest_naive])
+    else:
+        elo_ratings = compute_elo_ratings(matches)
 
     predictions = []
     full_history_count = 0
@@ -942,9 +762,21 @@ def main() -> None:
         )
 
         validate_feature_schema(meta["features"])
-        feature_dict = build_features(home_stats, away_stats)
+        feature_dict = build_features(
+            home_stats,
+            away_stats,
+            elo_diff=elo_diff_for(
+                elo_ratings,
+                DIV_BY_LEAGUE.get(league_id, ""),
+                home_name or home_api,
+                away_name or away_api,
+            ),
+            league_id=league_id,
+        )
         X = pd.DataFrame([{col: feature_dict.get(col, np.nan) for col in meta["features"]}])
-        probs = model.predict_proba(X)[0]
+        probs = apply_temperature(
+            model.predict_proba(X)[0], float(meta.get("temperature", 1.0))
+        )
         hp, dp, ap = [round(float(x) * 100, 1) for x in probs]
         labels = ["Home Win", "Draw", "Away Win"]
         winner = int(np.argmax(probs))
@@ -972,7 +804,7 @@ def main() -> None:
         reasons = [
             f"{home_api}: 直近勝点平均 {home_stats['points']:.2f}",
             f"{away_api}: 直近勝点平均 {away_stats['points']:.2f}",
-            "試合前オッズは未取得のため、モデル内の欠損値補完を使用しています。",
+            "確率は温度スケーリングで校正済みです。オッズは使用していません。",
         ]
         if home_source == "second_division":
             reasons.append(

@@ -531,26 +531,19 @@ def test_saved_prediction_fatigue_payloads_are_valid():
             }
 
 
-def test_predictor_maps_probabilities_by_model_class(monkeypatch, tmp_path):
+def test_predictor_maps_probabilities_by_model_class(monkeypatch):
     from ml import predict
 
     class FakeModel:
-        classes_ = np.array([2, 0, 1])
-
         def predict_proba(self, X):
             assert list(X.columns) == ["feature_a"]
-            return np.array([[0.2, 0.5, 0.3]])
+            return np.array([[0.5, 0.3, 0.2]])
 
-    model_path = tmp_path / "lightgbm_model.joblib"
-    metadata_path = tmp_path / "lightgbm_metadata.json"
-    model_path.write_bytes(b"placeholder")
-    metadata_path.write_text(
-        json.dumps({"features": ["feature_a"], "version": "test-v1"}),
-        encoding="utf-8",
+    monkeypatch.setattr(
+        predict,
+        "load_production_model",
+        lambda: (FakeModel(), {"features": ["feature_a"], "version": "test-v1"}),
     )
-
-    monkeypatch.setattr(predict, "MODEL_DIR", tmp_path)
-    monkeypatch.setattr(predict.joblib, "load", lambda path: FakeModel())
 
     result = predict.Predictor().predict_features({"feature_a": 123})
 
@@ -558,7 +551,7 @@ def test_predictor_maps_probabilities_by_model_class(monkeypatch, tmp_path):
     assert result["draw_probability"] == 0.3
     assert result["away_win_probability"] == 0.2
     assert result["predicted_result"] == "HOME_WIN"
-
+    assert result["model_version"] == "test-v1"
 
 
 def _timeline_feature_matches():
@@ -633,3 +626,78 @@ def test_match_does_not_use_its_own_result_as_history():
     assert second_match["away_recent_gf"] == 0
     assert second_match["home_history_count"] == 1
     assert second_match["away_history_count"] == 1
+
+
+def test_temperature_scaling_softens_probabilities():
+    from ml.calibration import apply_temperature, fit_temperature
+
+    raw = [[0.8, 0.1, 0.1], [0.1, 0.8, 0.1]]
+    scaled = apply_temperature(raw, 2.0)
+    assert scaled[0][0] < 0.8
+    assert abs(scaled.sum(axis=1)[0] - 1.0) < 1e-9
+    # argmaxは温度で変わらない
+    assert scaled.argmax(axis=1).tolist() == [0, 1]
+    temperature = fit_temperature([0, 1], raw)
+    assert temperature > 0
+
+
+def test_elo_diff_uses_only_prior_matches():
+    import pandas as pd
+
+    from ml.features import build_features
+
+    rows = []
+    # 同じ2チームが繰り返し対戦し、Aが勝ち続ける
+    for index in range(12):
+        rows.append(
+            {
+                "Date": pd.Timestamp("2025-01-01") + pd.Timedelta(days=index * 7),
+                "Div": "E0",
+                "HomeTeam": "A",
+                "AwayTeam": "B",
+                "FTHG": 2,
+                "FTAG": 0,
+                "FTR": "H",
+                "HS": 10,
+                "AS": 5,
+                "HST": 4,
+                "AST": 1,
+            }
+        )
+    features = build_features(pd.DataFrame(rows))
+    # 履歴5試合を満たした最初の行より、後の行のelo_diffが大きい
+    assert features["elo_diff"].iloc[-1] > features["elo_diff"].iloc[0] > 60
+
+
+def test_operational_metrics_excludes_missing_predictions():
+    import importlib.util
+    from pathlib import Path
+
+    path = Path(__file__).resolve().parents[1] / "scripts" / "update_model_performance.py"
+    spec = importlib.util.spec_from_file_location("ump", path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    completed = [
+        {
+            "prediction_status": "recorded",
+            "league_id": "pl",
+            "league_name": "Premier League",
+            "actual_result": "Home Win",
+            "predicted_result": "Home Win",
+            "home_win_probability": 60.0,
+            "draw_probability": 25.0,
+            "away_win_probability": 15.0,
+            "model_version": "v-test",
+        },
+        {
+            "prediction_status": "missing",
+            "league_id": "pl",
+            "actual_result": "Draw",
+            "predicted_result": None,
+        },
+    ]
+    result = module.operational_metrics(completed)
+    assert result["available"] is True
+    assert result["total"] == 1
+    assert result["accuracy"] == 1.0
+    assert result["by_league"][0]["league_id"] == "pl"

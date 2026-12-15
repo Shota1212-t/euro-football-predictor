@@ -8,6 +8,112 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[1]
 METADATA_PATH = ROOT / "ml" / "models" / "lightgbm_metadata.json"
 OUTPUT_PATH = ROOT / "data" / "predictions" / "model_performance.json"
+COMPLETED_PATH = ROOT / "data" / "predictions" / "completed_matches.json"
+
+RESULT_INDEX = {"Home Win": 0, "Draw": 1, "Away Win": 2}
+
+
+def operational_metrics(completed: list[dict]) -> dict:
+    """運用開始後に記録された予測と実結果から成績を計算する。
+
+    予測記録のない試合は分母に入れない。確率は百分率表記を0-1へ直す。
+    """
+    recorded = [
+        item
+        for item in completed
+        if item.get("prediction_status") == "recorded"
+        and item.get("actual_result") in RESULT_INDEX
+        and item.get("predicted_result") in RESULT_INDEX
+    ]
+    if not recorded:
+        return {"available": False, "total": 0}
+
+    def summarize(items):
+        total = len(items)
+        correct = sum(
+            1 for item in items if item["predicted_result"] == item["actual_result"]
+        )
+        log_loss_terms = []
+        brier_terms = []
+        for item in items:
+            probabilities = [
+                float(item.get(key) or 0.0) / 100.0
+                for key in (
+                    "home_win_probability",
+                    "draw_probability",
+                    "away_win_probability",
+                )
+            ]
+            total_probability = sum(probabilities)
+            if total_probability <= 0:
+                continue
+            probabilities = [value / total_probability for value in probabilities]
+            actual = RESULT_INDEX[item["actual_result"]]
+            import math
+
+            log_loss_terms.append(-math.log(max(probabilities[actual], 1e-15)))
+            brier_terms.append(
+                sum(
+                    (probabilities[index] - (1.0 if index == actual else 0.0)) ** 2
+                    for index in range(3)
+                )
+            )
+        return {
+            "total": total,
+            "correct": correct,
+            "accuracy": correct / total if total else 0.0,
+            "log_loss": sum(log_loss_terms) / len(log_loss_terms) if log_loss_terms else None,
+            "brier_score": sum(brier_terms) / len(brier_terms) if brier_terms else None,
+        }
+
+    by_league = []
+    league_ids = sorted({item.get("league_id") for item in recorded if item.get("league_id")})
+    for league_id in league_ids:
+        items = [item for item in recorded if item.get("league_id") == league_id]
+        summary = summarize(items)
+        by_league.append(
+            {
+                "league_id": league_id,
+                "league_name": items[0].get("league_name") or league_id,
+                **summary,
+            }
+        )
+
+    # 最大確率の帯ごとの表示確率と実際の的中率（校正の見え方）
+    bins = []
+    for lower, upper in [(0.0, 0.4), (0.4, 0.5), (0.5, 0.6), (0.6, 1.01)]:
+        items = []
+        for item in recorded:
+            probabilities = [
+                float(item.get(key) or 0.0) / 100.0
+                for key in (
+                    "home_win_probability",
+                    "draw_probability",
+                    "away_win_probability",
+                )
+            ]
+            confidence = max(probabilities)
+            if lower <= confidence < upper:
+                items.append((confidence, item["predicted_result"] == item["actual_result"]))
+        if items:
+            bins.append(
+                {
+                    "range": f"{int(lower * 100)}-{min(int(upper * 100), 100)}%",
+                    "count": len(items),
+                    "mean_confidence": sum(c for c, _ in items) / len(items),
+                    "hit_rate": sum(1 for _, hit in items if hit) / len(items),
+                }
+            )
+
+    return {
+        "available": True,
+        **summarize(recorded),
+        "by_league": by_league,
+        "calibration_bins": bins,
+        "model_versions": sorted(
+            {item.get("model_version") for item in recorded if item.get("model_version")}
+        ),
+    }
 
 
 def read_json(path: Path) -> dict[str, Any]:
@@ -32,7 +138,7 @@ def atomic_write(path: Path, payload: dict[str, Any]) -> None:
         raise
 
 
-def build_payload(metadata: dict[str, Any]) -> dict[str, Any]:
+def build_payload(metadata: dict[str, Any], completed: list[dict] | None = None) -> dict[str, Any]:
     metrics = metadata.get("metrics") or {}
     report = metrics.get("classification_report") or {}
     class_metrics = {
@@ -46,6 +152,7 @@ def build_payload(metadata: dict[str, Any]) -> dict[str, Any]:
     ]
     total_predictions = sum(supports)
     accuracy = float(metrics.get("accuracy", 0.0))
+    operational = operational_metrics(completed or [])
 
     return {
         "model_name": metadata.get("model", "LightGBM"),
@@ -74,22 +181,26 @@ def build_payload(metadata: dict[str, Any]) -> dict[str, Any]:
         "class_metrics": class_metrics,
         "total_predictions": total_predictions,
         "correct_predictions": int(round(accuracy * total_predictions)),
-        "by_league": [],
-        "operational_results_available": False,
+        "by_league": operational.get("by_league", []),
+        "operational": operational,
+        "operational_results_available": operational.get("available", False),
         "operational_note": (
-            "表示値は時系列ホールドアウトテスト731試合の評価結果です。"
-            "運用開始後の実試合的中率ではありません。"
+            "ホールドアウト評価は再学習前モデルの時系列テスト結果です。"
+            "運用成績は記録された予測と実結果から別途計算しています。"
         ),
         "probability_note": (
-            "本番モデルは未校正です。確率値はモデル出力の参考値であり、"
-            "現実の発生確率として断定できません。"
+            "確率は温度スケーリングで校正しています。"
+            "それでも現実の発生確率として断定はできません。"
         ),
     }
 
 
 def main() -> None:
     metadata = read_json(METADATA_PATH)
-    payload = build_payload(metadata)
+    completed = []
+    if COMPLETED_PATH.exists():
+        completed = json.loads(COMPLETED_PATH.read_text(encoding="utf-8"))
+    payload = build_payload(metadata, completed)
     atomic_write(OUTPUT_PATH, payload)
     print(f"モデル精度データ更新完了: {OUTPUT_PATH}")
     print(f"モデル: {payload['model_version']}")

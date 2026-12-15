@@ -30,7 +30,7 @@ export default async function ModelPerformancePage() {
           <Stat label="正解試合数" value={perf.correct_predictions} />
           <Stat label="使用特徴量" value={perf.feature_count} />
           <Stat label="オッズ" value={perf.production_variant === 'no_odds' ? '不使用' : '使用'} />
-          <Stat label="確率校正" value={perf.production_calibration === 'uncalibrated' ? '未校正' : '校正済み'} />
+          <Stat label="確率校正" value={perf.production_calibration === 'uncalibrated' ? '未校正' : '温度スケーリング'} />
           <Stat label="クラス重み" value={perf.class_weight || '—'} />
         </div>
         <p style={{ color: '#64748b' }}>
@@ -49,6 +49,57 @@ export default async function ModelPerformancePage() {
         </div>
         <p>{perf.operational_note}</p>
       </section>
+
+      {perf.operational?.available && (
+        <section className="card">
+          <h3>運用成績（記録された予測と実結果）</h3>
+          <div className="stats-grid">
+            <Stat label="対象試合数" value={perf.operational.total} />
+            <Stat label="的中率" value={percent(perf.operational.accuracy)} />
+            <Stat label="Log Loss" value={decimal(perf.operational.log_loss)} />
+            <Stat label="Brier Score" value={decimal(perf.operational.brier_score)} />
+          </div>
+          <p style={{ color: '#64748b' }}>
+            対象モデル：{perf.operational.model_versions?.join(', ') || '—'}
+            （旧モデルの予測を含む場合があります）
+          </p>
+          <div className="table-wrap">
+            <table>
+              <thead>
+                <tr><th>リーグ</th><th>試合数</th><th>的中率</th><th>Log Loss</th></tr>
+              </thead>
+              <tbody>
+                {(perf.operational.by_league ?? []).map((league) => (
+                  <tr key={league.league_id ?? league.league_name}>
+                    <td>{league.league_name}</td>
+                    <td>{league.total ?? '—'}</td>
+                    <td>{percent(league.accuracy)}</td>
+                    <td>{decimal(league.log_loss)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <h4>確率帯ごとの的中率</h4>
+          <div className="table-wrap">
+            <table>
+              <thead>
+                <tr><th>最大確率帯</th><th>試合数</th><th>平均表示確率</th><th>実際の的中率</th></tr>
+              </thead>
+              <tbody>
+                {(perf.operational.calibration_bins ?? []).map((bin) => (
+                  <tr key={bin.range}>
+                    <td>{bin.range}</td>
+                    <td>{bin.count}</td>
+                    <td>{percent(bin.mean_confidence)}</td>
+                    <td>{percent(bin.hit_rate)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )}
 
       <section className="card">
         <h3>引き分け検出性能</h3>

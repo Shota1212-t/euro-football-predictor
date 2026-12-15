@@ -2,29 +2,18 @@
 
 Status: in_progress
 
-## Prior implementation review
-- Reviewed the existing handoff, progress and test records plus backend/data/frontend source.
-- Completed API routes exist at `/api/v1/matches/completed/list` and `/api/v1/matches/completed/performance`.
-- The workflow already invokes `scripts/update_all.py` and stages `data/processed` and `data/predictions` directory-wide, so the three generated JSON files are included without an unnecessary workflow rewrite.
-- No external API or Football-Data.co.uk request was made.
+## 2026-12-15 監査対応
+- P0: 次節予測の欠落（残り試合が次節を塞ぐ問題）、完了試合のリーグ絞り込み、日次更新の鮮度表示を修正（PR #1マージ済み）。
+- P1: 本番で死んでいたオンデマンドモデルAPI（/model/status, /model/predict）を削除し、Next.js 14→16.5.1 / React 19へ更新、ESLint flat config追加（PR #2マージ済み）。
+- モデルv3: Elo差+リーグダミー特徴量、温度スケーリング校正、今シーズン結果のチーム名対応付け修正（従来は今シーズン結果が直近成績に反映されていなかった）、運用成績・リーグ別成績・確率帯別的中率の表示。
+  - ホールドアウト（834試合）: Accuracy 44.2%、Log Loss 1.034（旧モデル 40.6% / 1.144）。
+  - 学習は `python -m ml.train_lightgbm`（履歴CSV+今シーズン結果から再現可能）。
 
-## This iteration
-- Converted `frontend/app/matches/page.tsx` to an interactive existing-style page with Upcoming / Completed switching.
-- Reused the existing tabs, cards, grid, header, empty and error components/classes rather than redesigning the page.
-- Added completed match API methods in `frontend/app/lib/api.ts`.
-- Added `CompletedMatch` and `CompletedPerformance` contracts in `frontend/app/lib/types.ts`.
-- Completed cards display score, actual result, prediction, probabilities, hit/miss, confidence, data quality and model version when a historical prediction exists.
-- Missing prediction records display only `予測記録なし` and do not fabricate probabilities, metadata or an incorrect verdict.
-- Completed hit-rate summary excludes missing prediction records and safely returns 0.0% for a zero denominator. League filtering applies to completed rows and the summary label states it is filtered.
+## 手動対応が必要（GitHub App権限でworkflow編集不可）
+1. `.github/workflows/update-data.yml` のcron `37 0 * * *` → `37 15 * * *`
+2. `.github/workflows/ci.yml` のfrontend-buildに `npm run lint` ステップ追加
 
-## Commands and results
-- `python -m compileall -q backend ml scripts test`: passed.
-- `pytest -q`: 28 passed.
-- `npm ci` after frontend changes: transport timeout in this environment; dependency installation did not complete.
-- `npm run build` before dependencies were available: failed with `next: not found`; it must be retried after a successful `npm ci`.
-- No git metadata exists in the supplied ZIP, so git status/diff commands cannot be used.
-
-## Remaining work
-1. Run `cd frontend && npm ci && npm run build`; run `npm run lint` if the installed Next version supports the script.
-2. Audit/expand backend mocks to explicitly cover every individual case listed in the latest handoff if the current 28 tests do not cover them.
-3. Keep status `in_progress` until frontend dependency/build validation and any missing mock coverage are complete.
+## 残課題
+- 監督38/96クラブ・選手スカッド確認38/96クラブのデータ完全性（実データ取得元の制約。架空データで埋めない）。
+- `__pycache__` 追跡ファイル51件の除去。
+- 完了試合APIのページネーションは実装済み。frontendのfetchキャッシュ最適化は未実施。
