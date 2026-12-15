@@ -57,7 +57,7 @@ def status_item(
         "records": records,
         "status": "Success" if exists else "Not configured",
         "error": None if exists else notes,
-        "next_update": "手動実行",
+        "next_update": "毎日自動更新（GitHub Actions）",
         "is_stale": not exists,
     }
 

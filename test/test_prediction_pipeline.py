@@ -270,7 +270,7 @@ def test_saved_predictions_have_required_fields_and_valid_probabilities():
 
 
 def test_completed_matches_empty_list_is_valid_state(monkeypatch):
-    monkeypatch.setattr(ds, "get_completed_matches", lambda: [])
+    monkeypatch.setattr(ds, "get_completed_matches", lambda **kwargs: [])
     assert ds.get_completed_matches() == []
     perf = ds.get_completed_performance()
     assert perf["total_predictions"] == 0
@@ -283,7 +283,7 @@ def test_completed_performance_zero_total_is_safe_and_non_negative(monkeypatch):
     monkeypatch.setattr(
         ds,
         "get_completed_matches",
-        lambda: [
+        lambda **kwargs: [
             {"prediction_status": "recorded", "is_correct": False},
             {"prediction_status": "recorded", "is_correct": False},
         ],
@@ -296,7 +296,7 @@ def test_completed_performance_zero_total_is_safe_and_non_negative(monkeypatch):
     assert np.isfinite(float(perf["accuracy"]))
 
 
-def test_saved_predictions_are_one_matchday_per_league():
+def test_saved_predictions_cover_next_round_per_league():
     fixtures = read_json(FIXTURES_PATH)
     predictions = read_json(PREDICTIONS_PATH)
     matchday_by_id = {
@@ -317,7 +317,77 @@ def test_saved_predictions_are_one_matchday_per_league():
         "bundesliga",
         "ligue1",
     }
-    assert all(len(matchdays) == 1 for matchdays in league_matchdays.values())
+    # 残り試合＋次の完全な節を対象にするため、リーグごとに1〜2節を許容する。
+    assert all(1 <= len(matchdays) <= 2 for matchdays in league_matchdays.values())
+
+
+def _fixture(match_id, league_id, matchday, kickoff):
+    return {
+        "id": match_id,
+        "league_id": league_id,
+        "matchday": matchday,
+        "kickoff": kickoff,
+    }
+
+
+def test_select_prediction_fixtures_includes_next_round_after_leftover(
+    prediction_module,
+):
+    fixtures = [_fixture("leftover", "pl", 15, "2026-12-14T20:00:00Z")]
+    fixtures += [
+        _fixture(f"next-{index}", "pl", 16, "2026-12-19T15:00:00Z")
+        for index in range(10)
+    ]
+    fixtures += [
+        _fixture(f"later-{index}", "pl", 17, "2026-12-26T15:00:00Z")
+        for index in range(10)
+    ]
+
+    selected, matchdays = prediction_module.select_prediction_fixtures(
+        fixtures,
+        pd.Timestamp("2026-12-14T00:00:00Z"),
+    )
+
+    assert matchdays["pl"] == [15, 16]
+    assert len(selected) == 11
+
+
+def test_select_prediction_fixtures_full_round_only(prediction_module):
+    fixtures = [
+        _fixture(f"round-{index}", "bundesliga", 14, "2026-12-19T14:30:00Z")
+        for index in range(9)
+    ]
+    fixtures += [
+        _fixture(f"next-{index}", "bundesliga", 15, "2027-01-09T14:30:00Z")
+        for index in range(9)
+    ]
+
+    selected, matchdays = prediction_module.select_prediction_fixtures(
+        fixtures,
+        pd.Timestamp("2026-12-14T00:00:00Z"),
+    )
+
+    assert matchdays["bundesliga"] == [14]
+    assert len(selected) == 9
+
+
+def test_select_prediction_fixtures_postponed_match_does_not_block(
+    prediction_module,
+):
+    # 延期された15節が2月に再設定されても、直近の16節を優先する。
+    fixtures = [_fixture("postponed", "pl", 15, "2027-02-10T20:00:00Z")]
+    fixtures += [
+        _fixture(f"next-{index}", "pl", 16, "2026-12-19T15:00:00Z")
+        for index in range(10)
+    ]
+
+    selected, matchdays = prediction_module.select_prediction_fixtures(
+        fixtures,
+        pd.Timestamp("2026-12-14T00:00:00Z"),
+    )
+
+    assert matchdays["pl"] == [16]
+    assert len(selected) == 10
 
 
 

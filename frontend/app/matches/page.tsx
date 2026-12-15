@@ -57,7 +57,7 @@ export default function MatchesPage() {
 
     const loadCompleted = async () => {
       try {
-        const data = await api.completedMatches({ league });
+        const data = await api.completedMatches({ league, limit: 100 });
         if (!active) return;
         setCompleted(data ?? []);
         setCompletedError(data === null ? '終了済み試合の取得に失敗しました。' : null);
@@ -133,7 +133,7 @@ export default function MatchesPage() {
       {hasCompletedError ? <ErrorState message={completedError ?? '終了済み試合の取得に失敗しました。'} showBackendHint={false} /> : null}
       {hasPerformanceError ? <ErrorState message={performanceError ?? '成績集計の取得に失敗しました。'} showBackendHint={false} /> : null}
       {completed === null ? <p>読み込み中...</p> : <>
-        <div className="card" style={{ marginBottom: 16 }}><b>{league ? 'フィルター中の成績' : '全体成績'}</b><div className="muted">予測記録あり {effectivePerformance.total_predictions}試合 · 的中 {effectivePerformance.correct_predictions} · 不的中 {effectivePerformance.incorrect_predictions} · 的中率 {safePercent(effectivePerformance.accuracy).toFixed(1)}%</div></div>
+        <div className="card" style={{ marginBottom: 16 }}><b>{league ? 'フィルター中の成績' : '全体成績'}</b><div className="muted">予測記録あり {effectivePerformance.total_predictions}試合 · 的中 {effectivePerformance.correct_predictions} · 不的中 {effectivePerformance.incorrect_predictions} · 的中率 {safePercent(effectivePerformance.accuracy).toFixed(1)}% · 直近{completed.length}試合を表示</div></div>
         {completed.length === 0 ? <EmptyState message="終了済み試合データはまだありません" /> : <div className="grid">{completed.map(m => <div className="span6" key={m.id}><CompletedCard match={m} /></div>)}</div>}
       </>}
     </>}

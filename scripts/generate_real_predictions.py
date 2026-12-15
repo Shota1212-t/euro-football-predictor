@@ -746,6 +746,60 @@ def atomic_write_predictions(predictions: list[dict]) -> None:
         raise
 
 
+def select_prediction_fixtures(
+    fixtures: list[dict],
+    now: pd.Timestamp,
+) -> tuple[list[dict], dict[str, list[int]]]:
+    """リーグごとに次節の予測対象を選ぶ。
+
+    matchday番号の最小値だけで選ぶと、月曜開催の残り1〜2試合が
+    次の完全な節を塞いでしまう。キックオフ順で最初の節を取り、
+    その残りが次の節の半分未満なら次の節も合わせて対象にする。
+    延期試合が遠い将来に再設定された場合も、直近の節を優先できる。
+    """
+    future = [
+        fixture
+        for fixture in fixtures
+        if fixture.get("matchday") is not None
+        and pd.Timestamp(fixture["kickoff"]) >= now
+    ]
+    future.sort(key=lambda fixture: fixture["kickoff"])
+
+    selected: list[dict] = []
+    selected_matchdays: dict[str, list[int]] = {}
+    for league_id in LEAGUE_NAMES:
+        league_fixtures = [
+            fixture
+            for fixture in future
+            if fixture.get("league_id") == league_id
+        ]
+        if not league_fixtures:
+            print(f"WARNING: {league_id} has no future fixtures with matchday")
+            continue
+
+        rounds: dict[int, list[dict]] = {}
+        for fixture in league_fixtures:
+            rounds.setdefault(int(fixture["matchday"]), []).append(fixture)
+        ordered_rounds = sorted(
+            rounds.items(),
+            key=lambda item: min(fixture["kickoff"] for fixture in item[1]),
+        )
+
+        chosen = [ordered_rounds[0]]
+        if len(ordered_rounds) > 1:
+            first_count = len(ordered_rounds[0][1])
+            second_count = len(ordered_rounds[1][1])
+            if first_count * 2 < second_count:
+                chosen.append(ordered_rounds[1])
+
+        for matchday, round_fixtures in chosen:
+            selected.extend(round_fixtures)
+            selected_matchdays.setdefault(league_id, []).append(matchday)
+
+    selected.sort(key=lambda fixture: fixture["kickoff"])
+    return selected, selected_matchdays
+
+
 def main() -> None:
     required_paths = (
         FIXTURES_PATH,
@@ -777,32 +831,7 @@ def main() -> None:
         | set(second_division_matches["AwayTeam"].dropna())
     )
     now = pd.Timestamp(datetime.now(timezone.utc))
-    future = [f for f in fixtures if pd.Timestamp(f["kickoff"]) >= now]
-    future.sort(key=lambda f: f["kickoff"])
-
-    selected = []
-    selected_matchdays = {}
-    for league_id in LEAGUE_NAMES:
-        league_fixtures = [
-            fixture
-            for fixture in future
-            if fixture.get("league_id") == league_id
-            and fixture.get("matchday") is not None
-        ]
-        if not league_fixtures:
-            print(f"WARNING: {league_id} has no future fixtures with matchday")
-            continue
-
-        next_matchday = min(int(fixture["matchday"]) for fixture in league_fixtures)
-        matchday_fixtures = [
-            fixture
-            for fixture in league_fixtures
-            if int(fixture["matchday"]) == next_matchday
-        ]
-        selected.extend(matchday_fixtures)
-        selected_matchdays[league_id] = next_matchday
-
-    selected.sort(key=lambda fixture: fixture["kickoff"])
+    selected, selected_matchdays = select_prediction_fixtures(fixtures, now)
 
     predictions = []
     full_history_count = 0
@@ -997,9 +1026,10 @@ def main() -> None:
     atomic_write_predictions(predictions)
 
     print(f"予測生成: {len(predictions)}試合")
-    for league_id, matchday in selected_matchdays.items():
+    for league_id, matchdays in selected_matchdays.items():
         count = sum(1 for item in predictions if item["league_id"] == league_id)
-        print(f"{league_id}: matchday {matchday} / {count}試合")
+        matchday_label = ", ".join(str(matchday) for matchday in matchdays)
+        print(f"{league_id}: matchday {matchday_label} / {count}試合")
     print(f"1部実履歴使用: {full_history_count}試合")
     print(f"2部実履歴使用: {second_division_history_count}試合")
     print(f"リーグ平均補完: {estimated_count}試合")
