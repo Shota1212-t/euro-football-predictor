@@ -2,10 +2,11 @@ import { api } from '../../lib/api';
 import { Crest, ErrorState, Form, Header, Stat, TeamCrest } from '../../components/ui';
 
 export default async function ManagerDetailPage({
-  params,
+  params: paramsPromise,
 }: {
-  params: { id: string };
+  params: Promise<{ id: string }>;
 }) {
+  const params = await paramsPromise;
   const detail = await api.manager(params.id);
   if (!detail) {
     return (

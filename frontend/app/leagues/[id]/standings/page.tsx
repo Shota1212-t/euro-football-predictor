@@ -24,12 +24,14 @@ function isStandingTab(value: string | undefined): value is StandingTab {
 }
 
 export default async function StandingsPage({
-  params,
-  searchParams,
+  params: paramsPromise,
+  searchParams: searchParamsPromise,
 }: {
-  params: { id: string };
-  searchParams: { tab?: string };
+  params: Promise<{ id: string }>;
+  searchParams: Promise<{ tab?: string }>;
 }) {
+  const params = await paramsPromise;
+  const searchParams = await searchParamsPromise;
   const tab: StandingTab = isStandingTab(searchParams.tab)
     ? searchParams.tab
     : 'total';

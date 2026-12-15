@@ -11,10 +11,11 @@ const LEAGUES = [
 ] as const;
 
 export default async function TeamsPage({
-  searchParams,
+  searchParams: searchParamsPromise,
 }: {
-  searchParams: { league?: string; q?: string };
+  searchParams: Promise<{ league?: string; q?: string }>;
 }) {
+  const searchParams = await searchParamsPromise;
   const data = await api.teams({
     league_id: searchParams.league,
     search: searchParams.q,

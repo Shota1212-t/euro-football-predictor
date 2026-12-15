@@ -30,16 +30,17 @@ function EmploymentBadge({ verified }: { verified: boolean }) {
 }
 
 export default async function ManagersPage({
-  searchParams,
+  searchParams: searchParamsPromise,
 }: {
-  searchParams: {
+  searchParams: Promise<{
     league?: string;
     team?: string;
     role?: string;
     q?: string;
     page?: string;
-  };
+  }>;
 }) {
+  const searchParams = await searchParamsPromise;
   const page = Math.max(1, Number(searchParams.page || '1') || 1);
   const data = await api.managers({
     league_id: searchParams.league,
