@@ -8,7 +8,8 @@ const API_BASE = process.env.NEXT_PUBLIC_API_BASE_URL || 'http://localhost:8000'
 
 async function apiFetch<T>(path: string): Promise<T | null> {
   try {
-    const res = await fetch(`${API_BASE}${path}`, { cache: 'no-store' });
+    // データ更新は日次。5分キャッシュでAPI負荷と表示速度を改善する。
+    const res = await fetch(`${API_BASE}${path}`, { next: { revalidate: 300 } });
     if (!res.ok) return null;
     return (await res.json()) as T;
   } catch {
