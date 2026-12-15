@@ -120,18 +120,69 @@ def get_rankings(league_id: str, kind: str = "goals") -> list[dict]:
     return get_rankings_payload(league_id).get(kind, [])
 
 
-def get_predictions() -> list[dict]:
-    return [_enrich_prediction(item) for item in _read_json(PREDICTIONS_DIR / "matches.json", [])]
+def _kickoff(item: dict):
+    from datetime import datetime, timezone
+
+    try:
+        kickoff = datetime.fromisoformat(
+            str(item.get("kickoff", "")).replace("Z", "+00:00")
+        )
+    except ValueError:
+        return None
+    if kickoff.tzinfo is None:
+        kickoff = kickoff.replace(tzinfo=timezone.utc)
+    return kickoff
+
+
+def get_predictions(include_past: bool = False) -> list[dict]:
+    """予測一覧を返す。既定ではキックオフ済みを「今後の試合」に含めない。
+
+    日次更新が遅れても終了済み試合が今後の試合として表示されないよう、
+    配信側でも除外する。詳細表示は include_past=True で取得する。
+    """
+    from datetime import datetime, timezone
+
+    rows = _read_json(PREDICTIONS_DIR / "matches.json", [])
+    if not include_past:
+        now = datetime.now(timezone.utc)
+        rows = [
+            item
+            for item in rows
+            if (_kickoff(item) is not None and _kickoff(item) > now)
+        ]
+    return [_enrich_prediction(item) for item in rows]
+
 
 def get_prediction(match_id: str) -> dict | None:
-    return next((item for item in get_predictions() if item["id"] == match_id), None)
+    return next(
+        (
+            item
+            for item in get_predictions(include_past=True)
+            if item["id"] == match_id
+        ),
+        None,
+    )
 
 
-def get_completed_matches() -> list[dict]:
-    return [_enrich_prediction(item) for item in _read_json(PREDICTIONS_DIR / "completed_matches.json", [])]
+def get_completed_matches(
+    league: str | None = None,
+    limit: int | None = None,
+    offset: int = 0,
+) -> list[dict]:
+    rows = _read_json(PREDICTIONS_DIR / "completed_matches.json", [])
+    if league:
+        rows = [item for item in rows if item.get("league_id") == league]
+    # 直近の試合から見せる。
+    rows = sorted(rows, key=lambda item: item.get("kickoff", ""), reverse=True)
+    if offset:
+        rows = rows[offset:]
+    if limit is not None:
+        rows = rows[:limit]
+    return [_enrich_prediction(item) for item in rows]
 
-def get_completed_performance() -> dict:
-    rows = get_completed_matches()
+
+def get_completed_performance(league: str | None = None) -> dict:
+    rows = get_completed_matches(league=league)
     recorded = [x for x in rows if x.get("prediction_status") == "recorded"]
     correct = sum(1 for x in recorded if x.get("is_correct"))
     total_predictions = len(recorded)

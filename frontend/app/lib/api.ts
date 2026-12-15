@@ -34,7 +34,7 @@ export const api = {
   player: (id: string) => apiFetch<PlayerDetail>(`/api/v1/players/${id}`),
   managers: (params: { league_id?: string; team_id?: string; role?: string; search?: string; limit?: number; offset?: number } = {}) => apiFetch<ManagerListResponse>(`/api/v1/managers${qs({ league_id: params.league_id, team_id: params.team_id, role: params.role, search: params.search, limit: params.limit?.toString(), offset: params.offset?.toString() })}`),
   manager: (id: string) => apiFetch<ManagerDetail>(`/api/v1/managers/${id}`),
-  completedMatches: (params: { league?: string } = {}) => apiFetch<CompletedMatch[]>(`/api/v1/matches/completed/list${qs(params)}`),
+  completedMatches: (params: { league?: string; limit?: number; offset?: number } = {}) => apiFetch<CompletedMatch[]>(`/api/v1/matches/completed/list${qs({ league: params.league, limit: params.limit?.toString(), offset: params.offset?.toString() })}`),
   completedPerformance: (params: { league?: string } = {}) => apiFetch<CompletedPerformance>(`/api/v1/matches/completed/performance${qs(params)}`),
   modelPerformance: () => apiFetch<ModelPerformance>('/api/v1/model/performance'),
   dataStatus: () => apiFetch<DataStatusItem[]>('/api/v1/data-status'),

@@ -33,12 +33,19 @@ def list_matches(
 
 
 @router.get("/completed/list")
-def list_completed_matches():
-    return ds.get_completed_matches()
+def list_completed_matches(
+    league: Optional[str] = Query(None, description="league_id で絞り込み"),
+    limit: Optional[int] = Query(None, ge=1, le=500, description="最大取得件数"),
+    offset: int = Query(0, ge=0, description="取得開始位置"),
+):
+    return ds.get_completed_matches(league=league, limit=limit, offset=offset)
+
 
 @router.get("/completed/performance")
-def completed_performance():
-    return ds.get_completed_performance()
+def completed_performance(
+    league: Optional[str] = Query(None, description="league_id で絞り込み"),
+):
+    return ds.get_completed_performance(league=league)
 
 
 @router.get("/{match_id}")
