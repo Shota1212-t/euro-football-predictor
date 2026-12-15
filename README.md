@@ -14,7 +14,7 @@ API Docs:
 https://euro-football-predictor.vercel.app/docs
 
 > [!IMPORTANT]
-> 本アプリの勝敗確率は、未校正の機械学習モデルが出力した参考値です。実際の発生確率、賭けの推奨、利益を保証する情報ではありません。
+> 本アプリの勝敗確率は、温度スケーリングで校正した機械学習モデルの参考値です。実際の発生確率、賭けの推奨、利益を保証する情報ではありません。
 
 ## 主な機能
 
@@ -33,7 +33,7 @@ https://euro-football-predictor.vercel.app/docs
 
 ## 現在のデータ状態
 
-2026年7月時点の開発データです。
+2026年12月時点の開発データです。
 
 | 項目 | 件数・状態 |
 |---|---:|
@@ -44,7 +44,7 @@ https://euro-football-predictor.vercel.app/docs
 | 監督 | 38人（暫定所属） |
 | 追加大会 | 209試合 |
 | SHAP説明 | 48試合 |
-| 自動テスト | 24件 |
+| 自動テスト | 49件 |
 
 開幕前は順位表を0試合・0勝点で表示し、選手ランキングは`preseason`状態になります。開幕後にデータ提供元が現シーズン情報を返すと、更新処理によって実データへ切り替わります。
 
@@ -52,8 +52,8 @@ https://euro-football-predictor.vercel.app/docs
 
 ### Frontend
 
-- Next.js 14.2.13
-- React
+- Next.js 16.5.1
+- React 19
 - TypeScript
 - Lucide React
 

@@ -78,7 +78,7 @@ ml/models/*.pt
 ml/models/*.pth
 
 # 本番で使用するモデル
-!ml/models/lightgbm_model.joblib
+!ml/models/lightgbm_model.txt
 
 # モデル情報
 !ml/models/lightgbm_metadata.json

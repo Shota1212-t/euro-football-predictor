@@ -190,7 +190,31 @@ export interface MatchPrediction {
   odds?: { home: number; draw: number; away: number } | null; model_version?: string;
 }
 
-export interface LeaguePerformance { league_name: string; accuracy: number; }
+export interface LeaguePerformance {
+  league_id?: string;
+  league_name: string;
+  total?: number;
+  correct?: number;
+  accuracy: number;
+  log_loss?: number | null;
+  brier_score?: number | null;
+}
+export interface OperationalPerformance {
+  available: boolean;
+  total: number;
+  correct?: number;
+  accuracy?: number;
+  log_loss?: number | null;
+  brier_score?: number | null;
+  by_league?: LeaguePerformance[];
+  calibration_bins?: {
+    range: string;
+    count: number;
+    mean_confidence: number;
+    hit_rate: number;
+  }[];
+  model_versions?: string[];
+}
 export interface ClassPerformance {
   precision?: number;
   recall?: number;
@@ -230,6 +254,7 @@ export interface ModelPerformance {
   total_predictions: number;
   correct_predictions: number;
   by_league: LeaguePerformance[];
+  operational?: OperationalPerformance;
   operational_results_available: boolean;
   operational_note?: string | null;
   probability_note?: string | null;
