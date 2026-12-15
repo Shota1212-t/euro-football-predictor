@@ -8,7 +8,7 @@
     "season_end": "2027-05-30",
     "current_matchday": 15,
     "source": "football-data.org",
-    "updated_at": "2026-12-14T14:52:40.951784+00:00",
+    "updated_at": "2026-12-15T19:51:15.686516+00:00",
     "state": "available",
     "message": null,
     "available_types": [
@@ -45,17 +45,6 @@
       "value": 12
     },
     {
-      "player_id": "fdp-8685",
-      "football_data_player_id": 8685,
-      "player_name": "Marcus Thuram-Ulien",
-      "team_id": "fd-108",
-      "football_data_team_id": 108,
-      "team_name": "FC Internazionale Milano",
-      "position": null,
-      "nationality": "France",
-      "value": 9
-    },
-    {
       "player_id": "fdp-120679",
       "football_data_player_id": 120679,
       "player_name": "Nikola Krstović",
@@ -64,6 +53,17 @@
       "team_name": "Atalanta BC",
       "position": null,
       "nationality": "Montenegro",
+      "value": 10
+    },
+    {
+      "player_id": "fdp-8685",
+      "football_data_player_id": 8685,
+      "player_name": "Marcus Thuram-Ulien",
+      "team_id": "fd-108",
+      "football_data_team_id": 108,
+      "team_name": "FC Internazionale Milano",
+      "position": null,
+      "nationality": "France",
       "value": 9
     },
     {
@@ -265,6 +265,17 @@
       "value": 4
     },
     {
+      "player_id": "fdp-30629",
+      "football_data_player_id": 30629,
+      "player_name": "Eljif Elmas",
+      "team_id": "fd-102",
+      "football_data_team_id": 102,
+      "team_name": "Atalanta BC",
+      "position": null,
+      "nationality": "North Macedonia",
+      "value": 4
+    },
+    {
       "player_id": "fdp-250304",
       "football_data_player_id": 250304,
       "player_name": "Franco Mastantuono",
@@ -306,6 +317,17 @@
       "team_name": "SS Lazio",
       "position": null,
       "nationality": "Italy",
+      "value": 4
+    },
+    {
+      "player_id": "fdp-133547",
+      "football_data_player_id": 133547,
+      "player_name": "Nick Woltemade",
+      "team_id": "fd-109",
+      "football_data_team_id": 109,
+      "team_name": "Juventus FC",
+      "position": null,
+      "nationality": "Germany",
       "value": 4
     },
     {
@@ -372,17 +394,6 @@
       "team_name": "Atalanta BC",
       "position": null,
       "nationality": "Belgium",
-      "value": 3
-    },
-    {
-      "player_id": "fdp-30629",
-      "football_data_player_id": 30629,
-      "player_name": "Eljif Elmas",
-      "team_id": "fd-102",
-      "football_data_team_id": 102,
-      "team_name": "Atalanta BC",
-      "position": null,
-      "nationality": "North Macedonia",
       "value": 3
     },
     {
@@ -526,17 +537,6 @@
       "team_name": "AS Roma",
       "position": null,
       "nationality": "Italy",
-      "value": 3
-    },
-    {
-      "player_id": "fdp-133547",
-      "football_data_player_id": 133547,
-      "player_name": "Nick Woltemade",
-      "team_id": "fd-109",
-      "football_data_team_id": 109,
-      "team_name": "Juventus FC",
-      "position": null,
-      "nationality": "Germany",
       "value": 3
     },
     {
@@ -760,6 +760,17 @@
       "value": 2
     },
     {
+      "player_id": "fdp-2681",
+      "football_data_player_id": 2681,
+      "player_name": "Gianluca Scamacca",
+      "team_id": "fd-102",
+      "football_data_team_id": 102,
+      "team_name": "Atalanta BC",
+      "position": null,
+      "nationality": "Italy",
+      "value": 2
+    },
+    {
       "player_id": "fdp-822",
       "football_data_player_id": 822,
       "player_name": "Hassane Kamara",
@@ -944,17 +955,6 @@
       "team_name": "Genoa CFC",
       "position": null,
       "nationality": "Iceland",
-      "value": 2
-    },
-    {
-      "player_id": "fdp-204288",
-      "football_data_player_id": 204288,
-      "player_name": "Nesta Elphege",
-      "team_id": "fd-112",
-      "football_data_team_id": 112,
-      "team_name": "Parma Calcio 1913",
-      "position": null,
-      "nationality": "France",
       "value": 2
     },
     {
@@ -1741,17 +1741,6 @@
       "value": 1
     },
     {
-      "player_id": "fdp-204288",
-      "football_data_player_id": 204288,
-      "player_name": "Nesta Elphege",
-      "team_id": "fd-112",
-      "football_data_team_id": 112,
-      "team_name": "Parma Calcio 1913",
-      "position": null,
-      "nationality": "France",
-      "value": 1
-    },
-    {
       "player_id": "fdp-133547",
       "football_data_player_id": 133547,
       "player_name": "Nick Woltemade",
@@ -1897,6 +1886,17 @@
       "value": 15
     },
     {
+      "player_id": "fdp-1106",
+      "football_data_player_id": 1106,
+      "player_name": "Bremer",
+      "team_id": "fd-109",
+      "football_data_team_id": 109,
+      "team_name": "Juventus FC",
+      "position": null,
+      "nationality": "Brazil",
+      "value": 15
+    },
+    {
       "player_id": "fdp-125523",
       "football_data_player_id": 125523,
       "player_name": "Cas Odenthal",
@@ -1905,6 +1905,17 @@
       "team_name": "US Sassuolo Calcio",
       "position": null,
       "nationality": "Netherlands",
+      "value": 15
+    },
+    {
+      "player_id": "fdp-129947",
+      "football_data_player_id": 129947,
+      "player_name": "Charles De Ketelaere",
+      "team_id": "fd-102",
+      "football_data_team_id": 102,
+      "team_name": "Atalanta BC",
+      "position": null,
+      "nationality": "Belgium",
       "value": 15
     },
     {
@@ -2062,6 +2073,28 @@
       "value": 15
     },
     {
+      "player_id": "fdp-265567",
+      "football_data_player_id": 265567,
+      "player_name": "Jay Robinson",
+      "team_id": "fd-5911",
+      "football_data_team_id": 5911,
+      "team_name": "AC Monza",
+      "position": null,
+      "nationality": "England",
+      "value": 15
+    },
+    {
+      "player_id": "fdp-97869",
+      "football_data_player_id": 97869,
+      "player_name": "Junior Messias",
+      "team_id": "fd-107",
+      "football_data_team_id": 107,
+      "team_name": "Genoa CFC",
+      "position": null,
+      "nationality": "Brazil",
+      "value": 15
+    },
+    {
       "player_id": "fdp-7567",
       "football_data_player_id": 7567,
       "player_name": "Jurgen Ekkelenkamp",
@@ -2070,6 +2103,17 @@
       "team_name": "Udinese Calcio",
       "position": null,
       "nationality": "Netherlands",
+      "value": 15
+    },
+    {
+      "player_id": "fdp-272213",
+      "football_data_player_id": 272213,
+      "player_name": "Kerim Alajbegović",
+      "team_id": "fd-109",
+      "football_data_team_id": 109,
+      "team_name": "Juventus FC",
+      "position": null,
+      "nationality": "Bosnia-Herzegovina",
       "value": 15
     },
     {
@@ -2172,6 +2216,17 @@
       "value": 15
     },
     {
+      "player_id": "fdp-172413",
+      "football_data_player_id": 172413,
+      "player_name": "Mikael Egill Ellertsson",
+      "team_id": "fd-107",
+      "football_data_team_id": 107,
+      "team_name": "Genoa CFC",
+      "position": null,
+      "nationality": "Iceland",
+      "value": 15
+    },
+    {
       "player_id": "fdp-192382",
       "football_data_player_id": 192382,
       "player_name": "Niccolo Pisilli",
@@ -2205,6 +2260,17 @@
       "value": 15
     },
     {
+      "player_id": "fdp-120679",
+      "football_data_player_id": 120679,
+      "player_name": "Nikola Krstović",
+      "team_id": "fd-102",
+      "football_data_team_id": 102,
+      "team_name": "Atalanta BC",
+      "position": null,
+      "nationality": "Montenegro",
+      "value": 15
+    },
+    {
       "player_id": "fdp-212456",
       "football_data_player_id": 212456,
       "player_name": "Oliver Nielsen",
@@ -2224,6 +2290,17 @@
       "team_name": "FC Internazionale Milano",
       "position": null,
       "nationality": "Croatia",
+      "value": 15
+    },
+    {
+      "player_id": "fdp-53190",
+      "football_data_player_id": 53190,
+      "player_name": "Ricardo Mangas",
+      "team_id": "fd-5911",
+      "football_data_team_id": 5911,
+      "team_name": "AC Monza",
+      "position": null,
+      "nationality": "Portugal",
       "value": 15
     },
     {
@@ -2293,6 +2370,17 @@
       "value": 15
     },
     {
+      "player_id": "fdp-7693",
+      "football_data_player_id": 7693,
+      "player_name": "Teun Koopmeiners",
+      "team_id": "fd-109",
+      "football_data_team_id": 109,
+      "team_name": "Juventus FC",
+      "position": null,
+      "nationality": "Netherlands",
+      "value": 15
+    },
+    {
       "player_id": "fdp-171448",
       "football_data_player_id": 171448,
       "player_name": "Tijjani Noslin",
@@ -2326,15 +2414,15 @@
       "value": 15
     },
     {
-      "player_id": "fdp-1106",
-      "football_data_player_id": 1106,
-      "player_name": "Bremer",
-      "team_id": "fd-109",
-      "football_data_team_id": 109,
-      "team_name": "Juventus FC",
+      "player_id": "fdp-81440",
+      "football_data_player_id": 81440,
+      "player_name": "Éderson",
+      "team_id": "fd-102",
+      "football_data_team_id": 102,
+      "team_name": "Atalanta BC",
       "position": null,
       "nationality": "Brazil",
-      "value": 14
+      "value": 15
     },
     {
       "player_id": "fdp-167689",
@@ -2345,17 +2433,6 @@
       "team_name": "FC Internazionale Milano",
       "position": null,
       "nationality": "Brazil",
-      "value": 14
-    },
-    {
-      "player_id": "fdp-129947",
-      "football_data_player_id": 129947,
-      "player_name": "Charles De Ketelaere",
-      "team_id": "fd-102",
-      "football_data_team_id": 102,
-      "team_name": "Atalanta BC",
-      "position": null,
-      "nationality": "Belgium",
       "value": 14
     },
     {
@@ -2370,6 +2447,28 @@
       "value": 14
     },
     {
+      "player_id": "fdp-8990",
+      "football_data_player_id": 8990,
+      "player_name": "Edon Zhegrova",
+      "team_id": "fd-109",
+      "football_data_team_id": 109,
+      "team_name": "Juventus FC",
+      "position": null,
+      "nationality": "Kosovo",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-30629",
+      "football_data_player_id": 30629,
+      "player_name": "Eljif Elmas",
+      "team_id": "fd-102",
+      "football_data_team_id": 102,
+      "team_name": "Atalanta BC",
+      "position": null,
+      "nationality": "North Macedonia",
+      "value": 14
+    },
+    {
       "player_id": "fdp-211564",
       "football_data_player_id": 211564,
       "player_name": "Giorgi Kvernadze",
@@ -2381,36 +2480,14 @@
       "value": 14
     },
     {
-      "player_id": "fdp-265567",
-      "football_data_player_id": 265567,
-      "player_name": "Jay Robinson",
+      "player_id": "fdp-252836",
+      "football_data_player_id": 252836,
+      "player_name": "Gustavo Varela",
       "team_id": "fd-5911",
       "football_data_team_id": 5911,
       "team_name": "AC Monza",
       "position": null,
-      "nationality": "England",
-      "value": 14
-    },
-    {
-      "player_id": "fdp-97869",
-      "football_data_player_id": 97869,
-      "player_name": "Junior Messias",
-      "team_id": "fd-107",
-      "football_data_team_id": 107,
-      "team_name": "Genoa CFC",
-      "position": null,
-      "nationality": "Brazil",
-      "value": 14
-    },
-    {
-      "player_id": "fdp-272213",
-      "football_data_player_id": 272213,
-      "player_name": "Kerim Alajbegović",
-      "team_id": "fd-109",
-      "football_data_team_id": 109,
-      "team_name": "Juventus FC",
-      "position": null,
-      "nationality": "Bosnia-Herzegovina",
+      "nationality": "Portugal",
       "value": 14
     },
     {
@@ -2447,23 +2524,12 @@
       "value": 14
     },
     {
-      "player_id": "fdp-172413",
-      "football_data_player_id": 172413,
-      "player_name": "Mikael Egill Ellertsson",
+      "player_id": "fdp-67743",
+      "football_data_player_id": 67743,
+      "player_name": "Milutin Osmajić",
       "team_id": "fd-107",
       "football_data_team_id": 107,
       "team_name": "Genoa CFC",
-      "position": null,
-      "nationality": "Iceland",
-      "value": 14
-    },
-    {
-      "player_id": "fdp-120679",
-      "football_data_player_id": 120679,
-      "player_name": "Nikola Krstović",
-      "team_id": "fd-102",
-      "football_data_team_id": 102,
-      "team_name": "Atalanta BC",
       "position": null,
       "nationality": "Montenegro",
       "value": 14
@@ -2477,39 +2543,6 @@
       "team_name": "SSC Napoli",
       "position": null,
       "nationality": "Denmark",
-      "value": 14
-    },
-    {
-      "player_id": "fdp-53190",
-      "football_data_player_id": 53190,
-      "player_name": "Ricardo Mangas",
-      "team_id": "fd-5911",
-      "football_data_team_id": 5911,
-      "team_name": "AC Monza",
-      "position": null,
-      "nationality": "Portugal",
-      "value": 14
-    },
-    {
-      "player_id": "fdp-7693",
-      "football_data_player_id": 7693,
-      "player_name": "Teun Koopmeiners",
-      "team_id": "fd-109",
-      "football_data_team_id": 109,
-      "team_name": "Juventus FC",
-      "position": null,
-      "nationality": "Netherlands",
-      "value": 14
-    },
-    {
-      "player_id": "fdp-81440",
-      "football_data_player_id": 81440,
-      "player_name": "Éderson",
-      "team_id": "fd-102",
-      "football_data_team_id": 102,
-      "team_name": "Atalanta BC",
-      "position": null,
-      "nationality": "Brazil",
       "value": 14
     },
     {
@@ -2579,28 +2612,6 @@
       "value": 13
     },
     {
-      "player_id": "fdp-8990",
-      "football_data_player_id": 8990,
-      "player_name": "Edon Zhegrova",
-      "team_id": "fd-109",
-      "football_data_team_id": 109,
-      "team_name": "Juventus FC",
-      "position": null,
-      "nationality": "Kosovo",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-30629",
-      "football_data_player_id": 30629,
-      "player_name": "Eljif Elmas",
-      "team_id": "fd-102",
-      "football_data_team_id": 102,
-      "team_name": "Atalanta BC",
-      "position": null,
-      "nationality": "North Macedonia",
-      "value": 13
-    },
-    {
       "player_id": "fdp-245324",
       "football_data_player_id": 245324,
       "player_name": "Farés Ghedjemis",
@@ -2612,14 +2623,14 @@
       "value": 13
     },
     {
-      "player_id": "fdp-252836",
-      "football_data_player_id": 252836,
-      "player_name": "Gustavo Varela",
-      "team_id": "fd-5911",
-      "football_data_team_id": 5911,
-      "team_name": "AC Monza",
+      "player_id": "fdp-2681",
+      "football_data_player_id": 2681,
+      "player_name": "Gianluca Scamacca",
+      "team_id": "fd-102",
+      "football_data_team_id": 102,
+      "team_name": "Atalanta BC",
       "position": null,
-      "nationality": "Portugal",
+      "nationality": "Italy",
       "value": 13
     },
     {
@@ -2667,14 +2678,14 @@
       "value": 13
     },
     {
-      "player_id": "fdp-67743",
-      "football_data_player_id": 67743,
-      "player_name": "Milutin Osmajić",
-      "team_id": "fd-107",
-      "football_data_team_id": 107,
-      "team_name": "Genoa CFC",
+      "player_id": "fdp-133547",
+      "football_data_player_id": 133547,
+      "player_name": "Nick Woltemade",
+      "team_id": "fd-109",
+      "football_data_team_id": 109,
+      "team_name": "Juventus FC",
       "position": null,
-      "nationality": "Montenegro",
+      "nationality": "Germany",
       "value": 13
     },
     {
@@ -2744,6 +2755,17 @@
       "value": 12
     },
     {
+      "player_id": "fdp-4121",
+      "football_data_player_id": 4121,
+      "player_name": "Jérémie Boga",
+      "team_id": "fd-109",
+      "football_data_team_id": 109,
+      "team_name": "Juventus FC",
+      "position": null,
+      "nationality": "Ivory Coast",
+      "value": 12
+    },
+    {
       "player_id": "fdp-8658",
       "football_data_player_id": 8658,
       "player_name": "Lassana Coulibaly",
@@ -2752,28 +2774,6 @@
       "team_name": "US Lecce",
       "position": null,
       "nationality": "Mali",
-      "value": 12
-    },
-    {
-      "player_id": "fdp-204288",
-      "football_data_player_id": 204288,
-      "player_name": "Nesta Elphege",
-      "team_id": "fd-112",
-      "football_data_team_id": 112,
-      "team_name": "Parma Calcio 1913",
-      "position": null,
-      "nationality": "France",
-      "value": 12
-    },
-    {
-      "player_id": "fdp-133547",
-      "football_data_player_id": 133547,
-      "player_name": "Nick Woltemade",
-      "team_id": "fd-109",
-      "football_data_team_id": 109,
-      "team_name": "Juventus FC",
-      "position": null,
-      "nationality": "Germany",
       "value": 12
     },
     {
@@ -2808,17 +2808,6 @@
       "position": null,
       "nationality": "Portugal",
       "value": 12
-    },
-    {
-      "player_id": "fdp-4121",
-      "football_data_player_id": 4121,
-      "player_name": "Jérémie Boga",
-      "team_id": "fd-109",
-      "football_data_team_id": 109,
-      "team_name": "Juventus FC",
-      "position": null,
-      "nationality": "Ivory Coast",
-      "value": 11
     },
     {
       "player_id": "fdp-102395",
@@ -2909,6 +2898,17 @@
       "value": 9
     },
     {
+      "player_id": "fdp-1747",
+      "football_data_player_id": 1747,
+      "player_name": "Franck Kessié",
+      "team_id": "fd-102",
+      "football_data_team_id": 102,
+      "team_name": "Atalanta BC",
+      "position": null,
+      "nationality": "Ivory Coast",
+      "value": 9
+    },
+    {
       "player_id": "fdp-161370",
       "football_data_player_id": 161370,
       "player_name": "M'Bala Nzola",
@@ -2918,17 +2918,6 @@
       "position": null,
       "nationality": "Angola",
       "value": 9
-    },
-    {
-      "player_id": "fdp-1747",
-      "football_data_player_id": 1747,
-      "player_name": "Franck Kessié",
-      "team_id": "fd-102",
-      "football_data_team_id": 102,
-      "team_name": "Atalanta BC",
-      "position": null,
-      "nationality": "Ivory Coast",
-      "value": 8
     }
   ],
   "yellow_cards": [],
