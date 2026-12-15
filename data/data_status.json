@@ -42,7 +42,7 @@
   {
     "source": "LightGBM",
     "data_type": "Match predictions",
-    "last_updated": "2026-12-15T13:32:48+00:00",
+    "last_updated": "2026-12-15T13:36:22+00:00",
     "records": "48 predictions (48 first-division / 0 second-division / 0 estimated)",
     "status": "Success",
     "error": null,
@@ -82,7 +82,7 @@
   {
     "source": "TheSportsDB",
     "data_type": "Team profiles / images",
-    "last_updated": "2026-12-15T12:42:30+00:00",
+    "last_updated": "2026-12-15T14:31:34+00:00",
     "records": "93 team profiles",
     "status": "Success",
     "error": null,
@@ -92,8 +92,8 @@
   {
     "source": "TheSportsDB + football-data.org",
     "data_type": "Player profiles / squad verification",
-    "last_updated": "2026-12-15T12:42:30+00:00",
-    "records": "1698 players (1150 verified / 548 provisional)",
+    "last_updated": "2026-12-15T14:31:34+00:00",
+    "records": "2821 players (2550 verified / 271 provisional)",
     "status": "Success",
     "error": null,
     "next_update": "毎日自動更新（GitHub Actions）",
@@ -102,8 +102,8 @@
   {
     "source": "TheSportsDB",
     "data_type": "Managers / staff profiles",
-    "last_updated": "2026-12-15T12:42:30+00:00",
-    "records": "38 managers / 48 staff",
+    "last_updated": "2026-12-15T14:31:34+00:00",
+    "records": "96 managers / 48 staff",
     "status": "Success",
     "error": null,
     "next_update": "毎日自動更新（GitHub Actions）",

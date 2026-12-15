@@ -701,3 +701,32 @@ def test_operational_metrics_excludes_missing_predictions():
     assert result["total"] == 1
     assert result["accuracy"] == 1.0
     assert result["by_league"][0]["league_id"] == "pl"
+
+
+def test_wikipedia_squad_parser_and_club_matching():
+    import importlib.util
+    from pathlib import Path
+
+    path = Path(__file__).resolve().parents[1] / "scripts" / "fill_wikipedia_managers_squads.py"
+    spec = importlib.util.spec_from_file_location("fill_wiki", path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+
+    wikitext = """
+===Current squad===
+{{Fs start}}
+{{Fs player|no=1|pos=GK|nat=BEL|name=[[Thibaut Courtois]]}}
+{{Fs player|no=5|pos=MF|nat=ENG|name=[[Jude Bellingham]]}}
+{{Fs end}}
+===Out on loan===
+{{Fs player|no=99|pos=FW|nat=ESP|name=[[Loan Player]]}}
+"""
+    squad = module.parse_squad(wikitext)
+    assert [p["name"] for p in squad] == ["Thibaut Courtois", "Jude Bellingham"]
+    assert squad[0]["shirt_number"] == 1
+    assert squad[0]["position"] == "Goalkeeper"
+
+    teams = {"fd-1": {"id": "fd-1", "name": "FC Internazionale Milano"}}
+    coaches = [{"club": "Inter Milan", "coach": "Cristian Chivu", "article_title": "Inter Milan"}]
+    matched = module.match_clubs(teams, coaches)
+    assert matched["fd-1"]["coach"] == "Cristian Chivu"

@@ -14,6 +14,6 @@ Status: in_progress
 2. `.github/workflows/ci.yml` のfrontend-buildに `npm run lint` ステップ追加
 
 ## 残課題
-- 監督38/96クラブ・選手スカッド確認38/96クラブのデータ完全性（実データ取得元の制約。架空データで埋めない）。
-- `__pycache__` 追跡ファイル51件の除去。
-- 完了試合APIのページネーションは実装済み。frontendのfetchキャッシュ最適化は未実施。
+- 監督・スカッドはWikidata/Wikipedia補完で96/96クラブ（`scripts/fill_wikipedia_managers_squads.py`、暫定ソースとして明示）。再実行で更新可能。
+- `__pycache__` 追跡ファイル除去、完了試合APIページネーション、frontend fetchキャッシュ（5分revalidate）は実施済み。
+- テスト50件通過。
