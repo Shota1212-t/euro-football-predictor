@@ -30,12 +30,14 @@ function seasonLabel(start?: string | null, end?: string | null): string | null 
 }
 
 export default async function RankingsPage({
-  params,
-  searchParams,
+  params: paramsPromise,
+  searchParams: searchParamsPromise,
 }: {
-  params: { id: string };
-  searchParams: { type?: string };
+  params: Promise<{ id: string }>;
+  searchParams: Promise<{ type?: string }>;
 }) {
+  const params = await paramsPromise;
+  const searchParams = await searchParamsPromise;
   const type: RankingType = isRankingType(searchParams.type)
     ? searchParams.type
     : 'goals';

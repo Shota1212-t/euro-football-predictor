@@ -2,10 +2,11 @@ import { api } from '../../lib/api';
 import { Crest, ErrorState, Header, Stat, TeamCrest } from '../../components/ui';
 
 export default async function PlayerDetailPage({
-  params,
+  params: paramsPromise,
 }: {
-  params: { id: string };
+  params: Promise<{ id: string }>;
 }) {
+  const params = await paramsPromise;
   const detail = await api.player(params.id);
 
   if (!detail) {

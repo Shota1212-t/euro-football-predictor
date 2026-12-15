@@ -124,10 +124,11 @@ function FatigueDetails({
 }
 
 export default async function MatchDetailPage({
-  params,
+  params: paramsPromise,
 }: {
-  params: { id: string };
+  params: Promise<{ id: string }>;
 }) {
+  const params = await paramsPromise;
   const match = await api.match(params.id);
   if (!match) {
     return (

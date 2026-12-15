@@ -35,10 +35,11 @@ function isDashboardLeagueId(value?: string): value is DashboardLeagueId {
 }
 
 export default async function DashboardPage({
-  searchParams,
+  searchParams: searchParamsPromise,
 }: {
-  searchParams: { league?: string };
+  searchParams: Promise<{ league?: string }>;
 }) {
+  const searchParams = await searchParamsPromise;
   const selectedLeagueId: DashboardLeagueId = isDashboardLeagueId(searchParams.league)
     ? searchParams.league
     : 'pl';

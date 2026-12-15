@@ -87,3 +87,11 @@ def test_completed_performance_filters_by_league(monkeypatch):
     assert performance["total_predictions"] == 2
     assert performance["correct_predictions"] == 1
     assert performance["accuracy"] == 50.0
+
+
+def test_model_router_exposes_only_performance():
+    # オンデマンド予測は本番APIに置かない（推論依存関係と公開POSTを避ける）。
+    from backend.app.routers import model
+
+    paths = {route.path for route in model.router.routes}
+    assert paths == {"/api/v1/model/performance"}

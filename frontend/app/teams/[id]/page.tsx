@@ -1,7 +1,8 @@
 import { api } from '../../lib/api';
 import { ErrorState, Form, Header, MatchCard, Stat, TeamCrest } from '../../components/ui';
 
-export default async function TeamDetailPage({ params }: { params: { id: string } }) {
+export default async function TeamDetailPage({ params: paramsPromise }: { params: Promise<{ id: string }> }) {
+  const params = await paramsPromise;
   const detail = await api.team(params.id);
 
   if (!detail) {

@@ -12,17 +12,18 @@ const LEAGUES = [
 const PAGE_SIZE = 48;
 
 export default async function PlayersPage({
-  searchParams,
+  searchParams: searchParamsPromise,
 }: {
-  searchParams: {
+  searchParams: Promise<{
     league?: string;
     team?: string;
     position?: string;
     q?: string;
     verification?: string;
     page?: string;
-  };
+  }>;
 }) {
+  const searchParams = await searchParamsPromise;
   const page = Math.max(1, Number(searchParams.page || '1') || 1);
   const verification = (
     ['verified', 'provisional', 'all'].includes(searchParams.verification || '')
