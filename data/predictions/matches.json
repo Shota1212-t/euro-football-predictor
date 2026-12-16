@@ -1931,11 +1931,11 @@
       "league_id": "laliga",
       "color": "#334155"
     },
-    "home_win_probability": 47.9,
-    "draw_probability": 26.6,
-    "away_win_probability": 25.5,
-    "predicted_result": "Home Win",
-    "confidence": "High",
+    "home_win_probability": 34.4,
+    "draw_probability": 36.1,
+    "away_win_probability": 29.6,
+    "predicted_result": "Draw",
+    "confidence": "Low",
     "data_quality": "full_history",
     "home_fatigue": {
       "index": 30,
@@ -1956,11 +1956,11 @@
       "official_matches_data_completeness": "league_and_champions_league_with_partial_cup_supplement"
     },
     "away_fatigue": {
-      "index": 0,
+      "index": 29,
       "level": "Low",
-      "matches_last_7d": 0,
-      "matches_last_14d": 0,
-      "days_since_last_match": 14,
+      "matches_last_7d": 1,
+      "matches_last_14d": 1,
+      "days_since_last_match": 4,
       "after_european_competition": false,
       "after_domestic_cup": false,
       "had_extra_time_or_penalties": false,
@@ -1977,7 +1977,7 @@
       {
         "label": "直近勝点",
         "home_value": "1.60",
-        "away_value": "1.80"
+        "away_value": "1.40"
       },
       {
         "label": "平均得点",
@@ -1987,66 +1987,66 @@
       {
         "label": "平均失点",
         "home_value": "1.20",
-        "away_value": "0.40"
+        "away_value": "0.60"
       },
       {
         "label": "直近成績",
         "home_value": "LWDWD",
-        "away_value": "WDWDD"
+        "away_value": "DWDDD"
       }
     ],
     "reasons": [
       "Valencia CF: 直近勝点平均 1.60",
-      "RCD Espanyol de Barcelona: 直近勝点平均 1.80",
+      "RCD Espanyol de Barcelona: 直近勝点平均 1.40",
       "確率は温度スケーリングで校正済みです。オッズは使用していません。"
     ],
     "h2h_summary": null,
     "odds": null,
     "explanations": [
       {
-        "feature": "rest_days_diff",
-        "label": "休養日数差",
-        "value": -8.0,
-        "shap_value": 0.435279,
+        "feature": "recent_ga_diff",
+        "label": "平均失点差",
+        "value": 0.6,
+        "shap_value": 0.067354,
         "impact": "supports",
-        "target": "Home Win",
-        "text": "休養日数差がHome Winのモデル出力を押し上げた"
+        "target": "Draw",
+        "text": "平均失点差がDrawのモデル出力を押し上げた"
       },
       {
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
-        "value": 108.0927,
-        "shap_value": 0.213774,
+        "value": 109.1275,
+        "shap_value": 0.060893,
         "impact": "supports",
-        "target": "Home Win",
-        "text": "Eloレーティング差（ホーム補正込み）がHome Winのモデル出力を押し上げた"
+        "target": "Draw",
+        "text": "Eloレーティング差（ホーム補正込み）がDrawのモデル出力を押し上げた"
       },
       {
-        "feature": "recent_points_diff",
-        "label": "直近勝点差",
-        "value": -0.2,
-        "shap_value": 0.081494,
+        "feature": "league_F1",
+        "label": "リーグ（リーグ・アン）",
+        "value": 0.0,
+        "shap_value": 0.059055,
         "impact": "supports",
-        "target": "Home Win",
-        "text": "直近勝点差がHome Winのモデル出力を押し上げた"
+        "target": "Draw",
+        "text": "リーグ（リーグ・アン）がDrawのモデル出力を押し上げた"
       },
       {
-        "feature": "recent_gf_diff",
-        "label": "平均得点差",
-        "value": 0.6,
-        "shap_value": 0.079466,
+        "feature": "rest_days_diff",
+        "label": "休養日数差",
+        "value": 2.0,
+        "shap_value": 0.055109,
         "impact": "supports",
-        "target": "Home Win",
-        "text": "平均得点差がHome Winのモデル出力を押し上げた"
+        "target": "Draw",
+        "text": "休養日数差がDrawのモデル出力を押し上げた"
       },
       {
-        "feature": "home_recent_shots",
-        "label": "ホーム側の平均シュート数",
-        "value": null,
-        "shap_value": 0.060645,
+        "feature": "home_recent_gf",
+        "label": "ホーム側の平均得点",
+        "value": 1.4,
+        "shap_value": 0.051031,
         "impact": "supports",
-        "target": "Home Win",
-        "text": "ホーム側の平均シュート数がHome Winのモデル出力を押し上げた"
+        "target": "Draw",
+        "text": "ホーム側の平均得点がDrawのモデル出力を押し上げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -4136,18 +4136,18 @@
       "league_id": "laliga",
       "color": "#334155"
     },
-    "home_win_probability": 19.2,
-    "draw_probability": 23.3,
-    "away_win_probability": 57.5,
+    "home_win_probability": 19.9,
+    "draw_probability": 29.3,
+    "away_win_probability": 50.8,
     "predicted_result": "Away Win",
     "confidence": "High",
     "data_quality": "full_history",
     "home_fatigue": {
-      "index": 0,
+      "index": 27,
       "level": "Low",
-      "matches_last_7d": 0,
-      "matches_last_14d": 0,
-      "days_since_last_match": 14,
+      "matches_last_7d": 1,
+      "matches_last_14d": 1,
+      "days_since_last_match": 5,
       "after_european_competition": false,
       "after_domestic_cup": false,
       "had_extra_time_or_penalties": false,
@@ -4181,27 +4181,27 @@
     "comparison": [
       {
         "label": "直近勝点",
-        "home_value": "0.20",
+        "home_value": "0.40",
         "away_value": "1.40"
       },
       {
         "label": "平均得点",
-        "home_value": "0.60",
+        "home_value": "0.80",
         "away_value": "2.80"
       },
       {
         "label": "平均失点",
-        "home_value": "2.20",
+        "home_value": "1.80",
         "away_value": "2.40"
       },
       {
         "label": "直近成績",
-        "home_value": "LDLLL",
+        "home_value": "DLLLD",
         "away_value": "WWLLD"
       }
     ],
     "reasons": [
-      "RC Celta de Vigo: 直近勝点平均 0.20",
+      "RC Celta de Vigo: 直近勝点平均 0.40",
       "Club Atlético de Madrid: 直近勝点平均 1.40",
       "確率は温度スケーリングで校正済みです。オッズは使用していません。"
     ],
@@ -4211,8 +4211,8 @@
       {
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
-        "value": -112.3791,
-        "shap_value": 0.777584,
+        "value": -111.3444,
+        "shap_value": 0.709218,
         "impact": "supports",
         "target": "Away Win",
         "text": "Eloレーティング差（ホーム補正込み）がAway Winのモデル出力を押し上げた"
@@ -4220,26 +4220,17 @@
       {
         "feature": "recent_points_diff",
         "label": "直近勝点差",
-        "value": -1.2,
-        "shap_value": 0.13497,
+        "value": -1.0,
+        "shap_value": 0.204884,
         "impact": "supports",
         "target": "Away Win",
         "text": "直近勝点差がAway Winのモデル出力を押し上げた"
       },
       {
-        "feature": "recent_gf_diff",
-        "label": "平均得点差",
-        "value": -2.2,
-        "shap_value": 0.113944,
-        "impact": "supports",
-        "target": "Away Win",
-        "text": "平均得点差がAway Winのモデル出力を押し上げた"
-      },
-      {
         "feature": "away_days_rest",
         "label": "アウェイ側の休養日数",
         "value": 7.0,
-        "shap_value": 0.084665,
+        "shap_value": 0.100307,
         "impact": "supports",
         "target": "Away Win",
         "text": "アウェイ側の休養日数がAway Winのモデル出力を押し上げた"
@@ -4248,10 +4239,19 @@
         "feature": "away_recent_gf",
         "label": "アウェイ側の平均得点",
         "value": 2.8,
-        "shap_value": 0.083197,
+        "shap_value": 0.098549,
         "impact": "supports",
         "target": "Away Win",
         "text": "アウェイ側の平均得点がAway Winのモデル出力を押し上げた"
+      },
+      {
+        "feature": "home_recent_points",
+        "label": "ホーム側の直近勝点",
+        "value": 0.4,
+        "shap_value": -0.066494,
+        "impact": "opposes",
+        "target": "Away Win",
+        "text": "ホーム側の直近勝点がAway Winのモデル出力を押し下げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",

@@ -101,11 +101,11 @@
     {
       "league_id": "laliga",
       "league_name": "La Liga",
-      "total": 89,
+      "total": 90,
       "correct": 29,
-      "accuracy": 0.3258426966292135,
-      "log_loss": 1.1629822288844427,
-      "brier_score": 0.7055040812753932
+      "accuracy": 0.32222222222222224,
+      "log_loss": 1.1644449504812162,
+      "brier_score": 0.7067186359278889
     },
     {
       "league_id": "ligue1",
@@ -137,11 +137,11 @@
   ],
   "operational": {
     "available": true,
-    "total": 527,
+    "total": 528,
     "correct": 218,
-    "accuracy": 0.41366223908918404,
-    "log_loss": 1.1398480943304672,
-    "brier_score": 0.6876820516755061,
+    "accuracy": 0.4128787878787879,
+    "log_loss": 1.1401412365241481,
+    "brier_score": 0.687922831880666,
     "by_league": [
       {
         "league_id": "bundesliga",
@@ -155,11 +155,11 @@
       {
         "league_id": "laliga",
         "league_name": "La Liga",
-        "total": 89,
+        "total": 90,
         "correct": 29,
-        "accuracy": 0.3258426966292135,
-        "log_loss": 1.1629822288844427,
-        "brier_score": 0.7055040812753932
+        "accuracy": 0.32222222222222224,
+        "log_loss": 1.1644449504812162,
+        "brier_score": 0.7067186359278889
       },
       {
         "league_id": "ligue1",
@@ -198,9 +198,9 @@
       },
       {
         "range": "40-50%",
-        "count": 211,
-        "mean_confidence": 0.44934597156398104,
-        "hit_rate": 0.45023696682464454
+        "count": 212,
+        "mean_confidence": 0.44945754716981123,
+        "hit_rate": 0.4481132075471698
       },
       {
         "range": "50-60%",

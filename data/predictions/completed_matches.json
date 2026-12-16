@@ -35,6 +35,41 @@
     "model_version": "lightgbm_no_odds_uncalibrated_v2"
   },
   {
+    "id": "564778",
+    "league_id": "laliga",
+    "league_name": "La Liga",
+    "kickoff": "2026-12-14T20:00:00Z",
+    "home_team": {
+      "id": "fd-80",
+      "api_id": 80,
+      "name": "RCD Espanyol de Barcelona",
+      "short": "ESP",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-558",
+      "api_id": 558,
+      "name": "RC Celta de Vigo",
+      "short": "CEL",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "home_score": 1,
+    "away_score": 1,
+    "actual_result": "Draw",
+    "prediction_status": "recorded",
+    "prediction_available": true,
+    "predicted_result": "Home Win",
+    "home_win_probability": 47.3,
+    "draw_probability": 27.4,
+    "away_win_probability": 25.3,
+    "is_correct": false,
+    "confidence": "Medium",
+    "data_quality": "full_history",
+    "model_version": "lightgbm_no_odds_uncalibrated_v2"
+  },
+  {
     "id": "558496",
     "league_id": "seriea",
     "league_name": "Serie A",
