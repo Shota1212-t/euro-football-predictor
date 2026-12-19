@@ -8,7 +8,7 @@
     "season_end": "2027-05-22",
     "current_matchday": 14,
     "source": "football-data.org",
-    "updated_at": "2026-12-18T05:53:56.956774+00:00",
+    "updated_at": "2026-12-19T05:43:46.118890+00:00",
     "state": "available",
     "message": null,
     "available_types": [
@@ -188,6 +188,17 @@
       "value": 5
     },
     {
+      "player_id": "fdp-22396",
+      "football_data_player_id": 22396,
+      "player_name": "Luis Díaz",
+      "team_id": "fd-5",
+      "football_data_team_id": 5,
+      "team_name": "FC Bayern München",
+      "position": null,
+      "nationality": "Colombia",
+      "value": 5
+    },
+    {
       "player_id": "fdp-183780",
       "football_data_player_id": 183780,
       "player_name": "Maurice Krattenmacher",
@@ -254,6 +265,17 @@
       "value": 4
     },
     {
+      "player_id": "fdp-9541",
+      "football_data_player_id": 9541,
+      "player_name": "Dayot Upamecano",
+      "team_id": "fd-5",
+      "football_data_team_id": 5,
+      "team_name": "FC Bayern München",
+      "position": null,
+      "nationality": "France",
+      "value": 4
+    },
+    {
       "player_id": "fdp-150733",
       "football_data_player_id": 150733,
       "player_name": "Eren Dinkci",
@@ -317,17 +339,6 @@
       "team_name": "Borussia Mönchengladbach",
       "position": null,
       "nationality": "USA",
-      "value": 4
-    },
-    {
-      "player_id": "fdp-22396",
-      "football_data_player_id": 22396,
-      "player_name": "Luis Díaz",
-      "team_id": "fd-5",
-      "football_data_team_id": 5,
-      "team_name": "FC Bayern München",
-      "position": null,
-      "nationality": "Colombia",
       "value": 4
     },
     {
@@ -416,17 +427,6 @@
       "team_name": "Bayer 04 Leverkusen",
       "position": null,
       "nationality": "Cameroon",
-      "value": 3
-    },
-    {
-      "player_id": "fdp-9541",
-      "football_data_player_id": 9541,
-      "player_name": "Dayot Upamecano",
-      "team_id": "fd-5",
-      "football_data_team_id": 5,
-      "team_name": "FC Bayern München",
-      "position": null,
-      "nationality": "France",
       "value": 3
     },
     {
@@ -1842,6 +1842,72 @@
   ],
   "appearances": [
     {
+      "player_id": "fdp-264833",
+      "football_data_player_id": 264833,
+      "player_name": "Dariusz Stalmach",
+      "team_id": "fd-12",
+      "football_data_team_id": 12,
+      "team_name": "SV Werder Bremen",
+      "position": null,
+      "nationality": "Poland",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-150733",
+      "football_data_player_id": 150733,
+      "player_name": "Eren Dinkci",
+      "team_id": "fd-12",
+      "football_data_team_id": 12,
+      "team_name": "SV Werder Bremen",
+      "position": null,
+      "nationality": "Turkey",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-277592",
+      "football_data_player_id": 277592,
+      "player_name": "Lennart Karl",
+      "team_id": "fd-5",
+      "football_data_team_id": 5,
+      "team_name": "FC Bayern München",
+      "position": null,
+      "nationality": "Germany",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-7532",
+      "football_data_player_id": 7532,
+      "player_name": "Ludovit Reis",
+      "team_id": "fd-12",
+      "football_data_team_id": 12,
+      "team_name": "SV Werder Bremen",
+      "position": null,
+      "nationality": "Netherlands",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-184533",
+      "football_data_player_id": 184533,
+      "player_name": "Nathaniel Brown",
+      "team_id": "fd-5",
+      "football_data_team_id": 5,
+      "team_name": "FC Bayern München",
+      "position": null,
+      "nationality": "Germany",
+      "value": 14
+    },
+    {
+      "player_id": "fdp-304",
+      "football_data_player_id": 304,
+      "player_name": "Niclas Füllkrug",
+      "team_id": "fd-12",
+      "football_data_team_id": 12,
+      "team_name": "SV Werder Bremen",
+      "position": null,
+      "nationality": "Germany",
+      "value": 14
+    },
+    {
       "player_id": "fdp-182004",
       "football_data_player_id": 182004,
       "player_name": "Adam Daghim",
@@ -1919,17 +1985,6 @@
       "value": 13
     },
     {
-      "player_id": "fdp-264833",
-      "football_data_player_id": 264833,
-      "player_name": "Dariusz Stalmach",
-      "team_id": "fd-12",
-      "football_data_team_id": 12,
-      "team_name": "SV Werder Bremen",
-      "position": null,
-      "nationality": "Poland",
-      "value": 13
-    },
-    {
       "player_id": "fdp-213737",
       "football_data_player_id": 213737,
       "player_name": "David Mokwa Ntusu",
@@ -1941,14 +1996,14 @@
       "value": 13
     },
     {
-      "player_id": "fdp-150733",
-      "football_data_player_id": 150733,
-      "player_name": "Eren Dinkci",
-      "team_id": "fd-12",
-      "football_data_team_id": 12,
-      "team_name": "SV Werder Bremen",
+      "player_id": "fdp-9541",
+      "football_data_player_id": 9541,
+      "player_name": "Dayot Upamecano",
+      "team_id": "fd-5",
+      "football_data_team_id": 5,
+      "team_name": "FC Bayern München",
       "position": null,
-      "nationality": "Turkey",
+      "nationality": "France",
       "value": 13
     },
     {
@@ -2106,17 +2161,6 @@
       "value": 13
     },
     {
-      "player_id": "fdp-277592",
-      "football_data_player_id": 277592,
-      "player_name": "Lennart Karl",
-      "team_id": "fd-5",
-      "football_data_team_id": 5,
-      "team_name": "FC Bayern München",
-      "position": null,
-      "nationality": "Germany",
-      "value": 13
-    },
-    {
       "player_id": "fdp-206319",
       "football_data_player_id": 206319,
       "player_name": "Leon Avdullahu",
@@ -2136,17 +2180,6 @@
       "team_name": "1. FC Union Berlin",
       "position": null,
       "nationality": "Austria",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-7532",
-      "football_data_player_id": 7532,
-      "player_name": "Ludovit Reis",
-      "team_id": "fd-12",
-      "football_data_team_id": 12,
-      "team_name": "SV Werder Bremen",
-      "position": null,
-      "nationality": "Netherlands",
       "value": 13
     },
     {
@@ -2224,28 +2257,6 @@
       "team_name": "FC Augsburg",
       "position": null,
       "nationality": "Austria",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-184533",
-      "football_data_player_id": 184533,
-      "player_name": "Nathaniel Brown",
-      "team_id": "fd-5",
-      "football_data_team_id": 5,
-      "team_name": "FC Bayern München",
-      "position": null,
-      "nationality": "Germany",
-      "value": 13
-    },
-    {
-      "player_id": "fdp-304",
-      "football_data_player_id": 304,
-      "player_name": "Niclas Füllkrug",
-      "team_id": "fd-12",
-      "football_data_team_id": 12,
-      "team_name": "SV Werder Bremen",
-      "position": null,
-      "nationality": "Germany",
       "value": 13
     },
     {
@@ -2480,9 +2491,20 @@
       "value": 12
     },
     {
-      "player_id": "fdp-9541",
-      "football_data_player_id": 9541,
-      "player_name": "Dayot Upamecano",
+      "player_id": "fdp-61630",
+      "football_data_player_id": 61630,
+      "player_name": "Marco Grüll",
+      "team_id": "fd-12",
+      "football_data_team_id": 12,
+      "team_name": "SV Werder Bremen",
+      "position": null,
+      "nationality": "Austria",
+      "value": 12
+    },
+    {
+      "player_id": "fdp-113765",
+      "football_data_player_id": 113765,
+      "player_name": "Michael Olise",
       "team_id": "fd-5",
       "football_data_team_id": 5,
       "team_name": "FC Bayern München",
@@ -2623,17 +2645,6 @@
       "value": 11
     },
     {
-      "player_id": "fdp-61630",
-      "football_data_player_id": 61630,
-      "player_name": "Marco Grüll",
-      "team_id": "fd-12",
-      "football_data_team_id": 12,
-      "team_name": "SV Werder Bremen",
-      "position": null,
-      "nationality": "Austria",
-      "value": 11
-    },
-    {
       "player_id": "fdp-6549",
       "football_data_player_id": 6549,
       "player_name": "Maximilian Mittelstädt",
@@ -2642,17 +2653,6 @@
       "team_name": "VfB Stuttgart",
       "position": null,
       "nationality": "Germany",
-      "value": 11
-    },
-    {
-      "player_id": "fdp-113765",
-      "football_data_player_id": 113765,
-      "player_name": "Michael Olise",
-      "team_id": "fd-5",
-      "football_data_team_id": 5,
-      "team_name": "FC Bayern München",
-      "position": null,
-      "nationality": "France",
       "value": 11
     },
     {
@@ -2766,6 +2766,17 @@
       "value": 10
     },
     {
+      "player_id": "fdp-22396",
+      "football_data_player_id": 22396,
+      "player_name": "Luis Díaz",
+      "team_id": "fd-5",
+      "football_data_team_id": 5,
+      "team_name": "FC Bayern München",
+      "position": null,
+      "nationality": "Colombia",
+      "value": 10
+    },
+    {
       "player_id": "fdp-30548",
       "football_data_player_id": 30548,
       "player_name": "Ozan Kabak",
@@ -2807,17 +2818,6 @@
       "team_name": "Borussia Mönchengladbach",
       "position": null,
       "nationality": "Sweden",
-      "value": 9
-    },
-    {
-      "player_id": "fdp-22396",
-      "football_data_player_id": 22396,
-      "player_name": "Luis Díaz",
-      "team_id": "fd-5",
-      "football_data_team_id": 5,
-      "team_name": "FC Bayern München",
-      "position": null,
-      "nationality": "Colombia",
       "value": 9
     },
     {
@@ -2898,6 +2898,17 @@
       "value": 7
     },
     {
+      "player_id": "fdp-122949",
+      "football_data_player_id": 122949,
+      "player_name": "Justin Njinmah",
+      "team_id": "fd-12",
+      "football_data_team_id": 12,
+      "team_name": "SV Werder Bremen",
+      "position": null,
+      "nationality": "Germany",
+      "value": 6
+    },
+    {
       "player_id": "fdp-50215",
       "football_data_player_id": 50215,
       "player_name": "Miro Muheim",
@@ -2907,17 +2918,6 @@
       "position": null,
       "nationality": "Switzerland",
       "value": 6
-    },
-    {
-      "player_id": "fdp-122949",
-      "football_data_player_id": 122949,
-      "player_name": "Justin Njinmah",
-      "team_id": "fd-12",
-      "football_data_team_id": 12,
-      "team_name": "SV Werder Bremen",
-      "position": null,
-      "nationality": "Germany",
-      "value": 5
     },
     {
       "player_id": "fdp-9848",

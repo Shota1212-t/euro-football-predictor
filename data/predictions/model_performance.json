@@ -92,11 +92,11 @@
     {
       "league_id": "bundesliga",
       "league_name": "Bundesliga",
-      "total": 99,
-      "correct": 40,
-      "accuracy": 0.40404040404040403,
-      "log_loss": 1.1693089368859133,
-      "brier_score": 0.6964951627976539
+      "total": 100,
+      "correct": 41,
+      "accuracy": 0.41,
+      "log_loss": 1.1603865664504518,
+      "brier_score": 0.6904211711696773
     },
     {
       "league_id": "laliga",
@@ -128,29 +128,29 @@
     {
       "league_id": "seriea",
       "league_name": "Serie A",
-      "total": 120,
-      "correct": 53,
-      "accuracy": 0.44166666666666665,
-      "log_loss": 1.1499174698646866,
-      "brier_score": 0.6898888709983243
+      "total": 122,
+      "correct": 54,
+      "accuracy": 0.4426229508196721,
+      "log_loss": 1.150499096121172,
+      "brier_score": 0.6903847612911402
     }
   ],
   "operational": {
     "available": true,
-    "total": 528,
-    "correct": 218,
-    "accuracy": 0.4128787878787879,
-    "log_loss": 1.1401412365241481,
-    "brier_score": 0.687922831880666,
+    "total": 531,
+    "correct": 220,
+    "accuracy": 0.4143126177024482,
+    "log_loss": 1.1386863241452179,
+    "brier_score": 0.6869164361407004,
     "by_league": [
       {
         "league_id": "bundesliga",
         "league_name": "Bundesliga",
-        "total": 99,
-        "correct": 40,
-        "accuracy": 0.40404040404040403,
-        "log_loss": 1.1693089368859133,
-        "brier_score": 0.6964951627976539
+        "total": 100,
+        "correct": 41,
+        "accuracy": 0.41,
+        "log_loss": 1.1603865664504518,
+        "brier_score": 0.6904211711696773
       },
       {
         "league_id": "laliga",
@@ -182,11 +182,11 @@
       {
         "league_id": "seriea",
         "league_name": "Serie A",
-        "total": 120,
-        "correct": 53,
-        "accuracy": 0.44166666666666665,
-        "log_loss": 1.1499174698646866,
-        "brier_score": 0.6898888709983243
+        "total": 122,
+        "correct": 54,
+        "accuracy": 0.4426229508196721,
+        "log_loss": 1.150499096121172,
+        "brier_score": 0.6903847612911402
       }
     ],
     "calibration_bins": [
@@ -198,9 +198,9 @@
       },
       {
         "range": "40-50%",
-        "count": 212,
-        "mean_confidence": 0.44945754716981123,
-        "hit_rate": 0.4481132075471698
+        "count": 214,
+        "mean_confidence": 0.44945794392523364,
+        "hit_rate": 0.4485981308411215
       },
       {
         "range": "50-60%",
@@ -210,9 +210,9 @@
       },
       {
         "range": "60-100%",
-        "count": 92,
-        "mean_confidence": 0.6897500000000002,
-        "hit_rate": 0.42391304347826086
+        "count": 93,
+        "mean_confidence": 0.6904838709677421,
+        "hit_rate": 0.43010752688172044
       }
     ],
     "model_versions": [
