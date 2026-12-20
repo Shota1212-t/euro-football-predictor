@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import json
 import os
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -29,6 +29,48 @@ def write_json(path: Path, payload: list | dict) -> None:
         json.dump(payload, f, ensure_ascii=False, indent=2)
         f.flush()
         os.fsync(f.fileno())
+
+
+RECORD_WINDOW_DAYS = 10
+
+
+def parse_kickoff(value) -> datetime | None:
+    try:
+        parsed = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    return parsed if parsed.tzinfo else parsed.replace(tzinfo=timezone.utc)
+
+
+def merge_predictions(existing_history: list[dict], predictions: list[dict], now: datetime) -> tuple[int, int]:
+    """新規はキックオフ10日前から記録し、未来の既存記録はモデル版が変われば差し替える。
+
+    運用成績が「表示中のモデル」の予測を評価できるようにするため。
+    終了済み試合の記録は評価の公平性のため変更しない。
+    """
+    by_id = {str(item.get("id")): item for item in existing_history}
+    added = refreshed = 0
+    for prediction in predictions:
+        match_id = str(prediction.get("id", ""))
+        kickoff = parse_kickoff(prediction.get("kickoff"))
+        if not match_id or kickoff is None:
+            continue
+        existing = by_id.get(match_id)
+        if existing is not None:
+            if kickoff > now and existing.get("model_version") != prediction.get("model_version"):
+                record = convert_prediction_to_history(prediction)
+                if record:
+                    record["history_source"] = "model_version_refresh"
+                    existing.update(record)
+                    refreshed += 1
+            continue
+        if now <= kickoff <= now + timedelta(days=RECORD_WINDOW_DAYS):
+            record = convert_prediction_to_history(prediction)
+            if record:
+                existing_history.append(record)
+                by_id[match_id] = record
+                added += 1
+    return added, refreshed
 
 
 def convert_prediction_to_history(prediction: dict) -> dict | None:
@@ -80,51 +122,18 @@ def main() -> None:
     if not isinstance(existing_history, list):
         existing_history = []
     
-    existing_ids = {str(item.get("id")) for item in existing_history}
     print(f"既存の予測履歴: {len(existing_history)}件")
-    
-    # Load current predictions from matches.json
+
     current_predictions = load_json_safe(MATCHES_PATH)
     if not isinstance(current_predictions, list):
         current_predictions = []
-    
     print(f"現在の予測: {len(current_predictions)}件")
-    
-    # Load backup predictions if available
-    backup_predictions = load_json_safe(BACKUP_PATH)
-    if not isinstance(backup_predictions, list):
-        backup_predictions = []
-    
-    print(f"バックアップ予測: {len(backup_predictions)}件")
-    
-    # Merge: backup takes precedence, then current predictions
-    all_predictions = {}
-    for pred in backup_predictions:
-        raw_id = pred.get("id")
-        if raw_id is not None and str(raw_id).strip():
-            all_predictions[str(raw_id)] = pred
-    for pred in current_predictions:
-        raw_id = pred.get("id")
-        if raw_id is not None and str(raw_id).strip():
-            match_id = str(raw_id)
-            if match_id not in all_predictions:
-                all_predictions[match_id] = pred
-    
-    print(f"統合後の予測: {len(all_predictions)}件")
-    
-    # Convert new predictions
-    added_count = 0
-    for match_id, prediction in all_predictions.items():
-        if match_id in existing_ids:
-            continue
-        
-        history_record = convert_prediction_to_history(prediction)
-        if history_record:
-            existing_history.append(history_record)
-            added_count += 1
-    
-    print(f"新しく追加: {added_count}件")
-    
+
+    added_count, refreshed_count = merge_predictions(
+        existing_history, current_predictions, datetime.now(timezone.utc)
+    )
+    print(f"新しく追加: {added_count}件 / モデル版更新で差し替え: {refreshed_count}件")
+
     # Sort by kickoff (descending)
     existing_history.sort(key=lambda x: x.get("kickoff", ""), reverse=True)
     

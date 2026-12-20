@@ -1,10 +1,11 @@
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import subprocess
 import sys
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -13,11 +14,13 @@ LOG_DIR = ROOT / "logs"
 
 
 def run_step(label: str, script_name: str, log_file) -> None:
-    script_path = SCRIPTS_DIR / script_name
-    if not script_path.exists():
-        raise FileNotFoundError(f"必要なスクリプトがありません: {script_path}")
-
-    command = [sys.executable, str(script_path)]
+    if script_name.startswith("-m "):
+        command = [sys.executable, "-m", script_name[3:]]
+    else:
+        script_path = SCRIPTS_DIR / script_name
+        if not script_path.exists():
+            raise FileNotFoundError(f"必要なスクリプトがありません: {script_path}")
+        command = [sys.executable, str(script_path)]
     heading = f"\n{'=' * 72}\n{label}\n実行: {' '.join(command)}\n{'=' * 72}\n"
     print(heading, flush=True)
     log_file.write(heading)
@@ -65,11 +68,28 @@ def parse_args() -> argparse.Namespace:
         )
     )
     parser.add_argument(
+        "--no-retrain",
+        action="store_true",
+        help="モデルが古くても再学習しない。",
+    )
+    parser.add_argument(
         "--skip-fetch",
         action="store_true",
         help="API取得を省略し、予測・モデル評価・データ状態だけ更新します。",
     )
     return parser.parse_args()
+
+
+def model_is_stale(days: int = 7) -> bool:
+    metadata_path = ROOT / "ml" / "models" / "lightgbm_metadata.json"
+    try:
+        trained_at = json.loads(metadata_path.read_text(encoding="utf-8"))["trained_at"]
+        parsed = datetime.fromisoformat(str(trained_at).replace("Z", "+00:00"))
+    except (OSError, ValueError, KeyError, json.JSONDecodeError):
+        return True
+    if parsed.tzinfo is None:
+        parsed = parsed.replace(tzinfo=timezone.utc)
+    return datetime.now(timezone.utc) - parsed > timedelta(days=days)
 
 
 def main() -> None:
@@ -87,13 +107,15 @@ def main() -> None:
                 ("3/6 欧州大会・カップ戦補完の取得", "fetch_extra_competition_fixtures.py"),
             ]
         )
+    if not args.no_retrain and model_is_stale():
+        steps.append(("モデル再学習（前回から7日以上経過）", "-m ml.train_lightgbm"))
     steps.extend(
         [
-            ("4/8 初回予測履歴の保存", "migrate_predictions_to_history.py"),
-            ("5/8 終了済み試合の照合", "build_completed_matches.py"),
-            ("6/8 次節予測・SHAP・疲労指数の生成", "generate_real_predictions.py"),
-            ("7/8 モデル評価データの更新", "update_model_performance.py"),
-            ("8/8 データ状態の更新", "update_data_status.py"),
+            ("次節予測・SHAP・疲労指数の生成", "generate_real_predictions.py"),
+            ("予測履歴の保存", "migrate_predictions_to_history.py"),
+            ("終了済み試合の照合", "build_completed_matches.py"),
+            ("モデル評価データの更新", "update_model_performance.py"),
+            ("データ状態の更新", "update_data_status.py"),
         ]
     )
     started_at = datetime.now()
