@@ -730,3 +730,43 @@ def test_wikipedia_squad_parser_and_club_matching():
     coaches = [{"club": "Inter Milan", "coach": "Cristian Chivu", "article_title": "Inter Milan"}]
     matched = module.match_clubs(teams, coaches)
     assert matched["fd-1"]["coach"] == "Cristian Chivu"
+
+
+def test_prediction_history_refresh_and_window():
+    import importlib.util
+    from datetime import datetime, timezone
+    from pathlib import Path
+
+    path = Path(__file__).resolve().parents[1] / "scripts" / "migrate_predictions_to_history.py"
+    spec = importlib.util.spec_from_file_location("migrate_history", path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+
+    def pred(match_id, kickoff, version):
+        return {
+            "id": match_id, "league_id": "pl", "league_name": "Premier League",
+            "kickoff": kickoff, "home_team": {"name": "A"}, "away_team": {"name": "B"},
+            "home_win_probability": 50.0, "draw_probability": 25.0,
+            "away_win_probability": 25.0, "predicted_result": "Home Win",
+            "confidence": "Medium", "data_quality": "full_history",
+            "model_version": version,
+        }
+
+    now = datetime(2026, 12, 20, tzinfo=timezone.utc)
+    history = [
+        {**pred("1", "2026-12-21T00:00:00Z", "v2"), "history_source": "initial_prediction"},
+        {**pred("2", "2026-12-19T00:00:00Z", "v2"), "history_source": "initial_prediction"},
+    ]
+    predictions = [
+        pred("1", "2026-12-21T00:00:00Z", "v3"),   # 未来+版変更 -> 差し替え
+        pred("2", "2026-12-19T00:00:00Z", "v3"),   # 終了済み -> 変更なし
+        pred("3", "2026-12-25T00:00:00Z", "v3"),   # 10日以内 -> 追加
+        pred("4", "2027-01-15T00:00:00Z", "v3"),   # 10日超 -> 記録しない
+    ]
+    added, refreshed = module.merge_predictions(history, predictions, now)
+    assert (added, refreshed) == (1, 1)
+    by_id = {item["id"]: item for item in history}
+    assert by_id["1"]["model_version"] == "v3"
+    assert by_id["1"]["history_source"] == "model_version_refresh"
+    assert by_id["2"]["model_version"] == "v2"
+    assert "4" not in by_id

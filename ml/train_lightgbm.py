@@ -113,7 +113,7 @@ def train():
 
     metadata = {
         "model": "LightGBM",
-        "version": "lightgbm_no_odds_temperature_v3",
+        "version": f"lightgbm_no_odds_temperature_v3_{datetime.now(timezone.utc):%Y%m%d}",
         "trained_at": datetime.now(timezone.utc).isoformat(),
         "production_variant": "no_odds",
         "production_calibration": "temperature_scaling",
