@@ -92,20 +92,20 @@
     {
       "league_id": "bundesliga",
       "league_name": "Bundesliga",
-      "total": 105,
-      "correct": 43,
-      "accuracy": 0.4095238095238095,
-      "log_loss": 1.1485799118760431,
-      "brier_score": 0.6845946711332606
+      "total": 108,
+      "correct": 46,
+      "accuracy": 0.42592592592592593,
+      "log_loss": 1.1422266290262726,
+      "brier_score": 0.6806199858240033
     },
     {
       "league_id": "laliga",
       "league_name": "La Liga",
-      "total": 94,
-      "correct": 33,
-      "accuracy": 0.35106382978723405,
-      "log_loss": 1.1543903903660266,
-      "brier_score": 0.6999913185075838
+      "total": 99,
+      "correct": 37,
+      "accuracy": 0.37373737373737376,
+      "log_loss": 1.1364357991505856,
+      "brier_score": 0.687653365899484
     },
     {
       "league_id": "ligue1",
@@ -119,47 +119,47 @@
     {
       "league_id": "pl",
       "league_name": "Premier League",
-      "total": 125,
-      "correct": 58,
-      "accuracy": 0.464,
-      "log_loss": 1.1037577029884549,
-      "brier_score": 0.6755479916801502
+      "total": 129,
+      "correct": 60,
+      "accuracy": 0.46511627906976744,
+      "log_loss": 1.0964498161090692,
+      "brier_score": 0.6700694090553931
     },
     {
       "league_id": "seriea",
       "league_name": "Serie A",
-      "total": 125,
-      "correct": 54,
-      "accuracy": 0.432,
-      "log_loss": 1.1539448588674326,
-      "brier_score": 0.6935029830201529
+      "total": 130,
+      "correct": 55,
+      "accuracy": 0.4230769230769231,
+      "log_loss": 1.1512250721397133,
+      "brier_score": 0.6921362712166451
     }
   ],
   "operational": {
     "available": true,
-    "total": 548,
-    "correct": 229,
-    "accuracy": 0.41788321167883213,
-    "log_loss": 1.1350225718352795,
-    "brier_score": 0.6852045094219367,
+    "total": 565,
+    "correct": 239,
+    "accuracy": 0.4230088495575221,
+    "log_loss": 1.1285572874324499,
+    "brier_score": 0.680850240064299,
     "by_league": [
       {
         "league_id": "bundesliga",
         "league_name": "Bundesliga",
-        "total": 105,
-        "correct": 43,
-        "accuracy": 0.4095238095238095,
-        "log_loss": 1.1485799118760431,
-        "brier_score": 0.6845946711332606
+        "total": 108,
+        "correct": 46,
+        "accuracy": 0.42592592592592593,
+        "log_loss": 1.1422266290262726,
+        "brier_score": 0.6806199858240033
       },
       {
         "league_id": "laliga",
         "league_name": "La Liga",
-        "total": 94,
-        "correct": 33,
-        "accuracy": 0.35106382978723405,
-        "log_loss": 1.1543903903660266,
-        "brier_score": 0.6999913185075838
+        "total": 99,
+        "correct": 37,
+        "accuracy": 0.37373737373737376,
+        "log_loss": 1.1364357991505856,
+        "brier_score": 0.687653365899484
       },
       {
         "league_id": "ligue1",
@@ -173,40 +173,40 @@
       {
         "league_id": "pl",
         "league_name": "Premier League",
-        "total": 125,
-        "correct": 58,
-        "accuracy": 0.464,
-        "log_loss": 1.1037577029884549,
-        "brier_score": 0.6755479916801502
+        "total": 129,
+        "correct": 60,
+        "accuracy": 0.46511627906976744,
+        "log_loss": 1.0964498161090692,
+        "brier_score": 0.6700694090553931
       },
       {
         "league_id": "seriea",
         "league_name": "Serie A",
-        "total": 125,
-        "correct": 54,
-        "accuracy": 0.432,
-        "log_loss": 1.1539448588674326,
-        "brier_score": 0.6935029830201529
+        "total": 130,
+        "correct": 55,
+        "accuracy": 0.4230769230769231,
+        "log_loss": 1.1512250721397133,
+        "brier_score": 0.6921362712166451
       }
     ],
     "calibration_bins": [
       {
         "range": "0-40%",
-        "count": 94,
-        "mean_confidence": 0.37739361702127666,
-        "hit_rate": 0.3723404255319149
+        "count": 102,
+        "mean_confidence": 0.3764803921568628,
+        "hit_rate": 0.3627450980392157
       },
       {
         "range": "40-50%",
-        "count": 222,
-        "mean_confidence": 0.4488603603603603,
-        "hit_rate": 0.45495495495495497
+        "count": 227,
+        "mean_confidence": 0.44874889867841405,
+        "hit_rate": 0.46255506607929514
       },
       {
         "range": "50-60%",
-        "count": 134,
-        "mean_confidence": 0.5446865671641792,
-        "hit_rate": 0.3805970149253731
+        "count": 138,
+        "mean_confidence": 0.5445507246376813,
+        "hit_rate": 0.39855072463768115
       },
       {
         "range": "60-100%",
@@ -216,6 +216,7 @@
       }
     ],
     "model_versions": [
+      "lightgbm_no_odds_temperature_v3",
       "lightgbm_no_odds_uncalibrated_v2"
     ]
   },

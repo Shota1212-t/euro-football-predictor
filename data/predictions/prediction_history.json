@@ -279,6 +279,316 @@
     "recorded_at": "2026-12-20T03:16:04.207235+00:00"
   },
   {
+    "id": "560704",
+    "league_id": "pl",
+    "league_name": "Premier League",
+    "kickoff": "2026-12-27T19:00:00Z",
+    "home_team": {
+      "id": "fd-354",
+      "api_id": 354,
+      "name": "Crystal Palace FC",
+      "short": "CRY",
+      "league_id": "pl",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-57",
+      "api_id": 57,
+      "name": "Arsenal FC",
+      "short": "ARS",
+      "league_id": "pl",
+      "color": "#334155"
+    },
+    "home_win_probability": 19.6,
+    "draw_probability": 25.2,
+    "away_win_probability": 55.2,
+    "predicted_result": "Away Win",
+    "confidence": "High",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_temperature_v3",
+    "recorded_at": "2026-12-21T06:16:30.575308+00:00"
+  },
+  {
+    "id": "560703",
+    "league_id": "pl",
+    "league_name": "Premier League",
+    "kickoff": "2026-12-27T16:30:00Z",
+    "home_team": {
+      "id": "fd-66",
+      "api_id": 66,
+      "name": "Manchester United FC",
+      "short": "MUN",
+      "league_id": "pl",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-351",
+      "api_id": 351,
+      "name": "Nottingham Forest FC",
+      "short": "NOT",
+      "league_id": "pl",
+      "color": "#334155"
+    },
+    "home_win_probability": 32.9,
+    "draw_probability": 32.2,
+    "away_win_probability": 34.8,
+    "predicted_result": "Away Win",
+    "confidence": "Low",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_temperature_v3",
+    "recorded_at": "2026-12-21T06:16:30.575304+00:00"
+  },
+  {
+    "id": "560706",
+    "league_id": "pl",
+    "league_name": "Premier League",
+    "kickoff": "2026-12-27T14:00:00Z",
+    "home_team": {
+      "id": "fd-1076",
+      "api_id": 1076,
+      "name": "Coventry City FC",
+      "short": "COV",
+      "league_id": "pl",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-61",
+      "api_id": 61,
+      "name": "Chelsea FC",
+      "short": "CHE",
+      "league_id": "pl",
+      "color": "#334155"
+    },
+    "home_win_probability": 29.3,
+    "draw_probability": 30.3,
+    "away_win_probability": 40.4,
+    "predicted_result": "Away Win",
+    "confidence": "Medium",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_temperature_v3",
+    "recorded_at": "2026-12-21T06:16:30.575301+00:00"
+  },
+  {
+    "id": "560707",
+    "league_id": "pl",
+    "league_name": "Premier League",
+    "kickoff": "2026-12-26T20:00:00Z",
+    "home_team": {
+      "id": "fd-67",
+      "api_id": 67,
+      "name": "Newcastle United FC",
+      "short": "NEW",
+      "league_id": "pl",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-65",
+      "api_id": 65,
+      "name": "Manchester City FC",
+      "short": "MCI",
+      "league_id": "pl",
+      "color": "#334155"
+    },
+    "home_win_probability": 19.3,
+    "draw_probability": 36.7,
+    "away_win_probability": 43.9,
+    "predicted_result": "Away Win",
+    "confidence": "Low",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_temperature_v3",
+    "recorded_at": "2026-12-21T06:16:30.575296+00:00"
+  },
+  {
+    "id": "560710",
+    "league_id": "pl",
+    "league_name": "Premier League",
+    "kickoff": "2026-12-26T17:30:00Z",
+    "home_team": {
+      "id": "fd-322",
+      "api_id": 322,
+      "name": "Hull City AFC",
+      "short": "HUL",
+      "league_id": "pl",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-64",
+      "api_id": 64,
+      "name": "Liverpool FC",
+      "short": "LIV",
+      "league_id": "pl",
+      "color": "#334155"
+    },
+    "home_win_probability": 30.1,
+    "draw_probability": 31.1,
+    "away_win_probability": 38.8,
+    "predicted_result": "Away Win",
+    "confidence": "Low",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_temperature_v3",
+    "recorded_at": "2026-12-21T06:16:30.575292+00:00"
+  },
+  {
+    "id": "560705",
+    "league_id": "pl",
+    "league_name": "Premier League",
+    "kickoff": "2026-12-26T15:00:00Z",
+    "home_team": {
+      "id": "fd-62",
+      "api_id": 62,
+      "name": "Everton FC",
+      "short": "EVE",
+      "league_id": "pl",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-71",
+      "api_id": 71,
+      "name": "Sunderland AFC",
+      "short": "SUN",
+      "league_id": "pl",
+      "color": "#334155"
+    },
+    "home_win_probability": 37.0,
+    "draw_probability": 28.9,
+    "away_win_probability": 34.1,
+    "predicted_result": "Home Win",
+    "confidence": "Low",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_temperature_v3",
+    "recorded_at": "2026-12-21T06:16:30.575274+00:00"
+  },
+  {
+    "id": "560708",
+    "league_id": "pl",
+    "league_name": "Premier League",
+    "kickoff": "2026-12-26T15:00:00Z",
+    "home_team": {
+      "id": "fd-63",
+      "api_id": 63,
+      "name": "Fulham FC",
+      "short": "FUL",
+      "league_id": "pl",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-397",
+      "api_id": 397,
+      "name": "Brighton & Hove Albion FC",
+      "short": "BHA",
+      "league_id": "pl",
+      "color": "#334155"
+    },
+    "home_win_probability": 24.0,
+    "draw_probability": 32.5,
+    "away_win_probability": 43.6,
+    "predicted_result": "Away Win",
+    "confidence": "Medium",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_temperature_v3",
+    "recorded_at": "2026-12-21T06:16:30.575278+00:00"
+  },
+  {
+    "id": "560709",
+    "league_id": "pl",
+    "league_name": "Premier League",
+    "kickoff": "2026-12-26T15:00:00Z",
+    "home_team": {
+      "id": "fd-73",
+      "api_id": 73,
+      "name": "Tottenham Hotspur FC",
+      "short": "TOT",
+      "league_id": "pl",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-1044",
+      "api_id": 1044,
+      "name": "AFC Bournemouth",
+      "short": "BOU",
+      "league_id": "pl",
+      "color": "#334155"
+    },
+    "home_win_probability": 30.1,
+    "draw_probability": 32.6,
+    "away_win_probability": 37.3,
+    "predicted_result": "Away Win",
+    "confidence": "Low",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_temperature_v3",
+    "recorded_at": "2026-12-21T06:16:30.575282+00:00"
+  },
+  {
+    "id": "560711",
+    "league_id": "pl",
+    "league_name": "Premier League",
+    "kickoff": "2026-12-26T15:00:00Z",
+    "home_team": {
+      "id": "fd-349",
+      "api_id": 349,
+      "name": "Ipswich Town FC",
+      "short": "IPS",
+      "league_id": "pl",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-402",
+      "api_id": 402,
+      "name": "Brentford FC",
+      "short": "BRE",
+      "league_id": "pl",
+      "color": "#334155"
+    },
+    "home_win_probability": 28.6,
+    "draw_probability": 23.9,
+    "away_win_probability": 47.6,
+    "predicted_result": "Away Win",
+    "confidence": "Medium",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_temperature_v3",
+    "recorded_at": "2026-12-21T06:16:30.575285+00:00"
+  },
+  {
+    "id": "560702",
+    "league_id": "pl",
+    "league_name": "Premier League",
+    "kickoff": "2026-12-26T12:30:00Z",
+    "home_team": {
+      "id": "fd-58",
+      "api_id": 58,
+      "name": "Aston Villa FC",
+      "short": "AVL",
+      "league_id": "pl",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-341",
+      "api_id": 341,
+      "name": "Leeds United FC",
+      "short": "LEE",
+      "league_id": "pl",
+      "color": "#334155"
+    },
+    "home_win_probability": 31.6,
+    "draw_probability": 27.0,
+    "away_win_probability": 41.3,
+    "predicted_result": "Away Win",
+    "confidence": "Low",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_temperature_v3",
+    "recorded_at": "2026-12-21T06:16:30.575263+00:00"
+  },
+  {
     "id": "560701",
     "league_id": "pl",
     "league_name": "Premier League",
