@@ -1,5 +1,75 @@
 [
   {
+    "id": "560701",
+    "league_id": "pl",
+    "league_name": "Premier League",
+    "kickoff": "2026-12-21T20:00:00Z",
+    "home_team": {
+      "id": "fd-61",
+      "api_id": 61,
+      "name": "Chelsea FC",
+      "short": "CHE",
+      "league_id": "pl",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-58",
+      "api_id": 58,
+      "name": "Aston Villa FC",
+      "short": "AVL",
+      "league_id": "pl",
+      "color": "#334155"
+    },
+    "home_score": 0,
+    "away_score": 2,
+    "actual_result": "Away Win",
+    "prediction_status": "recorded",
+    "prediction_available": true,
+    "predicted_result": "Home Win",
+    "home_win_probability": 35.4,
+    "draw_probability": 31.8,
+    "away_win_probability": 32.8,
+    "is_correct": false,
+    "confidence": "Low",
+    "data_quality": "full_history",
+    "model_version": "lightgbm_no_odds_temperature_v3"
+  },
+  {
+    "id": "564788",
+    "league_id": "laliga",
+    "league_name": "La Liga",
+    "kickoff": "2026-12-21T20:00:00Z",
+    "home_team": {
+      "id": "fd-77",
+      "api_id": 77,
+      "name": "Athletic Club",
+      "short": "ATH",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-90",
+      "api_id": 90,
+      "name": "Real Betis Balompié",
+      "short": "BET",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "home_score": 2,
+    "away_score": 1,
+    "actual_result": "Home Win",
+    "prediction_status": "recorded",
+    "prediction_available": true,
+    "predicted_result": "Draw",
+    "home_win_probability": 32.5,
+    "draw_probability": 35.4,
+    "away_win_probability": 32.1,
+    "is_correct": false,
+    "confidence": "Low",
+    "data_quality": "full_history",
+    "model_version": "lightgbm_no_odds_temperature_v3"
+  },
+  {
     "id": "564796",
     "league_id": "laliga",
     "league_name": "La Liga",

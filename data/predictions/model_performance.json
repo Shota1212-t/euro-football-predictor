@@ -101,11 +101,11 @@
     {
       "league_id": "laliga",
       "league_name": "La Liga",
-      "total": 99,
+      "total": 100,
       "correct": 37,
-      "accuracy": 0.37373737373737376,
-      "log_loss": 1.1364357991505856,
-      "brier_score": 0.687653365899484
+      "accuracy": 0.37,
+      "log_loss": 1.1363107421256036,
+      "brier_score": 0.6876166522404891
     },
     {
       "league_id": "ligue1",
@@ -119,11 +119,11 @@
     {
       "league_id": "pl",
       "league_name": "Premier League",
-      "total": 129,
+      "total": 130,
       "correct": 60,
-      "accuracy": 0.46511627906976744,
-      "log_loss": 1.0964498161090692,
-      "brier_score": 0.6700694090553931
+      "accuracy": 0.46153846153846156,
+      "log_loss": 1.0965905226820607,
+      "brier_score": 0.6701305982165054
     },
     {
       "league_id": "seriea",
@@ -137,11 +137,11 @@
   ],
   "operational": {
     "available": true,
-    "total": 565,
+    "total": 567,
     "correct": 239,
-    "accuracy": 0.4230088495575221,
-    "log_loss": 1.1285572874324499,
-    "brier_score": 0.680850240064299,
+    "accuracy": 0.42151675485008816,
+    "log_loss": 1.1285247604348936,
+    "brier_score": 0.680850778900051,
     "by_league": [
       {
         "league_id": "bundesliga",
@@ -155,11 +155,11 @@
       {
         "league_id": "laliga",
         "league_name": "La Liga",
-        "total": 99,
+        "total": 100,
         "correct": 37,
-        "accuracy": 0.37373737373737376,
-        "log_loss": 1.1364357991505856,
-        "brier_score": 0.687653365899484
+        "accuracy": 0.37,
+        "log_loss": 1.1363107421256036,
+        "brier_score": 0.6876166522404891
       },
       {
         "league_id": "ligue1",
@@ -173,11 +173,11 @@
       {
         "league_id": "pl",
         "league_name": "Premier League",
-        "total": 129,
+        "total": 130,
         "correct": 60,
-        "accuracy": 0.46511627906976744,
-        "log_loss": 1.0964498161090692,
-        "brier_score": 0.6700694090553931
+        "accuracy": 0.46153846153846156,
+        "log_loss": 1.0965905226820607,
+        "brier_score": 0.6701305982165054
       },
       {
         "league_id": "seriea",
@@ -192,9 +192,9 @@
     "calibration_bins": [
       {
         "range": "0-40%",
-        "count": 102,
-        "mean_confidence": 0.3764803921568628,
-        "hit_rate": 0.3627450980392157
+        "count": 104,
+        "mean_confidence": 0.37604807692307685,
+        "hit_rate": 0.3557692307692308
       },
       {
         "range": "40-50%",
