@@ -20,9 +20,9 @@
       "league_id": "pl",
       "color": "#334155"
     },
-    "home_win_probability": 43.2,
-    "draw_probability": 28.5,
-    "away_win_probability": 28.3,
+    "home_win_probability": 40.9,
+    "draw_probability": 29.5,
+    "away_win_probability": 29.6,
     "predicted_result": "Home Win",
     "confidence": "Medium",
     "data_quality": "full_history",
@@ -96,46 +96,46 @@
         "feature": "home_recent_gf",
         "label": "ホーム側の平均得点",
         "value": 3.0,
-        "shap_value": 0.107116,
+        "shap_value": 0.081831,
         "impact": "supports",
         "target": "Home Win",
         "text": "ホーム側の平均得点がHome Winのモデル出力を押し上げた"
       },
       {
+        "feature": "recent_gf_diff",
+        "label": "平均得点差",
+        "value": 1.4,
+        "shap_value": -0.060453,
+        "impact": "opposes",
+        "target": "Home Win",
+        "text": "平均得点差がHome Winのモデル出力を押し下げた"
+      },
+      {
+        "feature": "away_recent_ga",
+        "label": "アウェイ側の平均失点",
+        "value": 0.6,
+        "shap_value": -0.043907,
+        "impact": "opposes",
+        "target": "Home Win",
+        "text": "アウェイ側の平均失点がHome Winのモデル出力を押し下げた"
+      },
+      {
+        "feature": "away_recent_sot",
+        "label": "アウェイ側の平均枠内シュート数",
+        "value": null,
+        "shap_value": -0.030153,
+        "impact": "opposes",
+        "target": "Home Win",
+        "text": "アウェイ側の平均枠内シュート数がHome Winのモデル出力を押し下げた"
+      },
+      {
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": 87.6374,
-        "shap_value": 0.041733,
+        "shap_value": 0.025741,
         "impact": "supports",
         "target": "Home Win",
         "text": "Eloレーティング差（ホーム補正込み）がHome Winのモデル出力を押し上げた"
-      },
-      {
-        "feature": "home_days_rest",
-        "label": "ホーム側の休養日数",
-        "value": 4.0,
-        "shap_value": 0.029648,
-        "impact": "supports",
-        "target": "Home Win",
-        "text": "ホーム側の休養日数がHome Winのモデル出力を押し上げた"
-      },
-      {
-        "feature": "home_recent_shots",
-        "label": "ホーム側の平均シュート数",
-        "value": null,
-        "shap_value": 0.029277,
-        "impact": "supports",
-        "target": "Home Win",
-        "text": "ホーム側の平均シュート数がHome Winのモデル出力を押し上げた"
-      },
-      {
-        "feature": "away_recent_shots",
-        "label": "アウェイ側の平均シュート数",
-        "value": null,
-        "shap_value": 0.026882,
-        "impact": "supports",
-        "target": "Home Win",
-        "text": "アウェイ側の平均シュート数がHome Winのモデル出力を押し上げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -144,7 +144,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "560705",
@@ -167,9 +167,9 @@
       "league_id": "pl",
       "color": "#334155"
     },
-    "home_win_probability": 37.0,
-    "draw_probability": 28.9,
-    "away_win_probability": 34.1,
+    "home_win_probability": 37.6,
+    "draw_probability": 29.5,
+    "away_win_probability": 32.9,
     "predicted_result": "Home Win",
     "confidence": "Low",
     "data_quality": "full_history",
@@ -240,49 +240,49 @@
     "odds": null,
     "explanations": [
       {
-        "feature": "recent_points_diff",
-        "label": "直近勝点差",
-        "value": -0.6,
-        "shap_value": 0.049323,
-        "impact": "supports",
-        "target": "Home Win",
-        "text": "直近勝点差がHome Winのモデル出力を押し上げた"
-      },
-      {
-        "feature": "home_recent_shots",
-        "label": "ホーム側の平均シュート数",
-        "value": null,
-        "shap_value": 0.027762,
-        "impact": "supports",
-        "target": "Home Win",
-        "text": "ホーム側の平均シュート数がHome Winのモデル出力を押し上げた"
-      },
-      {
         "feature": "away_recent_points",
         "label": "アウェイ側の直近勝点",
         "value": 1.0,
-        "shap_value": -0.022517,
+        "shap_value": -0.062789,
         "impact": "opposes",
         "target": "Home Win",
         "text": "アウェイ側の直近勝点がHome Winのモデル出力を押し下げた"
       },
       {
-        "feature": "home_recent_gf",
-        "label": "ホーム側の平均得点",
-        "value": 1.2,
-        "shap_value": -0.021935,
-        "impact": "opposes",
+        "feature": "recent_points_diff",
+        "label": "直近勝点差",
+        "value": -0.6,
+        "shap_value": 0.032364,
+        "impact": "supports",
         "target": "Home Win",
-        "text": "ホーム側の平均得点がHome Winのモデル出力を押し下げた"
+        "text": "直近勝点差がHome Winのモデル出力を押し上げた"
       },
       {
-        "feature": "home_recent_points",
-        "label": "ホーム側の直近勝点",
-        "value": 0.4,
-        "shap_value": -0.020471,
+        "feature": "elo_diff",
+        "label": "Eloレーティング差（ホーム補正込み）",
+        "value": 86.8197,
+        "shap_value": -0.021392,
         "impact": "opposes",
         "target": "Home Win",
-        "text": "ホーム側の直近勝点がHome Winのモデル出力を押し下げた"
+        "text": "Eloレーティング差（ホーム補正込み）がHome Winのモデル出力を押し下げた"
+      },
+      {
+        "feature": "home_recent_shots",
+        "label": "ホーム側の平均シュート数",
+        "value": null,
+        "shap_value": 0.020992,
+        "impact": "supports",
+        "target": "Home Win",
+        "text": "ホーム側の平均シュート数がHome Winのモデル出力を押し上げた"
+      },
+      {
+        "feature": "away_recent_sot",
+        "label": "アウェイ側の平均枠内シュート数",
+        "value": null,
+        "shap_value": -0.01948,
+        "impact": "opposes",
+        "target": "Home Win",
+        "text": "アウェイ側の平均枠内シュート数がHome Winのモデル出力を押し下げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -291,7 +291,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "560708",
@@ -314,9 +314,9 @@
       "league_id": "pl",
       "color": "#334155"
     },
-    "home_win_probability": 24.0,
-    "draw_probability": 32.5,
-    "away_win_probability": 43.6,
+    "home_win_probability": 23.1,
+    "draw_probability": 31.6,
+    "away_win_probability": 45.3,
     "predicted_result": "Away Win",
     "confidence": "Medium",
     "data_quality": "full_history",
@@ -390,7 +390,7 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": -74.351,
-        "shap_value": 0.559903,
+        "shap_value": 0.569238,
         "impact": "supports",
         "target": "Away Win",
         "text": "Eloレーティング差（ホーム補正込み）がAway Winのモデル出力を押し上げた"
@@ -399,37 +399,37 @@
         "feature": "recent_points_diff",
         "label": "直近勝点差",
         "value": -1.2,
-        "shap_value": 0.132038,
+        "shap_value": 0.090979,
         "impact": "supports",
         "target": "Away Win",
         "text": "直近勝点差がAway Winのモデル出力を押し上げた"
       },
       {
-        "feature": "league_SP1",
-        "label": "リーグ（ラ・リーガ）",
-        "value": 0.0,
-        "shap_value": 0.041311,
+        "feature": "home_recent_sot",
+        "label": "ホーム側の平均枠内シュート数",
+        "value": null,
+        "shap_value": 0.034428,
         "impact": "supports",
         "target": "Away Win",
-        "text": "リーグ（ラ・リーガ）がAway Winのモデル出力を押し上げた"
+        "text": "ホーム側の平均枠内シュート数がAway Winのモデル出力を押し上げた"
       },
       {
-        "feature": "home_recent_shots",
-        "label": "ホーム側の平均シュート数",
-        "value": null,
-        "shap_value": -0.035773,
+        "feature": "home_recent_ga",
+        "label": "ホーム側の平均失点",
+        "value": 2.0,
+        "shap_value": -0.031101,
         "impact": "opposes",
         "target": "Away Win",
-        "text": "ホーム側の平均シュート数がAway Winのモデル出力を押し下げた"
+        "text": "ホーム側の平均失点がAway Winのモデル出力を押し下げた"
       },
       {
-        "feature": "away_recent_points",
-        "label": "アウェイ側の直近勝点",
-        "value": 1.6,
-        "shap_value": -0.029156,
+        "feature": "away_recent_gf",
+        "label": "アウェイ側の平均得点",
+        "value": 1.2,
+        "shap_value": -0.028901,
         "impact": "opposes",
         "target": "Away Win",
-        "text": "アウェイ側の直近勝点がAway Winのモデル出力を押し下げた"
+        "text": "アウェイ側の平均得点がAway Winのモデル出力を押し下げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -438,7 +438,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "560709",
@@ -461,9 +461,9 @@
       "league_id": "pl",
       "color": "#334155"
     },
-    "home_win_probability": 30.1,
-    "draw_probability": 32.6,
-    "away_win_probability": 37.3,
+    "home_win_probability": 28.8,
+    "draw_probability": 32.8,
+    "away_win_probability": 38.4,
     "predicted_result": "Away Win",
     "confidence": "Low",
     "data_quality": "full_history",
@@ -537,7 +537,7 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": -39.3514,
-        "shap_value": 0.434884,
+        "shap_value": 0.450778,
         "impact": "supports",
         "target": "Away Win",
         "text": "Eloレーティング差（ホーム補正込み）がAway Winのモデル出力を押し上げた"
@@ -546,7 +546,7 @@
         "feature": "recent_ga_diff",
         "label": "平均失点差",
         "value": -0.4,
-        "shap_value": -0.169875,
+        "shap_value": -0.169253,
         "impact": "opposes",
         "target": "Away Win",
         "text": "平均失点差がAway Winのモデル出力を押し下げた"
@@ -555,7 +555,7 @@
         "feature": "away_days_rest",
         "label": "アウェイ側の休養日数",
         "value": 7.0,
-        "shap_value": 0.067318,
+        "shap_value": 0.070497,
         "impact": "supports",
         "target": "Away Win",
         "text": "アウェイ側の休養日数がAway Winのモデル出力を押し上げた"
@@ -564,19 +564,19 @@
         "feature": "home_recent_sot",
         "label": "ホーム側の平均枠内シュート数",
         "value": null,
-        "shap_value": 0.046244,
+        "shap_value": 0.041941,
         "impact": "supports",
         "target": "Away Win",
         "text": "ホーム側の平均枠内シュート数がAway Winのモデル出力を押し上げた"
       },
       {
-        "feature": "home_recent_ga",
-        "label": "ホーム側の平均失点",
-        "value": 1.2,
-        "shap_value": 0.030252,
+        "feature": "home_recent_shots",
+        "label": "ホーム側の平均シュート数",
+        "value": null,
+        "shap_value": 0.030305,
         "impact": "supports",
         "target": "Away Win",
-        "text": "ホーム側の平均失点がAway Winのモデル出力を押し上げた"
+        "text": "ホーム側の平均シュート数がAway Winのモデル出力を押し上げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -585,7 +585,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "560711",
@@ -608,9 +608,9 @@
       "league_id": "pl",
       "color": "#334155"
     },
-    "home_win_probability": 28.6,
-    "draw_probability": 23.9,
-    "away_win_probability": 47.6,
+    "home_win_probability": 21.7,
+    "draw_probability": 29.6,
+    "away_win_probability": 48.6,
     "predicted_result": "Away Win",
     "confidence": "Medium",
     "data_quality": "full_history",
@@ -684,46 +684,46 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": -199.4389,
-        "shap_value": 0.756372,
+        "shap_value": 0.698695,
         "impact": "supports",
         "target": "Away Win",
         "text": "Eloレーティング差（ホーム補正込み）がAway Winのモデル出力を押し上げた"
       },
       {
-        "feature": "home_recent_shots",
-        "label": "ホーム側の平均シュート数",
-        "value": null,
-        "shap_value": -0.049691,
-        "impact": "opposes",
-        "target": "Away Win",
-        "text": "ホーム側の平均シュート数がAway Winのモデル出力を押し下げた"
-      },
-      {
-        "feature": "away_recent_points",
-        "label": "アウェイ側の直近勝点",
-        "value": 1.6,
-        "shap_value": -0.046451,
-        "impact": "opposes",
-        "target": "Away Win",
-        "text": "アウェイ側の直近勝点がAway Winのモデル出力を押し下げた"
-      },
-      {
         "feature": "away_recent_gf",
         "label": "アウェイ側の平均得点",
         "value": 1.8,
-        "shap_value": -0.037729,
+        "shap_value": -0.051402,
         "impact": "opposes",
         "target": "Away Win",
         "text": "アウェイ側の平均得点がAway Winのモデル出力を押し下げた"
       },
       {
-        "feature": "home_recent_ga",
-        "label": "ホーム側の平均失点",
-        "value": 2.6,
-        "shap_value": -0.023825,
+        "feature": "away_recent_points",
+        "label": "アウェイ側の直近勝点",
+        "value": 1.6,
+        "shap_value": -0.046975,
         "impact": "opposes",
         "target": "Away Win",
-        "text": "ホーム側の平均失点がAway Winのモデル出力を押し下げた"
+        "text": "アウェイ側の直近勝点がAway Winのモデル出力を押し下げた"
+      },
+      {
+        "feature": "recent_ga_diff",
+        "label": "平均失点差",
+        "value": 1.4,
+        "shap_value": -0.032868,
+        "impact": "opposes",
+        "target": "Away Win",
+        "text": "平均失点差がAway Winのモデル出力を押し下げた"
+      },
+      {
+        "feature": "home_recent_shots",
+        "label": "ホーム側の平均シュート数",
+        "value": null,
+        "shap_value": -0.032786,
+        "impact": "opposes",
+        "target": "Away Win",
+        "text": "ホーム側の平均シュート数がAway Winのモデル出力を押し下げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -732,7 +732,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "560710",
@@ -755,9 +755,9 @@
       "league_id": "pl",
       "color": "#334155"
     },
-    "home_win_probability": 30.1,
+    "home_win_probability": 30.7,
     "draw_probability": 31.1,
-    "away_win_probability": 38.8,
+    "away_win_probability": 38.2,
     "predicted_result": "Away Win",
     "confidence": "Low",
     "data_quality": "full_history",
@@ -831,7 +831,7 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": -22.271,
-        "shap_value": 0.297071,
+        "shap_value": 0.282664,
         "impact": "supports",
         "target": "Away Win",
         "text": "Eloレーティング差（ホーム補正込み）がAway Winのモデル出力を押し上げた"
@@ -840,7 +840,7 @@
         "feature": "home_recent_shots",
         "label": "ホーム側の平均シュート数",
         "value": null,
-        "shap_value": -0.091311,
+        "shap_value": -0.082371,
         "impact": "opposes",
         "target": "Away Win",
         "text": "ホーム側の平均シュート数がAway Winのモデル出力を押し下げた"
@@ -849,7 +849,7 @@
         "feature": "recent_ga_diff",
         "label": "平均失点差",
         "value": -0.2,
-        "shap_value": 0.082197,
+        "shap_value": 0.080333,
         "impact": "supports",
         "target": "Away Win",
         "text": "平均失点差がAway Winのモデル出力を押し上げた"
@@ -858,19 +858,19 @@
         "feature": "away_days_rest",
         "label": "アウェイ側の休養日数",
         "value": 7.0,
-        "shap_value": 0.074031,
+        "shap_value": 0.041929,
         "impact": "supports",
         "target": "Away Win",
         "text": "アウェイ側の休養日数がAway Winのモデル出力を押し上げた"
       },
       {
-        "feature": "home_recent_gf",
-        "label": "ホーム側の平均得点",
-        "value": 1.8,
-        "shap_value": 0.047596,
+        "feature": "home_recent_sot",
+        "label": "ホーム側の平均枠内シュート数",
+        "value": null,
+        "shap_value": 0.029156,
         "impact": "supports",
         "target": "Away Win",
-        "text": "ホーム側の平均得点がAway Winのモデル出力を押し上げた"
+        "text": "ホーム側の平均枠内シュート数がAway Winのモデル出力を押し上げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -879,7 +879,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "560707",
@@ -902,9 +902,9 @@
       "league_id": "pl",
       "color": "#334155"
     },
-    "home_win_probability": 19.3,
-    "draw_probability": 36.7,
-    "away_win_probability": 43.9,
+    "home_win_probability": 19.6,
+    "draw_probability": 35.5,
+    "away_win_probability": 44.9,
     "predicted_result": "Away Win",
     "confidence": "Low",
     "data_quality": "full_history",
@@ -978,7 +978,7 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": -92.3755,
-        "shap_value": 0.548559,
+        "shap_value": 0.563465,
         "impact": "supports",
         "target": "Away Win",
         "text": "Eloレーティング差（ホーム補正込み）がAway Winのモデル出力を押し上げた"
@@ -987,37 +987,37 @@
         "feature": "away_days_rest",
         "label": "アウェイ側の休養日数",
         "value": 7.0,
-        "shap_value": 0.071271,
+        "shap_value": 0.055472,
         "impact": "supports",
         "target": "Away Win",
         "text": "アウェイ側の休養日数がAway Winのモデル出力を押し上げた"
       },
       {
-        "feature": "home_recent_shots",
-        "label": "ホーム側の平均シュート数",
+        "feature": "away_recent_shots",
+        "label": "アウェイ側の平均シュート数",
         "value": null,
-        "shap_value": -0.037896,
-        "impact": "opposes",
-        "target": "Away Win",
-        "text": "ホーム側の平均シュート数がAway Winのモデル出力を押し下げた"
-      },
-      {
-        "feature": "home_recent_sot",
-        "label": "ホーム側の平均枠内シュート数",
-        "value": null,
-        "shap_value": 0.02667,
+        "shap_value": 0.040277,
         "impact": "supports",
         "target": "Away Win",
-        "text": "ホーム側の平均枠内シュート数がAway Winのモデル出力を押し上げた"
+        "text": "アウェイ側の平均シュート数がAway Winのモデル出力を押し上げた"
       },
       {
-        "feature": "away_recent_ga",
-        "label": "アウェイ側の平均失点",
-        "value": 1.4,
-        "shap_value": -0.024503,
+        "feature": "home_recent_points",
+        "label": "ホーム側の直近勝点",
+        "value": 2.4,
+        "shap_value": -0.040083,
         "impact": "opposes",
         "target": "Away Win",
-        "text": "アウェイ側の平均失点がAway Winのモデル出力を押し下げた"
+        "text": "ホーム側の直近勝点がAway Winのモデル出力を押し下げた"
+      },
+      {
+        "feature": "league_SP1",
+        "label": "リーグ（ラ・リーガ）",
+        "value": 0.0,
+        "shap_value": -0.029566,
+        "impact": "opposes",
+        "target": "Away Win",
+        "text": "リーグ（ラ・リーガ）がAway Winのモデル出力を押し下げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -1026,7 +1026,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "560706",
@@ -1049,9 +1049,9 @@
       "league_id": "pl",
       "color": "#334155"
     },
-    "home_win_probability": 29.5,
-    "draw_probability": 34.2,
-    "away_win_probability": 36.3,
+    "home_win_probability": 28.0,
+    "draw_probability": 33.4,
+    "away_win_probability": 38.6,
     "predicted_result": "Away Win",
     "confidence": "Low",
     "data_quality": "full_history",
@@ -1125,46 +1125,46 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": -32.1857,
-        "shap_value": 0.295278,
+        "shap_value": 0.283684,
         "impact": "supports",
         "target": "Away Win",
         "text": "Eloレーティング差（ホーム補正込み）がAway Winのモデル出力を押し上げた"
       },
       {
-        "feature": "home_recent_shots",
-        "label": "ホーム側の平均シュート数",
+        "feature": "away_recent_shots",
+        "label": "アウェイ側の平均シュート数",
         "value": null,
-        "shap_value": -0.06858,
-        "impact": "opposes",
+        "shap_value": 0.063944,
+        "impact": "supports",
         "target": "Away Win",
-        "text": "ホーム側の平均シュート数がAway Winのモデル出力を押し下げた"
+        "text": "アウェイ側の平均シュート数がAway Winのモデル出力を押し上げた"
       },
       {
         "feature": "away_days_rest",
         "label": "アウェイ側の休養日数",
         "value": 5.0,
-        "shap_value": -0.057374,
+        "shap_value": -0.048634,
         "impact": "opposes",
         "target": "Away Win",
         "text": "アウェイ側の休養日数がAway Winのモデル出力を押し下げた"
       },
       {
+        "feature": "home_recent_shots",
+        "label": "ホーム側の平均シュート数",
+        "value": null,
+        "shap_value": -0.044686,
+        "impact": "opposes",
+        "target": "Away Win",
+        "text": "ホーム側の平均シュート数がAway Winのモデル出力を押し下げた"
+      },
+      {
         "feature": "league_SP1",
         "label": "リーグ（ラ・リーガ）",
         "value": 0.0,
-        "shap_value": 0.04634,
+        "shap_value": 0.041893,
         "impact": "supports",
         "target": "Away Win",
         "text": "リーグ（ラ・リーガ）がAway Winのモデル出力を押し上げた"
-      },
-      {
-        "feature": "away_recent_shots",
-        "label": "アウェイ側の平均シュート数",
-        "value": null,
-        "shap_value": 0.032525,
-        "impact": "supports",
-        "target": "Away Win",
-        "text": "アウェイ側の平均シュート数がAway Winのモデル出力を押し上げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -1173,7 +1173,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "560703",
@@ -1196,8 +1196,8 @@
       "league_id": "pl",
       "color": "#334155"
     },
-    "home_win_probability": 32.9,
-    "draw_probability": 32.2,
+    "home_win_probability": 33.2,
+    "draw_probability": 32.0,
     "away_win_probability": 34.8,
     "predicted_result": "Away Win",
     "confidence": "Low",
@@ -1272,7 +1272,7 @@
         "feature": "recent_points_diff",
         "label": "直近勝点差",
         "value": -1.2,
-        "shap_value": 0.093888,
+        "shap_value": 0.086372,
         "impact": "supports",
         "target": "Away Win",
         "text": "直近勝点差がAway Winのモデル出力を押し上げた"
@@ -1281,37 +1281,37 @@
         "feature": "away_days_rest",
         "label": "アウェイ側の休養日数",
         "value": 7.0,
-        "shap_value": 0.043974,
+        "shap_value": 0.037349,
         "impact": "supports",
         "target": "Away Win",
         "text": "アウェイ側の休養日数がAway Winのモデル出力を押し上げた"
       },
       {
-        "feature": "home_recent_sot",
-        "label": "ホーム側の平均枠内シュート数",
-        "value": null,
-        "shap_value": 0.033667,
-        "impact": "supports",
-        "target": "Away Win",
-        "text": "ホーム側の平均枠内シュート数がAway Winのモデル出力を押し上げた"
-      },
-      {
         "feature": "league_SP1",
         "label": "リーグ（ラ・リーガ）",
         "value": 0.0,
-        "shap_value": 0.027118,
+        "shap_value": 0.031528,
         "impact": "supports",
         "target": "Away Win",
         "text": "リーグ（ラ・リーガ）がAway Winのモデル出力を押し上げた"
       },
       {
-        "feature": "elo_diff",
-        "label": "Eloレーティング差（ホーム補正込み）",
-        "value": 50.5728,
-        "shap_value": 0.01902,
+        "feature": "home_recent_sot",
+        "label": "ホーム側の平均枠内シュート数",
+        "value": null,
+        "shap_value": 0.030649,
         "impact": "supports",
         "target": "Away Win",
-        "text": "Eloレーティング差（ホーム補正込み）がAway Winのモデル出力を押し上げた"
+        "text": "ホーム側の平均枠内シュート数がAway Winのモデル出力を押し上げた"
+      },
+      {
+        "feature": "away_recent_shots",
+        "label": "アウェイ側の平均シュート数",
+        "value": null,
+        "shap_value": 0.013172,
+        "impact": "supports",
+        "target": "Away Win",
+        "text": "アウェイ側の平均シュート数がAway Winのモデル出力を押し上げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -1320,7 +1320,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "560704",
@@ -1343,8 +1343,8 @@
       "league_id": "pl",
       "color": "#334155"
     },
-    "home_win_probability": 19.6,
-    "draw_probability": 25.2,
+    "home_win_probability": 18.4,
+    "draw_probability": 26.4,
     "away_win_probability": 55.2,
     "predicted_result": "Away Win",
     "confidence": "High",
@@ -1419,46 +1419,46 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": -269.0235,
-        "shap_value": 0.879772,
+        "shap_value": 0.942169,
         "impact": "supports",
         "target": "Away Win",
         "text": "Eloレーティング差（ホーム補正込み）がAway Winのモデル出力を押し上げた"
       },
       {
-        "feature": "home_recent_shots",
-        "label": "ホーム側の平均シュート数",
-        "value": null,
-        "shap_value": -0.059402,
-        "impact": "opposes",
-        "target": "Away Win",
-        "text": "ホーム側の平均シュート数がAway Winのモデル出力を押し下げた"
-      },
-      {
-        "feature": "away_days_rest",
-        "label": "アウェイ側の休養日数",
-        "value": 7.0,
-        "shap_value": 0.051659,
-        "impact": "supports",
-        "target": "Away Win",
-        "text": "アウェイ側の休養日数がAway Winのモデル出力を押し上げた"
-      },
-      {
         "feature": "recent_points_diff",
         "label": "直近勝点差",
         "value": -0.8,
-        "shap_value": 0.044717,
+        "shap_value": 0.051481,
         "impact": "supports",
         "target": "Away Win",
         "text": "直近勝点差がAway Winのモデル出力を押し上げた"
       },
       {
-        "feature": "away_recent_gf",
-        "label": "アウェイ側の平均得点",
-        "value": 2.2,
-        "shap_value": -0.041422,
+        "feature": "away_days_rest",
+        "label": "アウェイ側の休養日数",
+        "value": 7.0,
+        "shap_value": 0.04969,
+        "impact": "supports",
+        "target": "Away Win",
+        "text": "アウェイ側の休養日数がAway Winのモデル出力を押し上げた"
+      },
+      {
+        "feature": "home_recent_shots",
+        "label": "ホーム側の平均シュート数",
+        "value": null,
+        "shap_value": -0.046043,
         "impact": "opposes",
         "target": "Away Win",
-        "text": "アウェイ側の平均得点がAway Winのモデル出力を押し下げた"
+        "text": "ホーム側の平均シュート数がAway Winのモデル出力を押し下げた"
+      },
+      {
+        "feature": "away_recent_shots",
+        "label": "アウェイ側の平均シュート数",
+        "value": null,
+        "shap_value": 0.044317,
+        "impact": "supports",
+        "target": "Away Win",
+        "text": "アウェイ側の平均シュート数がAway Winのモデル出力を押し上げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -1467,7 +1467,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "558473",
@@ -1490,10 +1490,10 @@
       "league_id": "seriea",
       "color": "#334155"
     },
-    "home_win_probability": 33.6,
-    "draw_probability": 29.0,
-    "away_win_probability": 37.4,
-    "predicted_result": "Away Win",
+    "home_win_probability": 35.2,
+    "draw_probability": 32.1,
+    "away_win_probability": 32.8,
+    "predicted_result": "Home Win",
     "confidence": "Low",
     "data_quality": "full_history",
     "home_fatigue": {
@@ -1566,46 +1566,46 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": 29.2128,
-        "shap_value": 0.169486,
-        "impact": "supports",
-        "target": "Away Win",
-        "text": "Eloレーティング差（ホーム補正込み）がAway Winのモデル出力を押し上げた"
-      },
-      {
-        "feature": "home_recent_gf",
-        "label": "ホーム側の平均得点",
-        "value": 0.2,
-        "shap_value": -0.064964,
+        "shap_value": -0.119374,
         "impact": "opposes",
-        "target": "Away Win",
-        "text": "ホーム側の平均得点がAway Winのモデル出力を押し下げた"
+        "target": "Home Win",
+        "text": "Eloレーティング差（ホーム補正込み）がHome Winのモデル出力を押し下げた"
       },
       {
-        "feature": "home_recent_points",
-        "label": "ホーム側の直近勝点",
-        "value": 0.2,
-        "shap_value": -0.056145,
+        "feature": "recent_ga_diff",
+        "label": "平均失点差",
+        "value": -0.8,
+        "shap_value": -0.049382,
         "impact": "opposes",
-        "target": "Away Win",
-        "text": "ホーム側の直近勝点がAway Winのモデル出力を押し下げた"
+        "target": "Home Win",
+        "text": "平均失点差がHome Winのモデル出力を押し下げた"
       },
       {
-        "feature": "home_recent_sot",
-        "label": "ホーム側の平均枠内シュート数",
-        "value": null,
-        "shap_value": 0.050841,
+        "feature": "recent_points_diff",
+        "label": "直近勝点差",
+        "value": -0.6,
+        "shap_value": 0.044601,
         "impact": "supports",
-        "target": "Away Win",
-        "text": "ホーム側の平均枠内シュート数がAway Winのモデル出力を押し上げた"
+        "target": "Home Win",
+        "text": "直近勝点差がHome Winのモデル出力を押し上げた"
+      },
+      {
+        "feature": "away_recent_ga",
+        "label": "アウェイ側の平均失点",
+        "value": 2.2,
+        "shap_value": 0.040187,
+        "impact": "supports",
+        "target": "Home Win",
+        "text": "アウェイ側の平均失点がHome Winのモデル出力を押し上げた"
       },
       {
         "feature": "home_days_rest",
         "label": "ホーム側の休養日数",
         "value": 12.0,
-        "shap_value": 0.039977,
-        "impact": "supports",
-        "target": "Away Win",
-        "text": "ホーム側の休養日数がAway Winのモデル出力を押し上げた"
+        "shap_value": -0.039471,
+        "impact": "opposes",
+        "target": "Home Win",
+        "text": "ホーム側の休養日数がHome Winのモデル出力を押し下げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -1614,7 +1614,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "564807",
@@ -1637,9 +1637,9 @@
       "league_id": "laliga",
       "color": "#334155"
     },
-    "home_win_probability": 26.8,
-    "draw_probability": 33.5,
-    "away_win_probability": 39.7,
+    "home_win_probability": 25.5,
+    "draw_probability": 32.9,
+    "away_win_probability": 41.6,
     "predicted_result": "Away Win",
     "confidence": "Low",
     "data_quality": "full_history",
@@ -1713,46 +1713,46 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": -124.5069,
-        "shap_value": 0.632682,
+        "shap_value": 0.697216,
         "impact": "supports",
         "target": "Away Win",
         "text": "Eloレーティング差（ホーム補正込み）がAway Winのモデル出力を押し上げた"
       },
       {
-        "feature": "recent_ga_diff",
-        "label": "平均失点差",
-        "value": -0.4,
-        "shap_value": -0.11415,
-        "impact": "opposes",
-        "target": "Away Win",
-        "text": "平均失点差がAway Winのモデル出力を押し下げた"
-      },
-      {
         "feature": "league_SP1",
         "label": "リーグ（ラ・リーガ）",
         "value": 1.0,
-        "shap_value": -0.07881,
+        "shap_value": -0.120706,
         "impact": "opposes",
         "target": "Away Win",
         "text": "リーグ（ラ・リーガ）がAway Winのモデル出力を押し下げた"
       },
       {
-        "feature": "recent_gf_diff",
-        "label": "平均得点差",
-        "value": -1.4,
-        "shap_value": -0.054018,
-        "impact": "opposes",
-        "target": "Away Win",
-        "text": "平均得点差がAway Winのモデル出力を押し下げた"
-      },
-      {
-        "feature": "home_days_rest",
-        "label": "ホーム側の休養日数",
-        "value": 13.0,
-        "shap_value": 0.043467,
+        "feature": "away_recent_shots",
+        "label": "アウェイ側の平均シュート数",
+        "value": null,
+        "shap_value": 0.069056,
         "impact": "supports",
         "target": "Away Win",
-        "text": "ホーム側の休養日数がAway Winのモデル出力を押し上げた"
+        "text": "アウェイ側の平均シュート数がAway Winのモデル出力を押し上げた"
+      },
+      {
+        "feature": "recent_ga_diff",
+        "label": "平均失点差",
+        "value": -0.4,
+        "shap_value": -0.067819,
+        "impact": "opposes",
+        "target": "Away Win",
+        "text": "平均失点差がAway Winのモデル出力を押し下げた"
+      },
+      {
+        "feature": "home_recent_points",
+        "label": "ホーム側の直近勝点",
+        "value": 1.8,
+        "shap_value": -0.042354,
+        "impact": "opposes",
+        "target": "Away Win",
+        "text": "ホーム側の直近勝点がAway Winのモデル出力を押し下げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -1761,7 +1761,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "558474",
@@ -1784,9 +1784,9 @@
       "league_id": "seriea",
       "color": "#334155"
     },
-    "home_win_probability": 32.2,
-    "draw_probability": 33.7,
-    "away_win_probability": 34.1,
+    "home_win_probability": 32.7,
+    "draw_probability": 32.5,
+    "away_win_probability": 34.8,
     "predicted_result": "Away Win",
     "confidence": "Low",
     "data_quality": "full_history",
@@ -1860,7 +1860,7 @@
         "feature": "away_recent_points",
         "label": "アウェイ側の直近勝点",
         "value": 1.0,
-        "shap_value": 0.052917,
+        "shap_value": 0.065422,
         "impact": "supports",
         "target": "Away Win",
         "text": "アウェイ側の直近勝点がAway Winのモデル出力を押し上げた"
@@ -1869,7 +1869,7 @@
         "feature": "home_recent_sot",
         "label": "ホーム側の平均枠内シュート数",
         "value": null,
-        "shap_value": 0.047698,
+        "shap_value": 0.065359,
         "impact": "supports",
         "target": "Away Win",
         "text": "ホーム側の平均枠内シュート数がAway Winのモデル出力を押し上げた"
@@ -1878,28 +1878,28 @@
         "feature": "league_SP1",
         "label": "リーグ（ラ・リーガ）",
         "value": 0.0,
-        "shap_value": 0.030539,
+        "shap_value": 0.036676,
         "impact": "supports",
         "target": "Away Win",
         "text": "リーグ（ラ・リーガ）がAway Winのモデル出力を押し上げた"
       },
       {
+        "feature": "away_days_rest",
+        "label": "アウェイ側の休養日数",
+        "value": 13.0,
+        "shap_value": 0.032992,
+        "impact": "supports",
+        "target": "Away Win",
+        "text": "アウェイ側の休養日数がAway Winのモデル出力を押し上げた"
+      },
+      {
         "feature": "recent_gf_diff",
         "label": "平均得点差",
         "value": 0.8,
-        "shap_value": -0.029122,
+        "shap_value": -0.029927,
         "impact": "opposes",
         "target": "Away Win",
         "text": "平均得点差がAway Winのモデル出力を押し下げた"
-      },
-      {
-        "feature": "recent_points_diff",
-        "label": "直近勝点差",
-        "value": 0.0,
-        "shap_value": 0.025188,
-        "impact": "supports",
-        "target": "Away Win",
-        "text": "直近勝点差がAway Winのモデル出力を押し上げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -1908,7 +1908,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "558478",
@@ -1931,9 +1931,9 @@
       "league_id": "seriea",
       "color": "#334155"
     },
-    "home_win_probability": 13.3,
-    "draw_probability": 30.6,
-    "away_win_probability": 56.1,
+    "home_win_probability": 12.8,
+    "draw_probability": 26.5,
+    "away_win_probability": 60.7,
     "predicted_result": "Away Win",
     "confidence": "High",
     "data_quality": "full_history",
@@ -2007,7 +2007,7 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": -159.2076,
-        "shap_value": 0.750448,
+        "shap_value": 0.74477,
         "impact": "supports",
         "target": "Away Win",
         "text": "Eloレーティング差（ホーム補正込み）がAway Winのモデル出力を押し上げた"
@@ -2016,7 +2016,7 @@
         "feature": "away_recent_gf",
         "label": "アウェイ側の平均得点",
         "value": 3.0,
-        "shap_value": 0.149232,
+        "shap_value": 0.157631,
         "impact": "supports",
         "target": "Away Win",
         "text": "アウェイ側の平均得点がAway Winのモデル出力を押し上げた"
@@ -2025,28 +2025,28 @@
         "feature": "recent_gf_diff",
         "label": "平均得点差",
         "value": -2.2,
-        "shap_value": 0.089266,
+        "shap_value": 0.137846,
         "impact": "supports",
         "target": "Away Win",
         "text": "平均得点差がAway Winのモデル出力を押し上げた"
       },
       {
-        "feature": "recent_points_diff",
-        "label": "直近勝点差",
-        "value": -2.0,
-        "shap_value": 0.061917,
-        "impact": "supports",
-        "target": "Away Win",
-        "text": "直近勝点差がAway Winのモデル出力を押し上げた"
-      },
-      {
         "feature": "away_recent_points",
         "label": "アウェイ側の直近勝点",
         "value": 2.6,
-        "shap_value": 0.050962,
+        "shap_value": 0.052671,
         "impact": "supports",
         "target": "Away Win",
         "text": "アウェイ側の直近勝点がAway Winのモデル出力を押し上げた"
+      },
+      {
+        "feature": "home_days_rest",
+        "label": "ホーム側の休養日数",
+        "value": 13.0,
+        "shap_value": 0.040706,
+        "impact": "supports",
+        "target": "Away Win",
+        "text": "ホーム側の休養日数がAway Winのモデル出力を押し上げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -2055,7 +2055,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "564800",
@@ -2078,9 +2078,9 @@
       "league_id": "laliga",
       "color": "#334155"
     },
-    "home_win_probability": 28.5,
-    "draw_probability": 45.0,
-    "away_win_probability": 26.5,
+    "home_win_probability": 29.7,
+    "draw_probability": 41.2,
+    "away_win_probability": 29.2,
     "predicted_result": "Draw",
     "confidence": "Medium",
     "data_quality": "full_history",
@@ -2151,49 +2151,49 @@
     "odds": null,
     "explanations": [
       {
-        "feature": "home_recent_points",
-        "label": "ホーム側の直近勝点",
-        "value": 0.4,
-        "shap_value": 0.126159,
-        "impact": "supports",
-        "target": "Draw",
-        "text": "ホーム側の直近勝点がDrawのモデル出力を押し上げた"
-      },
-      {
         "feature": "recent_ga_diff",
         "label": "平均失点差",
         "value": 1.0,
-        "shap_value": 0.079374,
+        "shap_value": 0.072753,
         "impact": "supports",
         "target": "Draw",
         "text": "平均失点差がDrawのモデル出力を押し上げた"
       },
       {
-        "feature": "elo_diff",
-        "label": "Eloレーティング差（ホーム補正込み）",
-        "value": 6.6465,
-        "shap_value": 0.059342,
+        "feature": "home_recent_points",
+        "label": "ホーム側の直近勝点",
+        "value": 0.4,
+        "shap_value": 0.06604,
         "impact": "supports",
         "target": "Draw",
-        "text": "Eloレーティング差（ホーム補正込み）がDrawのモデル出力を押し上げた"
+        "text": "ホーム側の直近勝点がDrawのモデル出力を押し上げた"
       },
       {
-        "feature": "home_days_rest",
-        "label": "ホーム側の休養日数",
-        "value": 12.0,
-        "shap_value": 0.055744,
+        "feature": "home_recent_gf",
+        "label": "ホーム側の平均得点",
+        "value": 1.2,
+        "shap_value": 0.056832,
         "impact": "supports",
         "target": "Draw",
-        "text": "ホーム側の休養日数がDrawのモデル出力を押し上げた"
+        "text": "ホーム側の平均得点がDrawのモデル出力を押し上げた"
       },
       {
         "feature": "league_F1",
         "label": "リーグ（リーグ・アン）",
         "value": 0.0,
-        "shap_value": 0.047361,
+        "shap_value": 0.04588,
         "impact": "supports",
         "target": "Draw",
         "text": "リーグ（リーグ・アン）がDrawのモデル出力を押し上げた"
+      },
+      {
+        "feature": "away_days_rest",
+        "label": "アウェイ側の休養日数",
+        "value": 14.0,
+        "shap_value": 0.035543,
+        "impact": "supports",
+        "target": "Draw",
+        "text": "アウェイ側の休養日数がDrawのモデル出力を押し上げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -2202,7 +2202,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "559587",
@@ -2225,9 +2225,9 @@
       "league_id": "ligue1",
       "color": "#334155"
     },
-    "home_win_probability": 25.1,
-    "draw_probability": 26.2,
-    "away_win_probability": 48.6,
+    "home_win_probability": 26.1,
+    "draw_probability": 23.3,
+    "away_win_probability": 50.5,
     "predicted_result": "Away Win",
     "confidence": "High",
     "data_quality": "full_history",
@@ -2301,7 +2301,7 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": -51.4256,
-        "shap_value": 0.548123,
+        "shap_value": 0.482149,
         "impact": "supports",
         "target": "Away Win",
         "text": "Eloレーティング差（ホーム補正込み）がAway Winのモデル出力を押し上げた"
@@ -2310,7 +2310,7 @@
         "feature": "recent_ga_diff",
         "label": "平均失点差",
         "value": 0.0,
-        "shap_value": 0.146654,
+        "shap_value": 0.168373,
         "impact": "supports",
         "target": "Away Win",
         "text": "平均失点差がAway Winのモデル出力を押し上げた"
@@ -2319,25 +2319,25 @@
         "feature": "home_days_rest",
         "label": "ホーム側の休養日数",
         "value": 20.0,
-        "shap_value": -0.102651,
+        "shap_value": -0.051659,
         "impact": "opposes",
         "target": "Away Win",
         "text": "ホーム側の休養日数がAway Winのモデル出力を押し下げた"
       },
       {
-        "feature": "away_recent_points",
-        "label": "アウェイ側の直近勝点",
-        "value": 2.4,
-        "shap_value": 0.058876,
+        "feature": "home_recent_ga",
+        "label": "ホーム側の平均失点",
+        "value": 1.0,
+        "shap_value": 0.044905,
         "impact": "supports",
         "target": "Away Win",
-        "text": "アウェイ側の直近勝点がAway Winのモデル出力を押し上げた"
+        "text": "ホーム側の平均失点がAway Winのモデル出力を押し上げた"
       },
       {
         "feature": "home_recent_sot",
         "label": "ホーム側の平均枠内シュート数",
         "value": null,
-        "shap_value": 0.047665,
+        "shap_value": 0.039504,
         "impact": "supports",
         "target": "Away Win",
         "text": "ホーム側の平均枠内シュート数がAway Winのモデル出力を押し上げた"
@@ -2349,7 +2349,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "558471",
@@ -2372,9 +2372,9 @@
       "league_id": "seriea",
       "color": "#334155"
     },
-    "home_win_probability": 71.2,
-    "draw_probability": 14.6,
-    "away_win_probability": 14.1,
+    "home_win_probability": 75.0,
+    "draw_probability": 15.1,
+    "away_win_probability": 9.8,
     "predicted_result": "Home Win",
     "confidence": "High",
     "data_quality": "full_history",
@@ -2448,46 +2448,46 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": 257.5674,
-        "shap_value": 1.052834,
+        "shap_value": 1.172033,
         "impact": "supports",
         "target": "Home Win",
         "text": "Eloレーティング差（ホーム補正込み）がHome Winのモデル出力を押し上げた"
       },
       {
-        "feature": "recent_ga_diff",
-        "label": "平均失点差",
-        "value": -2.0,
-        "shap_value": 0.183295,
-        "impact": "supports",
-        "target": "Home Win",
-        "text": "平均失点差がHome Winのモデル出力を押し上げた"
-      },
-      {
         "feature": "recent_gf_diff",
         "label": "平均得点差",
         "value": -0.6,
-        "shap_value": 0.15585,
+        "shap_value": 0.178952,
         "impact": "supports",
         "target": "Home Win",
         "text": "平均得点差がHome Winのモデル出力を押し上げた"
       },
       {
-        "feature": "away_recent_sot",
-        "label": "アウェイ側の平均枠内シュート数",
-        "value": null,
-        "shap_value": 0.103907,
+        "feature": "recent_ga_diff",
+        "label": "平均失点差",
+        "value": -2.0,
+        "shap_value": 0.148303,
         "impact": "supports",
         "target": "Home Win",
-        "text": "アウェイ側の平均枠内シュート数がHome Winのモデル出力を押し上げた"
+        "text": "平均失点差がHome Winのモデル出力を押し上げた"
       },
       {
         "feature": "away_recent_ga",
         "label": "アウェイ側の平均失点",
         "value": 3.4,
-        "shap_value": 0.092339,
+        "shap_value": 0.117809,
         "impact": "supports",
         "target": "Home Win",
         "text": "アウェイ側の平均失点がHome Winのモデル出力を押し上げた"
+      },
+      {
+        "feature": "away_recent_sot",
+        "label": "アウェイ側の平均枠内シュート数",
+        "value": null,
+        "shap_value": 0.088802,
+        "impact": "supports",
+        "target": "Home Win",
+        "text": "アウェイ側の平均枠内シュート数がHome Winのモデル出力を押し上げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -2496,7 +2496,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "564799",
@@ -2519,9 +2519,9 @@
       "league_id": "laliga",
       "color": "#334155"
     },
-    "home_win_probability": 42.7,
-    "draw_probability": 32.7,
-    "away_win_probability": 24.7,
+    "home_win_probability": 43.7,
+    "draw_probability": 33.1,
+    "away_win_probability": 23.3,
     "predicted_result": "Home Win",
     "confidence": "Medium",
     "data_quality": "full_history",
@@ -2595,7 +2595,7 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": 104.7622,
-        "shap_value": 0.248011,
+        "shap_value": 0.18625,
         "impact": "supports",
         "target": "Home Win",
         "text": "Eloレーティング差（ホーム補正込み）がHome Winのモデル出力を押し上げた"
@@ -2604,37 +2604,37 @@
         "feature": "home_recent_ga",
         "label": "ホーム側の平均失点",
         "value": 2.8,
-        "shap_value": 0.116038,
+        "shap_value": 0.126789,
         "impact": "supports",
         "target": "Home Win",
         "text": "ホーム側の平均失点がHome Winのモデル出力を押し上げた"
       },
       {
-        "feature": "recent_points_diff",
-        "label": "直近勝点差",
-        "value": -0.8,
-        "shap_value": 0.103214,
-        "impact": "supports",
-        "target": "Home Win",
-        "text": "直近勝点差がHome Winのモデル出力を押し上げた"
-      },
-      {
         "feature": "home_days_rest",
         "label": "ホーム側の休養日数",
         "value": 13.0,
-        "shap_value": -0.097884,
+        "shap_value": -0.102321,
         "impact": "opposes",
         "target": "Home Win",
         "text": "ホーム側の休養日数がHome Winのモデル出力を押し下げた"
       },
       {
-        "feature": "away_recent_ga",
-        "label": "アウェイ側の平均失点",
-        "value": 1.8,
-        "shap_value": 0.031976,
+        "feature": "recent_points_diff",
+        "label": "直近勝点差",
+        "value": -0.8,
+        "shap_value": 0.073324,
         "impact": "supports",
         "target": "Home Win",
-        "text": "アウェイ側の平均失点がHome Winのモデル出力を押し上げた"
+        "text": "直近勝点差がHome Winのモデル出力を押し上げた"
+      },
+      {
+        "feature": "recent_ga_diff",
+        "label": "平均失点差",
+        "value": 1.0,
+        "shap_value": -0.053568,
+        "impact": "opposes",
+        "target": "Home Win",
+        "text": "平均失点差がHome Winのモデル出力を押し下げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -2643,7 +2643,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "558475",
@@ -2666,9 +2666,9 @@
       "league_id": "seriea",
       "color": "#334155"
     },
-    "home_win_probability": 11.5,
-    "draw_probability": 37.0,
-    "away_win_probability": 51.5,
+    "home_win_probability": 11.9,
+    "draw_probability": 35.5,
+    "away_win_probability": 52.6,
     "predicted_result": "Away Win",
     "confidence": "Medium",
     "data_quality": "full_history",
@@ -2742,7 +2742,7 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": -221.1027,
-        "shap_value": 0.915741,
+        "shap_value": 0.870556,
         "impact": "supports",
         "target": "Away Win",
         "text": "Eloレーティング差（ホーム補正込み）がAway Winのモデル出力を押し上げた"
@@ -2751,37 +2751,37 @@
         "feature": "away_recent_points",
         "label": "アウェイ側の直近勝点",
         "value": 2.2,
-        "shap_value": -0.075,
+        "shap_value": -0.079461,
         "impact": "opposes",
         "target": "Away Win",
         "text": "アウェイ側の直近勝点がAway Winのモデル出力を押し下げた"
       },
       {
-        "feature": "home_recent_shots",
-        "label": "ホーム側の平均シュート数",
-        "value": null,
-        "shap_value": -0.067065,
+        "feature": "home_recent_points",
+        "label": "ホーム側の直近勝点",
+        "value": 2.4,
+        "shap_value": -0.065276,
         "impact": "opposes",
         "target": "Away Win",
-        "text": "ホーム側の平均シュート数がAway Winのモデル出力を押し下げた"
+        "text": "ホーム側の直近勝点がAway Winのモデル出力を押し下げた"
       },
       {
         "feature": "away_days_rest",
         "label": "アウェイ側の休養日数",
         "value": 14.0,
-        "shap_value": 0.046985,
+        "shap_value": 0.062436,
         "impact": "supports",
         "target": "Away Win",
         "text": "アウェイ側の休養日数がAway Winのモデル出力を押し上げた"
       },
       {
-        "feature": "home_days_rest",
-        "label": "ホーム側の休養日数",
-        "value": 13.0,
-        "shap_value": 0.040676,
+        "feature": "away_recent_shots",
+        "label": "アウェイ側の平均シュート数",
+        "value": null,
+        "shap_value": 0.045452,
         "impact": "supports",
         "target": "Away Win",
-        "text": "ホーム側の休養日数がAway Winのモデル出力を押し上げた"
+        "text": "アウェイ側の平均シュート数がAway Winのモデル出力を押し上げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -2790,7 +2790,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "564805",
@@ -2813,9 +2813,9 @@
       "league_id": "laliga",
       "color": "#334155"
     },
-    "home_win_probability": 10.9,
-    "draw_probability": 20.8,
-    "away_win_probability": 68.3,
+    "home_win_probability": 10.3,
+    "draw_probability": 23.1,
+    "away_win_probability": 66.6,
     "predicted_result": "Away Win",
     "confidence": "High",
     "data_quality": "full_history",
@@ -2889,7 +2889,7 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": -319.305,
-        "shap_value": 1.042052,
+        "shap_value": 0.923634,
         "impact": "supports",
         "target": "Away Win",
         "text": "Eloレーティング差（ホーム補正込み）がAway Winのモデル出力を押し上げた"
@@ -2898,16 +2898,25 @@
         "feature": "recent_gf_diff",
         "label": "平均得点差",
         "value": -2.8,
-        "shap_value": 0.709802,
+        "shap_value": 0.667563,
         "impact": "supports",
         "target": "Away Win",
         "text": "平均得点差がAway Winのモデル出力を押し上げた"
       },
       {
+        "feature": "home_recent_points",
+        "label": "ホーム側の直近勝点",
+        "value": 1.8,
+        "shap_value": -0.122605,
+        "impact": "opposes",
+        "target": "Away Win",
+        "text": "ホーム側の直近勝点がAway Winのモデル出力を押し下げた"
+      },
+      {
         "feature": "recent_points_diff",
         "label": "直近勝点差",
         "value": -1.2,
-        "shap_value": 0.101861,
+        "shap_value": 0.117758,
         "impact": "supports",
         "target": "Away Win",
         "text": "直近勝点差がAway Winのモデル出力を押し上げた"
@@ -2916,19 +2925,10 @@
         "feature": "away_days_rest",
         "label": "アウェイ側の休養日数",
         "value": 14.0,
-        "shap_value": 0.064649,
+        "shap_value": 0.090834,
         "impact": "supports",
         "target": "Away Win",
         "text": "アウェイ側の休養日数がAway Winのモデル出力を押し上げた"
-      },
-      {
-        "feature": "away_recent_gf",
-        "label": "アウェイ側の平均得点",
-        "value": 4.0,
-        "shap_value": 0.064196,
-        "impact": "supports",
-        "target": "Away Win",
-        "text": "アウェイ側の平均得点がAway Winのモデル出力を押し上げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -2937,7 +2937,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "559588",
@@ -2960,9 +2960,9 @@
       "league_id": "ligue1",
       "color": "#334155"
     },
-    "home_win_probability": 31.6,
-    "draw_probability": 21.0,
-    "away_win_probability": 47.4,
+    "home_win_probability": 32.9,
+    "draw_probability": 20.6,
+    "away_win_probability": 46.5,
     "predicted_result": "Away Win",
     "confidence": "Medium",
     "data_quality": "full_history",
@@ -3036,7 +3036,7 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": -64.8625,
-        "shap_value": 0.692835,
+        "shap_value": 0.693412,
         "impact": "supports",
         "target": "Away Win",
         "text": "Eloレーティング差（ホーム補正込み）がAway Winのモデル出力を押し上げた"
@@ -3045,37 +3045,37 @@
         "feature": "home_days_rest",
         "label": "ホーム側の休養日数",
         "value": 21.0,
-        "shap_value": -0.122651,
+        "shap_value": -0.075407,
         "impact": "opposes",
         "target": "Away Win",
         "text": "ホーム側の休養日数がAway Winのモデル出力を押し下げた"
       },
       {
-        "feature": "away_recent_shots",
-        "label": "アウェイ側の平均シュート数",
-        "value": null,
-        "shap_value": -0.064877,
-        "impact": "opposes",
-        "target": "Away Win",
-        "text": "アウェイ側の平均シュート数がAway Winのモデル出力を押し下げた"
-      },
-      {
-        "feature": "home_recent_shots",
-        "label": "ホーム側の平均シュート数",
-        "value": null,
-        "shap_value": -0.06055,
-        "impact": "opposes",
-        "target": "Away Win",
-        "text": "ホーム側の平均シュート数がAway Winのモデル出力を押し下げた"
-      },
-      {
         "feature": "away_recent_ga",
         "label": "アウェイ側の平均失点",
         "value": 2.2,
-        "shap_value": 0.058822,
+        "shap_value": 0.062112,
         "impact": "supports",
         "target": "Away Win",
         "text": "アウェイ側の平均失点がAway Winのモデル出力を押し上げた"
+      },
+      {
+        "feature": "away_recent_gf",
+        "label": "アウェイ側の平均得点",
+        "value": 2.4,
+        "shap_value": -0.043055,
+        "impact": "opposes",
+        "target": "Away Win",
+        "text": "アウェイ側の平均得点がAway Winのモデル出力を押し下げた"
+      },
+      {
+        "feature": "recent_points_diff",
+        "label": "直近勝点差",
+        "value": -0.2,
+        "shap_value": 0.031064,
+        "impact": "supports",
+        "target": "Away Win",
+        "text": "直近勝点差がAway Winのモデル出力を押し上げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -3084,7 +3084,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "559589",
@@ -3107,11 +3107,11 @@
       "league_id": "ligue1",
       "color": "#334155"
     },
-    "home_win_probability": 47.2,
-    "draw_probability": 31.7,
-    "away_win_probability": 21.1,
+    "home_win_probability": 50.7,
+    "draw_probability": 27.3,
+    "away_win_probability": 22.1,
     "predicted_result": "Home Win",
-    "confidence": "Medium",
+    "confidence": "High",
     "data_quality": "full_history",
     "home_fatigue": {
       "index": 0,
@@ -3183,46 +3183,46 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": 210.062,
-        "shap_value": 0.481308,
+        "shap_value": 0.443875,
         "impact": "supports",
         "target": "Home Win",
         "text": "Eloレーティング差（ホーム補正込み）がHome Winのモデル出力を押し上げた"
       },
       {
-        "feature": "away_days_rest",
-        "label": "アウェイ側の休養日数",
-        "value": 21.0,
-        "shap_value": -0.131994,
-        "impact": "opposes",
-        "target": "Home Win",
-        "text": "アウェイ側の休養日数がHome Winのモデル出力を押し下げた"
-      },
-      {
         "feature": "home_recent_sot",
         "label": "ホーム側の平均枠内シュート数",
         "value": null,
-        "shap_value": -0.081197,
+        "shap_value": -0.110741,
         "impact": "opposes",
         "target": "Home Win",
         "text": "ホーム側の平均枠内シュート数がHome Winのモデル出力を押し下げた"
       },
       {
-        "feature": "recent_ga_diff",
-        "label": "平均失点差",
-        "value": -1.2,
-        "shap_value": -0.071332,
+        "feature": "away_days_rest",
+        "label": "アウェイ側の休養日数",
+        "value": 21.0,
+        "shap_value": -0.092687,
         "impact": "opposes",
         "target": "Home Win",
-        "text": "平均失点差がHome Winのモデル出力を押し下げた"
+        "text": "アウェイ側の休養日数がHome Winのモデル出力を押し下げた"
       },
       {
-        "feature": "away_recent_gf",
-        "label": "アウェイ側の平均得点",
-        "value": 0.8,
-        "shap_value": -0.039271,
-        "impact": "opposes",
+        "feature": "away_recent_ga",
+        "label": "アウェイ側の平均失点",
+        "value": 2.6,
+        "shap_value": 0.071784,
+        "impact": "supports",
         "target": "Home Win",
-        "text": "アウェイ側の平均得点がHome Winのモデル出力を押し下げた"
+        "text": "アウェイ側の平均失点がHome Winのモデル出力を押し上げた"
+      },
+      {
+        "feature": "home_days_rest",
+        "label": "ホーム側の休養日数",
+        "value": 22.0,
+        "shap_value": 0.06885,
+        "impact": "supports",
+        "target": "Home Win",
+        "text": "ホーム側の休養日数がHome Winのモデル出力を押し上げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -3231,7 +3231,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "559590",
@@ -3254,9 +3254,9 @@
       "league_id": "ligue1",
       "color": "#334155"
     },
-    "home_win_probability": 50.3,
-    "draw_probability": 26.9,
-    "away_win_probability": 22.9,
+    "home_win_probability": 50.5,
+    "draw_probability": 27.2,
+    "away_win_probability": 22.3,
     "predicted_result": "Home Win",
     "confidence": "High",
     "data_quality": "full_history",
@@ -3330,46 +3330,46 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": 148.969,
-        "shap_value": 0.597087,
+        "shap_value": 0.524635,
         "impact": "supports",
         "target": "Home Win",
         "text": "Eloレーティング差（ホーム補正込み）がHome Winのモデル出力を押し上げた"
       },
       {
-        "feature": "home_days_rest",
-        "label": "ホーム側の休養日数",
-        "value": 20.0,
-        "shap_value": -0.134971,
-        "impact": "opposes",
-        "target": "Home Win",
-        "text": "ホーム側の休養日数がHome Winのモデル出力を押し下げた"
-      },
-      {
-        "feature": "home_recent_sot",
-        "label": "ホーム側の平均枠内シュート数",
-        "value": null,
-        "shap_value": -0.093077,
-        "impact": "opposes",
-        "target": "Home Win",
-        "text": "ホーム側の平均枠内シュート数がHome Winのモデル出力を押し下げた"
-      },
-      {
         "feature": "home_recent_shots",
         "label": "ホーム側の平均シュート数",
         "value": null,
-        "shap_value": 0.066824,
+        "shap_value": 0.064073,
         "impact": "supports",
         "target": "Home Win",
         "text": "ホーム側の平均シュート数がHome Winのモデル出力を押し上げた"
       },
       {
-        "feature": "recent_points_diff",
-        "label": "直近勝点差",
-        "value": 0.4,
-        "shap_value": -0.063239,
+        "feature": "home_recent_sot",
+        "label": "ホーム側の平均枠内シュート数",
+        "value": null,
+        "shap_value": -0.063447,
         "impact": "opposes",
         "target": "Home Win",
-        "text": "直近勝点差がHome Winのモデル出力を押し下げた"
+        "text": "ホーム側の平均枠内シュート数がHome Winのモデル出力を押し下げた"
+      },
+      {
+        "feature": "home_recent_gf",
+        "label": "ホーム側の平均得点",
+        "value": 1.8,
+        "shap_value": 0.054977,
+        "impact": "supports",
+        "target": "Home Win",
+        "text": "ホーム側の平均得点がHome Winのモデル出力を押し上げた"
+      },
+      {
+        "feature": "home_days_rest",
+        "label": "ホーム側の休養日数",
+        "value": 20.0,
+        "shap_value": -0.053153,
+        "impact": "opposes",
+        "target": "Home Win",
+        "text": "ホーム側の休養日数がHome Winのモデル出力を押し下げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -3378,7 +3378,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "559592",
@@ -3401,9 +3401,9 @@
       "league_id": "ligue1",
       "color": "#334155"
     },
-    "home_win_probability": 40.4,
-    "draw_probability": 34.0,
-    "away_win_probability": 25.6,
+    "home_win_probability": 38.9,
+    "draw_probability": 32.8,
+    "away_win_probability": 28.3,
     "predicted_result": "Home Win",
     "confidence": "Low",
     "data_quality": "full_history",
@@ -3477,7 +3477,7 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": 136.6836,
-        "shap_value": 0.221294,
+        "shap_value": 0.223719,
         "impact": "supports",
         "target": "Home Win",
         "text": "Eloレーティング差（ホーム補正込み）がHome Winのモデル出力を押し上げた"
@@ -3486,37 +3486,37 @@
         "feature": "home_days_rest",
         "label": "ホーム側の休養日数",
         "value": 20.0,
-        "shap_value": -0.173632,
+        "shap_value": -0.121651,
         "impact": "opposes",
         "target": "Home Win",
         "text": "ホーム側の休養日数がHome Winのモデル出力を押し下げた"
       },
       {
-        "feature": "recent_points_diff",
-        "label": "直近勝点差",
-        "value": 1.4,
-        "shap_value": 0.068698,
-        "impact": "supports",
-        "target": "Home Win",
-        "text": "直近勝点差がHome Winのモデル出力を押し上げた"
-      },
-      {
         "feature": "home_recent_sot",
         "label": "ホーム側の平均枠内シュート数",
         "value": null,
-        "shap_value": -0.057154,
+        "shap_value": -0.073756,
         "impact": "opposes",
         "target": "Home Win",
         "text": "ホーム側の平均枠内シュート数がHome Winのモデル出力を押し下げた"
       },
       {
-        "feature": "recent_ga_diff",
-        "label": "平均失点差",
-        "value": -0.6,
-        "shap_value": 0.032448,
+        "feature": "recent_points_diff",
+        "label": "直近勝点差",
+        "value": 1.4,
+        "shap_value": 0.049058,
         "impact": "supports",
         "target": "Home Win",
-        "text": "平均失点差がHome Winのモデル出力を押し上げた"
+        "text": "直近勝点差がHome Winのモデル出力を押し上げた"
+      },
+      {
+        "feature": "away_days_rest",
+        "label": "アウェイ側の休養日数",
+        "value": 22.0,
+        "shap_value": 0.043704,
+        "impact": "supports",
+        "target": "Home Win",
+        "text": "アウェイ側の休養日数がHome Winのモデル出力を押し上げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -3525,7 +3525,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "558476",
@@ -3548,10 +3548,10 @@
       "league_id": "seriea",
       "color": "#334155"
     },
-    "home_win_probability": 42.8,
-    "draw_probability": 46.0,
-    "away_win_probability": 11.2,
-    "predicted_result": "Draw",
+    "home_win_probability": 45.4,
+    "draw_probability": 40.9,
+    "away_win_probability": 13.7,
+    "predicted_result": "Home Win",
     "confidence": "Low",
     "data_quality": "full_history",
     "home_fatigue": {
@@ -3621,49 +3621,49 @@
     "odds": null,
     "explanations": [
       {
-        "feature": "recent_gf_diff",
-        "label": "平均得点差",
-        "value": 2.8,
-        "shap_value": 0.554687,
-        "impact": "supports",
-        "target": "Draw",
-        "text": "平均得点差がDrawのモデル出力を押し上げた"
-      },
-      {
-        "feature": "recent_ga_diff",
-        "label": "平均失点差",
-        "value": 1.4,
-        "shap_value": 0.410059,
-        "impact": "supports",
-        "target": "Draw",
-        "text": "平均失点差がDrawのモデル出力を押し上げた"
-      },
-      {
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": 421.2971,
-        "shap_value": -0.339786,
-        "impact": "opposes",
-        "target": "Draw",
-        "text": "Eloレーティング差（ホーム補正込み）がDrawのモデル出力を押し下げた"
-      },
-      {
-        "feature": "home_days_rest",
-        "label": "ホーム側の休養日数",
-        "value": 15.0,
-        "shap_value": -0.104734,
-        "impact": "opposes",
-        "target": "Draw",
-        "text": "ホーム側の休養日数がDrawのモデル出力を押し下げた"
-      },
-      {
-        "feature": "home_recent_ga",
-        "label": "ホーム側の平均失点",
-        "value": 2.4,
-        "shap_value": 0.059349,
+        "shap_value": 1.067611,
         "impact": "supports",
-        "target": "Draw",
-        "text": "ホーム側の平均失点がDrawのモデル出力を押し上げた"
+        "target": "Home Win",
+        "text": "Eloレーティング差（ホーム補正込み）がHome Winのモデル出力を押し上げた"
+      },
+      {
+        "feature": "home_recent_gf",
+        "label": "ホーム側の平均得点",
+        "value": 4.0,
+        "shap_value": -0.226378,
+        "impact": "opposes",
+        "target": "Home Win",
+        "text": "ホーム側の平均得点がHome Winのモデル出力を押し下げた"
+      },
+      {
+        "feature": "recent_gf_diff",
+        "label": "平均得点差",
+        "value": 2.8,
+        "shap_value": -0.137811,
+        "impact": "opposes",
+        "target": "Home Win",
+        "text": "平均得点差がHome Winのモデル出力を押し下げた"
+      },
+      {
+        "feature": "away_recent_sot",
+        "label": "アウェイ側の平均枠内シュート数",
+        "value": null,
+        "shap_value": 0.061795,
+        "impact": "supports",
+        "target": "Home Win",
+        "text": "アウェイ側の平均枠内シュート数がHome Winのモデル出力を押し上げた"
+      },
+      {
+        "feature": "rest_days_diff",
+        "label": "休養日数差",
+        "value": 1.0,
+        "shap_value": -0.058573,
+        "impact": "opposes",
+        "target": "Home Win",
+        "text": "休養日数差がHome Winのモデル出力を押し下げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -3672,7 +3672,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "564806",
@@ -3695,9 +3695,9 @@
       "league_id": "laliga",
       "color": "#334155"
     },
-    "home_win_probability": 47.0,
-    "draw_probability": 24.5,
-    "away_win_probability": 28.5,
+    "home_win_probability": 45.9,
+    "draw_probability": 23.7,
+    "away_win_probability": 30.4,
     "predicted_result": "Home Win",
     "confidence": "Medium",
     "data_quality": "full_history",
@@ -3771,7 +3771,7 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": 174.3379,
-        "shap_value": 0.299321,
+        "shap_value": 0.292033,
         "impact": "supports",
         "target": "Home Win",
         "text": "Eloレーティング差（ホーム補正込み）がHome Winのモデル出力を押し上げた"
@@ -3780,7 +3780,7 @@
         "feature": "away_recent_gf",
         "label": "アウェイ側の平均得点",
         "value": 3.0,
-        "shap_value": 0.260074,
+        "shap_value": 0.165797,
         "impact": "supports",
         "target": "Home Win",
         "text": "アウェイ側の平均得点がHome Winのモデル出力を押し上げた"
@@ -3789,28 +3789,28 @@
         "feature": "league_SP1",
         "label": "リーグ（ラ・リーガ）",
         "value": 1.0,
-        "shap_value": 0.145848,
+        "shap_value": 0.138279,
         "impact": "supports",
         "target": "Home Win",
         "text": "リーグ（ラ・リーガ）がHome Winのモデル出力を押し上げた"
       },
       {
-        "feature": "recent_points_diff",
-        "label": "直近勝点差",
-        "value": 0.2,
-        "shap_value": -0.117942,
-        "impact": "opposes",
-        "target": "Home Win",
-        "text": "直近勝点差がHome Winのモデル出力を押し下げた"
-      },
-      {
         "feature": "home_recent_sot",
         "label": "ホーム側の平均枠内シュート数",
         "value": null,
-        "shap_value": -0.085703,
+        "shap_value": -0.086534,
         "impact": "opposes",
         "target": "Home Win",
         "text": "ホーム側の平均枠内シュート数がHome Winのモデル出力を押し下げた"
+      },
+      {
+        "feature": "recent_points_diff",
+        "label": "直近勝点差",
+        "value": 0.2,
+        "shap_value": -0.081692,
+        "impact": "opposes",
+        "target": "Home Win",
+        "text": "直近勝点差がHome Winのモデル出力を押し下げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -3819,7 +3819,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "558469",
@@ -3842,11 +3842,11 @@
       "league_id": "seriea",
       "color": "#334155"
     },
-    "home_win_probability": 23.4,
-    "draw_probability": 28.5,
-    "away_win_probability": 48.1,
+    "home_win_probability": 25.3,
+    "draw_probability": 25.3,
+    "away_win_probability": 49.3,
     "predicted_result": "Away Win",
-    "confidence": "Medium",
+    "confidence": "High",
     "data_quality": "full_history",
     "home_fatigue": {
       "index": 5,
@@ -3918,7 +3918,7 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": -87.6523,
-        "shap_value": 0.647695,
+        "shap_value": 0.687643,
         "impact": "supports",
         "target": "Away Win",
         "text": "Eloレーティング差（ホーム補正込み）がAway Winのモデル出力を押し上げた"
@@ -3927,37 +3927,37 @@
         "feature": "recent_ga_diff",
         "label": "平均失点差",
         "value": -0.2,
-        "shap_value": 0.090377,
+        "shap_value": 0.085783,
         "impact": "supports",
         "target": "Away Win",
         "text": "平均失点差がAway Winのモデル出力を押し上げた"
       },
       {
-        "feature": "home_days_rest",
-        "label": "ホーム側の休養日数",
-        "value": 13.0,
-        "shap_value": 0.048559,
-        "impact": "supports",
-        "target": "Away Win",
-        "text": "ホーム側の休養日数がAway Winのモデル出力を押し上げた"
-      },
-      {
         "feature": "away_days_rest",
         "label": "アウェイ側の休養日数",
         "value": 13.0,
-        "shap_value": 0.034052,
+        "shap_value": 0.043014,
         "impact": "supports",
         "target": "Away Win",
         "text": "アウェイ側の休養日数がAway Winのモデル出力を押し上げた"
       },
       {
-        "feature": "home_recent_shots",
-        "label": "ホーム側の平均シュート数",
-        "value": null,
-        "shap_value": -0.032577,
+        "feature": "league_I1",
+        "label": "リーグ（セリエA）",
+        "value": 1.0,
+        "shap_value": 0.034733,
+        "impact": "supports",
+        "target": "Away Win",
+        "text": "リーグ（セリエA）がAway Winのモデル出力を押し上げた"
+      },
+      {
+        "feature": "away_recent_gf",
+        "label": "アウェイ側の平均得点",
+        "value": 2.6,
+        "shap_value": -0.030512,
         "impact": "opposes",
         "target": "Away Win",
-        "text": "ホーム側の平均シュート数がAway Winのモデル出力を押し下げた"
+        "text": "アウェイ側の平均得点がAway Winのモデル出力を押し下げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -3966,7 +3966,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "558470",
@@ -3989,9 +3989,9 @@
       "league_id": "seriea",
       "color": "#334155"
     },
-    "home_win_probability": 69.6,
-    "draw_probability": 14.6,
-    "away_win_probability": 15.8,
+    "home_win_probability": 68.1,
+    "draw_probability": 14.9,
+    "away_win_probability": 17.1,
     "predicted_result": "Home Win",
     "confidence": "High",
     "data_quality": "full_history",
@@ -4065,7 +4065,7 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": 344.2148,
-        "shap_value": 1.041822,
+        "shap_value": 1.085127,
         "impact": "supports",
         "target": "Home Win",
         "text": "Eloレーティング差（ホーム補正込み）がHome Winのモデル出力を押し上げた"
@@ -4074,7 +4074,7 @@
         "feature": "away_recent_sot",
         "label": "アウェイ側の平均枠内シュート数",
         "value": null,
-        "shap_value": 0.129293,
+        "shap_value": 0.099704,
         "impact": "supports",
         "target": "Home Win",
         "text": "アウェイ側の平均枠内シュート数がHome Winのモデル出力を押し上げた"
@@ -4083,7 +4083,7 @@
         "feature": "away_days_rest",
         "label": "アウェイ側の休養日数",
         "value": 15.0,
-        "shap_value": 0.07129,
+        "shap_value": 0.094828,
         "impact": "supports",
         "target": "Home Win",
         "text": "アウェイ側の休養日数がHome Winのモデル出力を押し上げた"
@@ -4092,19 +4092,19 @@
         "feature": "recent_ga_diff",
         "label": "平均失点差",
         "value": -1.4,
-        "shap_value": 0.061584,
+        "shap_value": 0.084217,
         "impact": "supports",
         "target": "Home Win",
         "text": "平均失点差がHome Winのモデル出力を押し上げた"
       },
       {
-        "feature": "recent_points_diff",
-        "label": "直近勝点差",
-        "value": 1.4,
-        "shap_value": 0.051069,
-        "impact": "supports",
+        "feature": "home_recent_sot",
+        "label": "ホーム側の平均枠内シュート数",
+        "value": null,
+        "shap_value": -0.047611,
+        "impact": "opposes",
         "target": "Home Win",
-        "text": "直近勝点差がHome Winのモデル出力を押し上げた"
+        "text": "ホーム側の平均枠内シュート数がHome Winのモデル出力を押し下げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -4113,7 +4113,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "559586",
@@ -4136,9 +4136,9 @@
       "league_id": "ligue1",
       "color": "#334155"
     },
-    "home_win_probability": 34.9,
-    "draw_probability": 28.4,
-    "away_win_probability": 36.6,
+    "home_win_probability": 32.3,
+    "draw_probability": 28.8,
+    "away_win_probability": 38.9,
     "predicted_result": "Away Win",
     "confidence": "Low",
     "data_quality": "full_history",
@@ -4212,7 +4212,7 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": -52.7515,
-        "shap_value": 0.530996,
+        "shap_value": 0.502342,
         "impact": "supports",
         "target": "Away Win",
         "text": "Eloレーティング差（ホーム補正込み）がAway Winのモデル出力を押し上げた"
@@ -4221,7 +4221,7 @@
         "feature": "home_days_rest",
         "label": "ホーム側の休養日数",
         "value": 21.0,
-        "shap_value": -0.224333,
+        "shap_value": -0.180313,
         "impact": "opposes",
         "target": "Away Win",
         "text": "ホーム側の休養日数がAway Winのモデル出力を押し下げた"
@@ -4230,7 +4230,7 @@
         "feature": "recent_ga_diff",
         "label": "平均失点差",
         "value": -0.4,
-        "shap_value": -0.152185,
+        "shap_value": -0.151504,
         "impact": "opposes",
         "target": "Away Win",
         "text": "平均失点差がAway Winのモデル出力を押し下げた"
@@ -4239,19 +4239,19 @@
         "feature": "away_recent_shots",
         "label": "アウェイ側の平均シュート数",
         "value": null,
-        "shap_value": -0.057552,
+        "shap_value": -0.033988,
         "impact": "opposes",
         "target": "Away Win",
         "text": "アウェイ側の平均シュート数がAway Winのモデル出力を押し下げた"
       },
       {
-        "feature": "home_recent_sot",
-        "label": "ホーム側の平均枠内シュート数",
-        "value": null,
-        "shap_value": 0.040035,
-        "impact": "supports",
+        "feature": "away_recent_points",
+        "label": "アウェイ側の直近勝点",
+        "value": 1.2,
+        "shap_value": -0.027851,
+        "impact": "opposes",
         "target": "Away Win",
-        "text": "ホーム側の平均枠内シュート数がAway Winのモデル出力を押し上げた"
+        "text": "アウェイ側の直近勝点がAway Winのモデル出力を押し下げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -4260,7 +4260,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "564798",
@@ -4284,8 +4284,8 @@
       "color": "#334155"
     },
     "home_win_probability": 60.1,
-    "draw_probability": 17.4,
-    "away_win_probability": 22.6,
+    "draw_probability": 19.0,
+    "away_win_probability": 20.8,
     "predicted_result": "Home Win",
     "confidence": "High",
     "data_quality": "full_history",
@@ -4359,46 +4359,46 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": 407.452,
-        "shap_value": 1.116987,
+        "shap_value": 1.138837,
         "impact": "supports",
         "target": "Home Win",
         "text": "Eloレーティング差（ホーム補正込み）がHome Winのモデル出力を押し上げた"
       },
       {
-        "feature": "league_SP1",
-        "label": "リーグ（ラ・リーガ）",
-        "value": 1.0,
-        "shap_value": 0.110172,
-        "impact": "supports",
-        "target": "Home Win",
-        "text": "リーグ（ラ・リーガ）がHome Winのモデル出力を押し上げた"
-      },
-      {
         "feature": "recent_gf_diff",
         "label": "平均得点差",
         "value": 2.6,
-        "shap_value": -0.106386,
+        "shap_value": -0.105509,
         "impact": "opposes",
         "target": "Home Win",
         "text": "平均得点差がHome Winのモデル出力を押し下げた"
       },
       {
+        "feature": "league_SP1",
+        "label": "リーグ（ラ・リーガ）",
+        "value": 1.0,
+        "shap_value": 0.102379,
+        "impact": "supports",
+        "target": "Home Win",
+        "text": "リーグ（ラ・リーガ）がHome Winのモデル出力を押し上げた"
+      },
+      {
         "feature": "away_days_rest",
         "label": "アウェイ側の休養日数",
         "value": 13.0,
-        "shap_value": 0.092275,
+        "shap_value": 0.082847,
         "impact": "supports",
         "target": "Home Win",
         "text": "アウェイ側の休養日数がHome Winのモデル出力を押し上げた"
       },
       {
-        "feature": "recent_ga_diff",
-        "label": "平均失点差",
-        "value": -1.0,
-        "shap_value": 0.092091,
+        "feature": "away_recent_sot",
+        "label": "アウェイ側の平均枠内シュート数",
+        "value": null,
+        "shap_value": 0.060051,
         "impact": "supports",
         "target": "Home Win",
-        "text": "平均失点差がHome Winのモデル出力を押し上げた"
+        "text": "アウェイ側の平均枠内シュート数がHome Winのモデル出力を押し上げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -4407,7 +4407,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "559591",
@@ -4430,11 +4430,11 @@
       "league_id": "ligue1",
       "color": "#334155"
     },
-    "home_win_probability": 52.1,
-    "draw_probability": 30.1,
-    "away_win_probability": 17.9,
+    "home_win_probability": 48.5,
+    "draw_probability": 29.0,
+    "away_win_probability": 22.5,
     "predicted_result": "Home Win",
-    "confidence": "High",
+    "confidence": "Medium",
     "data_quality": "full_history",
     "home_fatigue": {
       "index": 0,
@@ -4506,34 +4506,16 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": 239.6942,
-        "shap_value": 0.677426,
+        "shap_value": 0.628665,
         "impact": "supports",
         "target": "Home Win",
         "text": "Eloレーティング差（ホーム補正込み）がHome Winのモデル出力を押し上げた"
       },
       {
-        "feature": "away_days_rest",
-        "label": "アウェイ側の休養日数",
-        "value": 21.0,
-        "shap_value": -0.14469,
-        "impact": "opposes",
-        "target": "Home Win",
-        "text": "アウェイ側の休養日数がHome Winのモデル出力を押し下げた"
-      },
-      {
-        "feature": "home_days_rest",
-        "label": "ホーム側の休養日数",
-        "value": 22.0,
-        "shap_value": 0.108944,
-        "impact": "supports",
-        "target": "Home Win",
-        "text": "ホーム側の休養日数がHome Winのモデル出力を押し上げた"
-      },
-      {
         "feature": "recent_ga_diff",
         "label": "平均失点差",
         "value": -1.0,
-        "shap_value": -0.105517,
+        "shap_value": -0.137387,
         "impact": "opposes",
         "target": "Home Win",
         "text": "平均失点差がHome Winのモデル出力を押し下げた"
@@ -4542,10 +4524,28 @@
         "feature": "recent_points_diff",
         "label": "直近勝点差",
         "value": 0.2,
-        "shap_value": -0.094923,
+        "shap_value": -0.121187,
         "impact": "opposes",
         "target": "Home Win",
         "text": "直近勝点差がHome Winのモデル出力を押し下げた"
+      },
+      {
+        "feature": "away_days_rest",
+        "label": "アウェイ側の休養日数",
+        "value": 21.0,
+        "shap_value": -0.068176,
+        "impact": "opposes",
+        "target": "Home Win",
+        "text": "アウェイ側の休養日数がHome Winのモデル出力を押し下げた"
+      },
+      {
+        "feature": "home_days_rest",
+        "label": "ホーム側の休養日数",
+        "value": 22.0,
+        "shap_value": 0.067518,
+        "impact": "supports",
+        "target": "Home Win",
+        "text": "ホーム側の休養日数がHome Winのモデル出力を押し上げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -4554,7 +4554,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "559593",
@@ -4577,9 +4577,9 @@
       "league_id": "ligue1",
       "color": "#334155"
     },
-    "home_win_probability": 57.1,
-    "draw_probability": 27.0,
-    "away_win_probability": 15.8,
+    "home_win_probability": 54.6,
+    "draw_probability": 27.3,
+    "away_win_probability": 18.0,
     "predicted_result": "Home Win",
     "confidence": "High",
     "data_quality": "full_history",
@@ -4653,46 +4653,46 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": 147.1872,
-        "shap_value": 0.596125,
+        "shap_value": 0.620955,
         "impact": "supports",
         "target": "Home Win",
         "text": "Eloレーティング差（ホーム補正込み）がHome Winのモデル出力を押し上げた"
       },
       {
-        "feature": "home_recent_gf",
-        "label": "ホーム側の平均得点",
-        "value": 0.8,
-        "shap_value": 0.087626,
-        "impact": "supports",
-        "target": "Home Win",
-        "text": "ホーム側の平均得点がHome Winのモデル出力を押し上げた"
-      },
-      {
         "feature": "home_recent_sot",
         "label": "ホーム側の平均枠内シュート数",
         "value": null,
-        "shap_value": -0.08044,
+        "shap_value": -0.080684,
         "impact": "opposes",
         "target": "Home Win",
         "text": "ホーム側の平均枠内シュート数がHome Winのモデル出力を押し下げた"
       },
       {
-        "feature": "recent_ga_diff",
-        "label": "平均失点差",
-        "value": -0.2,
-        "shap_value": 0.073558,
-        "impact": "supports",
-        "target": "Home Win",
-        "text": "平均失点差がHome Winのモデル出力を押し上げた"
-      },
-      {
         "feature": "home_recent_shots",
         "label": "ホーム側の平均シュート数",
         "value": null,
-        "shap_value": 0.046556,
+        "shap_value": 0.058716,
         "impact": "supports",
         "target": "Home Win",
         "text": "ホーム側の平均シュート数がHome Winのモデル出力を押し上げた"
+      },
+      {
+        "feature": "home_recent_points",
+        "label": "ホーム側の直近勝点",
+        "value": 0.8,
+        "shap_value": 0.058369,
+        "impact": "supports",
+        "target": "Home Win",
+        "text": "ホーム側の直近勝点がHome Winのモデル出力を押し上げた"
+      },
+      {
+        "feature": "home_days_rest",
+        "label": "ホーム側の休養日数",
+        "value": 21.0,
+        "shap_value": 0.051774,
+        "impact": "supports",
+        "target": "Home Win",
+        "text": "ホーム側の休養日数がHome Winのモデル出力を押し上げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -4701,7 +4701,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "558472",
@@ -4724,9 +4724,9 @@
       "league_id": "seriea",
       "color": "#334155"
     },
-    "home_win_probability": 19.0,
-    "draw_probability": 33.1,
-    "away_win_probability": 47.9,
+    "home_win_probability": 18.5,
+    "draw_probability": 30.9,
+    "away_win_probability": 50.6,
     "predicted_result": "Away Win",
     "confidence": "Medium",
     "data_quality": "full_history",
@@ -4800,7 +4800,7 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": -155.3887,
-        "shap_value": 0.543134,
+        "shap_value": 0.562655,
         "impact": "supports",
         "target": "Away Win",
         "text": "Eloレーティング差（ホーム補正込み）がAway Winのモデル出力を押し上げた"
@@ -4809,7 +4809,7 @@
         "feature": "recent_ga_diff",
         "label": "平均失点差",
         "value": 1.8,
-        "shap_value": 0.244089,
+        "shap_value": 0.190061,
         "impact": "supports",
         "target": "Away Win",
         "text": "平均失点差がAway Winのモデル出力を押し上げた"
@@ -4818,28 +4818,28 @@
         "feature": "home_days_rest",
         "label": "ホーム側の休養日数",
         "value": 15.0,
-        "shap_value": 0.100899,
+        "shap_value": 0.092763,
         "impact": "supports",
         "target": "Away Win",
         "text": "ホーム側の休養日数がAway Winのモデル出力を押し上げた"
       },
       {
+        "feature": "recent_points_diff",
+        "label": "直近勝点差",
+        "value": -0.6,
+        "shap_value": 0.051078,
+        "impact": "supports",
+        "target": "Away Win",
+        "text": "直近勝点差がAway Winのモデル出力を押し上げた"
+      },
+      {
         "feature": "home_recent_shots",
         "label": "ホーム側の平均シュート数",
         "value": null,
-        "shap_value": -0.077084,
+        "shap_value": -0.044198,
         "impact": "opposes",
         "target": "Away Win",
         "text": "ホーム側の平均シュート数がAway Winのモデル出力を押し下げた"
-      },
-      {
-        "feature": "away_recent_points",
-        "label": "アウェイ側の直近勝点",
-        "value": 1.2,
-        "shap_value": -0.046027,
-        "impact": "opposes",
-        "target": "Away Win",
-        "text": "アウェイ側の直近勝点がAway Winのモデル出力を押し下げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -4848,7 +4848,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "564801",
@@ -4871,11 +4871,11 @@
       "league_id": "laliga",
       "color": "#334155"
     },
-    "home_win_probability": 29.4,
-    "draw_probability": 42.1,
-    "away_win_probability": 28.5,
+    "home_win_probability": 30.6,
+    "draw_probability": 38.6,
+    "away_win_probability": 30.8,
     "predicted_result": "Draw",
-    "confidence": "Medium",
+    "confidence": "Low",
     "data_quality": "full_history",
     "home_fatigue": {
       "index": 0,
@@ -4944,46 +4944,46 @@
     "odds": null,
     "explanations": [
       {
-        "feature": "elo_diff",
-        "label": "Eloレーティング差（ホーム補正込み）",
-        "value": -18.9283,
-        "shap_value": 0.088645,
-        "impact": "supports",
-        "target": "Draw",
-        "text": "Eloレーティング差（ホーム補正込み）がDrawのモデル出力を押し上げた"
-      },
-      {
         "feature": "league_F1",
         "label": "リーグ（リーグ・アン）",
         "value": 0.0,
-        "shap_value": 0.084625,
+        "shap_value": 0.066078,
         "impact": "supports",
         "target": "Draw",
         "text": "リーグ（リーグ・アン）がDrawのモデル出力を押し上げた"
       },
       {
+        "feature": "elo_diff",
+        "label": "Eloレーティング差（ホーム補正込み）",
+        "value": -18.9283,
+        "shap_value": 0.06329,
+        "impact": "supports",
+        "target": "Draw",
+        "text": "Eloレーティング差（ホーム補正込み）がDrawのモデル出力を押し上げた"
+      },
+      {
         "feature": "recent_ga_diff",
         "label": "平均失点差",
         "value": 0.8,
-        "shap_value": 0.081558,
+        "shap_value": 0.047654,
         "impact": "supports",
         "target": "Draw",
         "text": "平均失点差がDrawのモデル出力を押し上げた"
       },
       {
-        "feature": "rest_days_diff",
-        "label": "休養日数差",
-        "value": 3.0,
-        "shap_value": 0.057363,
-        "impact": "supports",
+        "feature": "away_recent_shots",
+        "label": "アウェイ側の平均シュート数",
+        "value": null,
+        "shap_value": -0.04695,
+        "impact": "opposes",
         "target": "Draw",
-        "text": "休養日数差がDrawのモデル出力を押し上げた"
+        "text": "アウェイ側の平均シュート数がDrawのモデル出力を押し下げた"
       },
       {
         "feature": "away_recent_gf",
         "label": "アウェイ側の平均得点",
         "value": 2.6,
-        "shap_value": -0.045151,
+        "shap_value": -0.042225,
         "impact": "opposes",
         "target": "Draw",
         "text": "アウェイ側の平均得点がDrawのモデル出力を押し下げた"
@@ -4995,7 +4995,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "564802",
@@ -5018,9 +5018,9 @@
       "league_id": "laliga",
       "color": "#334155"
     },
-    "home_win_probability": 27.4,
-    "draw_probability": 32.7,
-    "away_win_probability": 40.0,
+    "home_win_probability": 25.5,
+    "draw_probability": 33.4,
+    "away_win_probability": 41.0,
     "predicted_result": "Away Win",
     "confidence": "Low",
     "data_quality": "full_history",
@@ -5091,28 +5091,28 @@
     "odds": null,
     "explanations": [
       {
-        "feature": "recent_ga_diff",
-        "label": "平均失点差",
-        "value": 2.4,
-        "shap_value": 0.283455,
-        "impact": "supports",
-        "target": "Away Win",
-        "text": "平均失点差がAway Winのモデル出力を押し上げた"
-      },
-      {
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": 2.8358,
-        "shap_value": 0.194593,
+        "shap_value": 0.247433,
         "impact": "supports",
         "target": "Away Win",
         "text": "Eloレーティング差（ホーム補正込み）がAway Winのモデル出力を押し上げた"
       },
       {
+        "feature": "recent_ga_diff",
+        "label": "平均失点差",
+        "value": 2.4,
+        "shap_value": 0.194313,
+        "impact": "supports",
+        "target": "Away Win",
+        "text": "平均失点差がAway Winのモデル出力を押し上げた"
+      },
+      {
         "feature": "league_SP1",
         "label": "リーグ（ラ・リーガ）",
         "value": 1.0,
-        "shap_value": -0.171207,
+        "shap_value": -0.168843,
         "impact": "opposes",
         "target": "Away Win",
         "text": "リーグ（ラ・リーガ）がAway Winのモデル出力を押し下げた"
@@ -5121,19 +5121,19 @@
         "feature": "home_recent_shots",
         "label": "ホーム側の平均シュート数",
         "value": null,
-        "shap_value": -0.099873,
+        "shap_value": -0.078255,
         "impact": "opposes",
         "target": "Away Win",
         "text": "ホーム側の平均シュート数がAway Winのモデル出力を押し下げた"
       },
       {
-        "feature": "home_days_rest",
-        "label": "ホーム側の休養日数",
-        "value": 14.0,
-        "shap_value": 0.063459,
+        "feature": "away_recent_points",
+        "label": "アウェイ側の直近勝点",
+        "value": 0.4,
+        "shap_value": 0.046411,
         "impact": "supports",
         "target": "Away Win",
-        "text": "ホーム側の休養日数がAway Winのモデル出力を押し上げた"
+        "text": "アウェイ側の直近勝点がAway Winのモデル出力を押し上げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -5142,7 +5142,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "558477",
@@ -5165,9 +5165,9 @@
       "league_id": "seriea",
       "color": "#334155"
     },
-    "home_win_probability": 25.2,
-    "draw_probability": 36.7,
-    "away_win_probability": 38.1,
+    "home_win_probability": 26.3,
+    "draw_probability": 33.3,
+    "away_win_probability": 40.4,
     "predicted_result": "Away Win",
     "confidence": "Low",
     "data_quality": "full_history",
@@ -5241,46 +5241,46 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": 3.0964,
-        "shap_value": 0.270062,
+        "shap_value": 0.265406,
         "impact": "supports",
         "target": "Away Win",
         "text": "Eloレーティング差（ホーム補正込み）がAway Winのモデル出力を押し上げた"
       },
       {
-        "feature": "home_recent_shots",
-        "label": "ホーム側の平均シュート数",
-        "value": null,
-        "shap_value": -0.08553,
-        "impact": "opposes",
-        "target": "Away Win",
-        "text": "ホーム側の平均シュート数がAway Winのモデル出力を押し下げた"
-      },
-      {
         "feature": "recent_ga_diff",
         "label": "平均失点差",
         "value": -0.2,
-        "shap_value": 0.081262,
+        "shap_value": 0.098186,
         "impact": "supports",
         "target": "Away Win",
         "text": "平均失点差がAway Winのモデル出力を押し上げた"
       },
       {
-        "feature": "home_days_rest",
-        "label": "ホーム側の休養日数",
-        "value": 14.0,
-        "shap_value": 0.039794,
-        "impact": "supports",
+        "feature": "home_recent_shots",
+        "label": "ホーム側の平均シュート数",
+        "value": null,
+        "shap_value": -0.062117,
+        "impact": "opposes",
         "target": "Away Win",
-        "text": "ホーム側の休養日数がAway Winのモデル出力を押し上げた"
+        "text": "ホーム側の平均シュート数がAway Winのモデル出力を押し下げた"
       },
       {
-        "feature": "home_recent_sot",
-        "label": "ホーム側の平均枠内シュート数",
-        "value": null,
-        "shap_value": 0.03037,
+        "feature": "away_days_rest",
+        "label": "アウェイ側の休養日数",
+        "value": 15.0,
+        "shap_value": 0.058913,
         "impact": "supports",
         "target": "Away Win",
-        "text": "ホーム側の平均枠内シュート数がAway Winのモデル出力を押し上げた"
+        "text": "アウェイ側の休養日数がAway Winのモデル出力を押し上げた"
+      },
+      {
+        "feature": "away_recent_points",
+        "label": "アウェイ側の直近勝点",
+        "value": 1.8,
+        "shap_value": -0.026854,
+        "impact": "opposes",
+        "target": "Away Win",
+        "text": "アウェイ側の直近勝点がAway Winのモデル出力を押し下げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -5289,7 +5289,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "559585",
@@ -5312,9 +5312,9 @@
       "league_id": "ligue1",
       "color": "#334155"
     },
-    "home_win_probability": 27.2,
-    "draw_probability": 25.7,
-    "away_win_probability": 47.1,
+    "home_win_probability": 28.5,
+    "draw_probability": 26.8,
+    "away_win_probability": 44.8,
     "predicted_result": "Away Win",
     "confidence": "Medium",
     "data_quality": "full_history",
@@ -5388,7 +5388,7 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": -129.1754,
-        "shap_value": 0.652813,
+        "shap_value": 0.6256,
         "impact": "supports",
         "target": "Away Win",
         "text": "Eloレーティング差（ホーム補正込み）がAway Winのモデル出力を押し上げた"
@@ -5397,7 +5397,7 @@
         "feature": "home_days_rest",
         "label": "ホーム側の休養日数",
         "value": 22.0,
-        "shap_value": -0.166424,
+        "shap_value": -0.17662,
         "impact": "opposes",
         "target": "Away Win",
         "text": "ホーム側の休養日数がAway Winのモデル出力を押し下げた"
@@ -5406,25 +5406,25 @@
         "feature": "recent_points_diff",
         "label": "直近勝点差",
         "value": -1.6,
-        "shap_value": 0.10313,
+        "shap_value": 0.090889,
         "impact": "supports",
         "target": "Away Win",
         "text": "直近勝点差がAway Winのモデル出力を押し上げた"
       },
       {
-        "feature": "away_recent_points",
-        "label": "アウェイ側の直近勝点",
-        "value": 3.0,
-        "shap_value": 0.080051,
-        "impact": "supports",
+        "feature": "recent_ga_diff",
+        "label": "平均失点差",
+        "value": 1.0,
+        "shap_value": -0.081538,
+        "impact": "opposes",
         "target": "Away Win",
-        "text": "アウェイ側の直近勝点がAway Winのモデル出力を押し上げた"
+        "text": "平均失点差がAway Winのモデル出力を押し下げた"
       },
       {
         "feature": "home_recent_shots",
         "label": "ホーム側の平均シュート数",
         "value": null,
-        "shap_value": -0.066898,
+        "shap_value": -0.060797,
         "impact": "opposes",
         "target": "Away Win",
         "text": "ホーム側の平均シュート数がAway Winのモデル出力を押し下げた"
@@ -5436,7 +5436,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "564804",
@@ -5459,9 +5459,9 @@
       "league_id": "laliga",
       "color": "#334155"
     },
-    "home_win_probability": 38.1,
-    "draw_probability": 39.3,
-    "away_win_probability": 22.6,
+    "home_win_probability": 38.8,
+    "draw_probability": 40.8,
+    "away_win_probability": 20.4,
     "predicted_result": "Draw",
     "confidence": "Low",
     "data_quality": "full_history",
@@ -5535,46 +5535,46 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": 59.0996,
-        "shap_value": 0.086791,
+        "shap_value": 0.110122,
         "impact": "supports",
         "target": "Draw",
         "text": "Eloレーティング差（ホーム補正込み）がDrawのモデル出力を押し上げた"
       },
       {
-        "feature": "league_F1",
-        "label": "リーグ（リーグ・アン）",
-        "value": 0.0,
-        "shap_value": 0.052099,
-        "impact": "supports",
-        "target": "Draw",
-        "text": "リーグ（リーグ・アン）がDrawのモデル出力を押し上げた"
-      },
-      {
         "feature": "home_recent_points",
         "label": "ホーム側の直近勝点",
         "value": 0.2,
-        "shap_value": 0.049423,
+        "shap_value": 0.057042,
         "impact": "supports",
         "target": "Draw",
         "text": "ホーム側の直近勝点がDrawのモデル出力を押し上げた"
       },
       {
-        "feature": "recent_ga_diff",
-        "label": "平均失点差",
-        "value": -0.4,
-        "shap_value": 0.0456,
+        "feature": "league_F1",
+        "label": "リーグ（リーグ・アン）",
+        "value": 0.0,
+        "shap_value": 0.046851,
         "impact": "supports",
         "target": "Draw",
-        "text": "平均失点差がDrawのモデル出力を押し上げた"
+        "text": "リーグ（リーグ・アン）がDrawのモデル出力を押し上げた"
       },
       {
-        "feature": "home_recent_ga",
-        "label": "ホーム側の平均失点",
-        "value": 2.2,
-        "shap_value": 0.043959,
-        "impact": "supports",
+        "feature": "recent_points_diff",
+        "label": "直近勝点差",
+        "value": -0.6,
+        "shap_value": -0.034375,
+        "impact": "opposes",
         "target": "Draw",
-        "text": "ホーム側の平均失点がDrawのモデル出力を押し上げた"
+        "text": "直近勝点差がDrawのモデル出力を押し下げた"
+      },
+      {
+        "feature": "away_recent_shots",
+        "label": "アウェイ側の平均シュート数",
+        "value": null,
+        "shap_value": -0.030117,
+        "impact": "opposes",
+        "target": "Draw",
+        "text": "アウェイ側の平均シュート数がDrawのモデル出力を押し下げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -5583,7 +5583,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "564803",
@@ -5606,11 +5606,11 @@
       "league_id": "laliga",
       "color": "#334155"
     },
-    "home_win_probability": 48.4,
-    "draw_probability": 32.9,
-    "away_win_probability": 18.6,
+    "home_win_probability": 52.6,
+    "draw_probability": 30.8,
+    "away_win_probability": 16.6,
     "predicted_result": "Home Win",
-    "confidence": "Medium",
+    "confidence": "High",
     "data_quality": "full_history",
     "home_fatigue": {
       "index": 5,
@@ -5682,7 +5682,7 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": 156.1686,
-        "shap_value": 0.465152,
+        "shap_value": 0.460943,
         "impact": "supports",
         "target": "Home Win",
         "text": "Eloレーティング差（ホーム補正込み）がHome Winのモデル出力を押し上げた"
@@ -5691,7 +5691,7 @@
         "feature": "recent_points_diff",
         "label": "直近勝点差",
         "value": -1.2,
-        "shap_value": 0.155597,
+        "shap_value": 0.188005,
         "impact": "supports",
         "target": "Home Win",
         "text": "直近勝点差がHome Winのモデル出力を押し上げた"
@@ -5700,28 +5700,28 @@
         "feature": "league_SP1",
         "label": "リーグ（ラ・リーガ）",
         "value": 1.0,
-        "shap_value": 0.114306,
+        "shap_value": 0.125971,
         "impact": "supports",
         "target": "Home Win",
         "text": "リーグ（ラ・リーガ）がHome Winのモデル出力を押し上げた"
       },
       {
-        "feature": "home_recent_sot",
-        "label": "ホーム側の平均枠内シュート数",
-        "value": null,
-        "shap_value": -0.080271,
-        "impact": "opposes",
-        "target": "Home Win",
-        "text": "ホーム側の平均枠内シュート数がHome Winのモデル出力を押し下げた"
-      },
-      {
-        "feature": "away_recent_gf",
-        "label": "アウェイ側の平均得点",
-        "value": 2.4,
-        "shap_value": 0.056457,
+        "feature": "home_recent_gf",
+        "label": "ホーム側の平均得点",
+        "value": 1.8,
+        "shap_value": 0.069238,
         "impact": "supports",
         "target": "Home Win",
-        "text": "アウェイ側の平均得点がHome Winのモデル出力を押し上げた"
+        "text": "ホーム側の平均得点がHome Winのモデル出力を押し上げた"
+      },
+      {
+        "feature": "home_days_rest",
+        "label": "ホーム側の休養日数",
+        "value": 14.0,
+        "shap_value": 0.038642,
+        "impact": "supports",
+        "target": "Home Win",
+        "text": "ホーム側の休養日数がHome Winのモデル出力を押し上げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -5730,7 +5730,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "565908",
@@ -5753,9 +5753,9 @@
       "league_id": "bundesliga",
       "color": "#334155"
     },
-    "home_win_probability": 58.0,
-    "draw_probability": 22.4,
-    "away_win_probability": 19.6,
+    "home_win_probability": 61.0,
+    "draw_probability": 21.2,
+    "away_win_probability": 17.8,
     "predicted_result": "Home Win",
     "confidence": "High",
     "data_quality": "full_history",
@@ -5829,46 +5829,46 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": 270.7328,
-        "shap_value": 1.176164,
+        "shap_value": 1.173826,
         "impact": "supports",
         "target": "Home Win",
         "text": "Eloレーティング差（ホーム補正込み）がHome Winのモデル出力を押し上げた"
       },
       {
+        "feature": "recent_gf_diff",
+        "label": "平均得点差",
+        "value": -0.4,
+        "shap_value": 0.211324,
+        "impact": "supports",
+        "target": "Home Win",
+        "text": "平均得点差がHome Winのモデル出力を押し上げた"
+      },
+      {
         "feature": "away_days_rest",
         "label": "アウェイ側の休養日数",
         "value": 20.0,
-        "shap_value": -0.174248,
+        "shap_value": -0.139462,
         "impact": "opposes",
         "target": "Home Win",
         "text": "アウェイ側の休養日数がHome Winのモデル出力を押し下げた"
       },
       {
-        "feature": "home_days_rest",
-        "label": "ホーム側の休養日数",
-        "value": 20.0,
-        "shap_value": -0.141334,
-        "impact": "opposes",
-        "target": "Home Win",
-        "text": "ホーム側の休養日数がHome Winのモデル出力を押し下げた"
-      },
-      {
         "feature": "recent_ga_diff",
         "label": "平均失点差",
         "value": -1.0,
-        "shap_value": -0.138566,
+        "shap_value": -0.0787,
         "impact": "opposes",
         "target": "Home Win",
         "text": "平均失点差がHome Winのモデル出力を押し下げた"
       },
       {
-        "feature": "recent_gf_diff",
-        "label": "平均得点差",
-        "value": -0.4,
-        "shap_value": 0.115343,
+        "feature": "away_recent_sot",
+        "label": "アウェイ側の平均枠内シュート数",
+        "value": null,
+        "shap_value": 0.052261,
         "impact": "supports",
         "target": "Home Win",
-        "text": "平均得点差がHome Winのモデル出力を押し上げた"
+        "text": "アウェイ側の平均枠内シュート数がHome Winのモデル出力を押し上げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -5877,7 +5877,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "565902",
@@ -5900,9 +5900,9 @@
       "league_id": "bundesliga",
       "color": "#334155"
     },
-    "home_win_probability": 54.5,
-    "draw_probability": 26.9,
-    "away_win_probability": 18.6,
+    "home_win_probability": 53.9,
+    "draw_probability": 29.7,
+    "away_win_probability": 16.4,
     "predicted_result": "Home Win",
     "confidence": "High",
     "data_quality": "full_history",
@@ -5976,7 +5976,7 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": 121.4667,
-        "shap_value": 0.409969,
+        "shap_value": 0.409746,
         "impact": "supports",
         "target": "Home Win",
         "text": "Eloレーティング差（ホーム補正込み）がHome Winのモデル出力を押し上げた"
@@ -5985,7 +5985,7 @@
         "feature": "recent_points_diff",
         "label": "直近勝点差",
         "value": -1.4,
-        "shap_value": 0.265165,
+        "shap_value": 0.27296,
         "impact": "supports",
         "target": "Home Win",
         "text": "直近勝点差がHome Winのモデル出力を押し上げた"
@@ -5994,28 +5994,28 @@
         "feature": "away_recent_gf",
         "label": "アウェイ側の平均得点",
         "value": 2.8,
-        "shap_value": 0.196756,
+        "shap_value": 0.109219,
         "impact": "supports",
         "target": "Home Win",
         "text": "アウェイ側の平均得点がHome Winのモデル出力を押し上げた"
       },
       {
-        "feature": "home_days_rest",
-        "label": "ホーム側の休養日数",
-        "value": 20.0,
-        "shap_value": -0.126004,
-        "impact": "opposes",
-        "target": "Home Win",
-        "text": "ホーム側の休養日数がHome Winのモデル出力を押し下げた"
-      },
-      {
         "feature": "recent_gf_diff",
         "label": "平均得点差",
         "value": -1.4,
-        "shap_value": 0.096154,
+        "shap_value": 0.09177,
         "impact": "supports",
         "target": "Home Win",
         "text": "平均得点差がHome Winのモデル出力を押し上げた"
+      },
+      {
+        "feature": "away_recent_points",
+        "label": "アウェイ側の直近勝点",
+        "value": 2.4,
+        "shap_value": 0.04799,
+        "impact": "supports",
+        "target": "Home Win",
+        "text": "アウェイ側の直近勝点がHome Winのモデル出力を押し上げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -6024,7 +6024,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "565904",
@@ -6047,9 +6047,9 @@
       "league_id": "bundesliga",
       "color": "#334155"
     },
-    "home_win_probability": 24.5,
-    "draw_probability": 31.2,
-    "away_win_probability": 44.3,
+    "home_win_probability": 25.2,
+    "draw_probability": 29.0,
+    "away_win_probability": 45.8,
     "predicted_result": "Away Win",
     "confidence": "Medium",
     "data_quality": "full_history",
@@ -6123,16 +6123,25 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": -92.7784,
-        "shap_value": 0.668301,
+        "shap_value": 0.610616,
         "impact": "supports",
         "target": "Away Win",
         "text": "Eloレーティング差（ホーム補正込み）がAway Winのモデル出力を押し上げた"
       },
       {
+        "feature": "recent_ga_diff",
+        "label": "平均失点差",
+        "value": 0.2,
+        "shap_value": 0.100756,
+        "impact": "supports",
+        "target": "Away Win",
+        "text": "平均失点差がAway Winのモデル出力を押し上げた"
+      },
+      {
         "feature": "home_recent_shots",
         "label": "ホーム側の平均シュート数",
         "value": null,
-        "shap_value": -0.106311,
+        "shap_value": -0.06627,
         "impact": "opposes",
         "target": "Away Win",
         "text": "ホーム側の平均シュート数がAway Winのモデル出力を押し下げた"
@@ -6141,28 +6150,19 @@
         "feature": "home_days_rest",
         "label": "ホーム側の休養日数",
         "value": 21.0,
-        "shap_value": -0.08323,
+        "shap_value": -0.057276,
         "impact": "opposes",
         "target": "Away Win",
         "text": "ホーム側の休養日数がAway Winのモデル出力を押し下げた"
       },
       {
-        "feature": "recent_ga_diff",
-        "label": "平均失点差",
-        "value": 0.2,
-        "shap_value": 0.065149,
+        "feature": "away_days_rest",
+        "label": "アウェイ側の休養日数",
+        "value": 20.0,
+        "shap_value": 0.055194,
         "impact": "supports",
         "target": "Away Win",
-        "text": "平均失点差がAway Winのモデル出力を押し上げた"
-      },
-      {
-        "feature": "away_recent_gf",
-        "label": "アウェイ側の平均得点",
-        "value": 2.0,
-        "shap_value": -0.046697,
-        "impact": "opposes",
-        "target": "Away Win",
-        "text": "アウェイ側の平均得点がAway Winのモデル出力を押し下げた"
+        "text": "アウェイ側の休養日数がAway Winのモデル出力を押し上げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -6171,7 +6171,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "565905",
@@ -6194,10 +6194,10 @@
       "league_id": "bundesliga",
       "color": "#334155"
     },
-    "home_win_probability": 37.7,
-    "draw_probability": 41.3,
-    "away_win_probability": 21.1,
-    "predicted_result": "Draw",
+    "home_win_probability": 39.8,
+    "draw_probability": 39.5,
+    "away_win_probability": 20.7,
+    "predicted_result": "Home Win",
     "confidence": "Low",
     "data_quality": "full_history",
     "home_fatigue": {
@@ -6270,46 +6270,46 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": 116.4582,
-        "shap_value": 0.099858,
+        "shap_value": 0.147436,
         "impact": "supports",
-        "target": "Draw",
-        "text": "Eloレーティング差（ホーム補正込み）がDrawのモデル出力を押し上げた"
+        "target": "Home Win",
+        "text": "Eloレーティング差（ホーム補正込み）がHome Winのモデル出力を押し上げた"
+      },
+      {
+        "feature": "home_days_rest",
+        "label": "ホーム側の休養日数",
+        "value": 21.0,
+        "shap_value": 0.085656,
+        "impact": "supports",
+        "target": "Home Win",
+        "text": "ホーム側の休養日数がHome Winのモデル出力を押し上げた"
+      },
+      {
+        "feature": "home_recent_sot",
+        "label": "ホーム側の平均枠内シュート数",
+        "value": null,
+        "shap_value": -0.066807,
+        "impact": "opposes",
+        "target": "Home Win",
+        "text": "ホーム側の平均枠内シュート数がHome Winのモデル出力を押し下げた"
       },
       {
         "feature": "rest_days_diff",
         "label": "休養日数差",
         "value": 2.0,
-        "shap_value": 0.063199,
-        "impact": "supports",
-        "target": "Draw",
-        "text": "休養日数差がDrawのモデル出力を押し上げた"
-      },
-      {
-        "feature": "away_days_rest",
-        "label": "アウェイ側の休養日数",
-        "value": 19.0,
-        "shap_value": 0.049227,
-        "impact": "supports",
-        "target": "Draw",
-        "text": "アウェイ側の休養日数がDrawのモデル出力を押し上げた"
-      },
-      {
-        "feature": "league_F1",
-        "label": "リーグ（リーグ・アン）",
-        "value": 0.0,
-        "shap_value": 0.045979,
-        "impact": "supports",
-        "target": "Draw",
-        "text": "リーグ（リーグ・アン）がDrawのモデル出力を押し上げた"
-      },
-      {
-        "feature": "away_recent_shots",
-        "label": "アウェイ側の平均シュート数",
-        "value": null,
-        "shap_value": -0.041535,
+        "shap_value": -0.051097,
         "impact": "opposes",
-        "target": "Draw",
-        "text": "アウェイ側の平均シュート数がDrawのモデル出力を押し下げた"
+        "target": "Home Win",
+        "text": "休養日数差がHome Winのモデル出力を押し下げた"
+      },
+      {
+        "feature": "home_recent_points",
+        "label": "ホーム側の直近勝点",
+        "value": 1.6,
+        "shap_value": -0.036828,
+        "impact": "opposes",
+        "target": "Home Win",
+        "text": "ホーム側の直近勝点がHome Winのモデル出力を押し下げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -6318,7 +6318,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "565906",
@@ -6341,10 +6341,10 @@
       "league_id": "bundesliga",
       "color": "#334155"
     },
-    "home_win_probability": 39.6,
-    "draw_probability": 38.5,
-    "away_win_probability": 21.9,
-    "predicted_result": "Home Win",
+    "home_win_probability": 38.8,
+    "draw_probability": 40.0,
+    "away_win_probability": 21.3,
+    "predicted_result": "Draw",
     "confidence": "Low",
     "data_quality": "full_history",
     "home_fatigue": {
@@ -6414,49 +6414,49 @@
     "odds": null,
     "explanations": [
       {
-        "feature": "home_recent_gf",
-        "label": "ホーム側の平均得点",
-        "value": 1.8,
-        "shap_value": 0.093285,
-        "impact": "supports",
-        "target": "Home Win",
-        "text": "ホーム側の平均得点がHome Winのモデル出力を押し上げた"
-      },
-      {
-        "feature": "recent_ga_diff",
-        "label": "平均失点差",
-        "value": -0.4,
-        "shap_value": 0.083506,
-        "impact": "supports",
-        "target": "Home Win",
-        "text": "平均失点差がHome Winのモデル出力を押し上げた"
-      },
-      {
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": 86.223,
-        "shap_value": 0.063322,
+        "shap_value": 0.094942,
         "impact": "supports",
-        "target": "Home Win",
-        "text": "Eloレーティング差（ホーム補正込み）がHome Winのモデル出力を押し上げた"
+        "target": "Draw",
+        "text": "Eloレーティング差（ホーム補正込み）がDrawのモデル出力を押し上げた"
       },
       {
-        "feature": "home_recent_shots",
-        "label": "ホーム側の平均シュート数",
-        "value": null,
-        "shap_value": 0.03858,
+        "feature": "rest_days_diff",
+        "label": "休養日数差",
+        "value": -2.0,
+        "shap_value": 0.090124,
         "impact": "supports",
-        "target": "Home Win",
-        "text": "ホーム側の平均シュート数がHome Winのモデル出力を押し上げた"
+        "target": "Draw",
+        "text": "休養日数差がDrawのモデル出力を押し上げた"
       },
       {
-        "feature": "home_recent_sot",
-        "label": "ホーム側の平均枠内シュート数",
-        "value": null,
-        "shap_value": -0.031582,
+        "feature": "home_recent_gf",
+        "label": "ホーム側の平均得点",
+        "value": 1.8,
+        "shap_value": -0.087635,
         "impact": "opposes",
-        "target": "Home Win",
-        "text": "ホーム側の平均枠内シュート数がHome Winのモデル出力を押し下げた"
+        "target": "Draw",
+        "text": "ホーム側の平均得点がDrawのモデル出力を押し下げた"
+      },
+      {
+        "feature": "away_recent_ga",
+        "label": "アウェイ側の平均失点",
+        "value": 2.0,
+        "shap_value": 0.053327,
+        "impact": "supports",
+        "target": "Draw",
+        "text": "アウェイ側の平均失点がDrawのモデル出力を押し上げた"
+      },
+      {
+        "feature": "away_days_rest",
+        "label": "アウェイ側の休養日数",
+        "value": 21.0,
+        "shap_value": 0.041018,
+        "impact": "supports",
+        "target": "Draw",
+        "text": "アウェイ側の休養日数がDrawのモデル出力を押し上げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -6465,7 +6465,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "565910",
@@ -6488,10 +6488,10 @@
       "league_id": "bundesliga",
       "color": "#334155"
     },
-    "home_win_probability": 33.8,
-    "draw_probability": 33.5,
-    "away_win_probability": 32.7,
-    "predicted_result": "Home Win",
+    "home_win_probability": 28.2,
+    "draw_probability": 34.5,
+    "away_win_probability": 37.2,
+    "predicted_result": "Away Win",
     "confidence": "Low",
     "data_quality": "full_history",
     "home_fatigue": {
@@ -6564,46 +6564,46 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": -82.5037,
-        "shap_value": -0.652376,
-        "impact": "opposes",
-        "target": "Home Win",
-        "text": "Eloレーティング差（ホーム補正込み）がHome Winのモデル出力を押し下げた"
+        "shap_value": 0.608746,
+        "impact": "supports",
+        "target": "Away Win",
+        "text": "Eloレーティング差（ホーム補正込み）がAway Winのモデル出力を押し上げた"
       },
       {
         "feature": "home_days_rest",
         "label": "ホーム側の休養日数",
         "value": 21.0,
-        "shap_value": 0.125738,
-        "impact": "supports",
-        "target": "Home Win",
-        "text": "ホーム側の休養日数がHome Winのモデル出力を押し上げた"
+        "shap_value": -0.20773,
+        "impact": "opposes",
+        "target": "Away Win",
+        "text": "ホーム側の休養日数がAway Winのモデル出力を押し下げた"
       },
       {
         "feature": "home_recent_ga",
         "label": "ホーム側の平均失点",
         "value": 2.6,
-        "shap_value": 0.109561,
-        "impact": "supports",
-        "target": "Home Win",
-        "text": "ホーム側の平均失点がHome Winのモデル出力を押し上げた"
+        "shap_value": -0.091583,
+        "impact": "opposes",
+        "target": "Away Win",
+        "text": "ホーム側の平均失点がAway Winのモデル出力を押し下げた"
       },
       {
-        "feature": "away_days_rest",
-        "label": "アウェイ側の休養日数",
-        "value": 20.0,
-        "shap_value": 0.080396,
-        "impact": "supports",
-        "target": "Home Win",
-        "text": "アウェイ側の休養日数がHome Winのモデル出力を押し上げた"
-      },
-      {
-        "feature": "home_recent_points",
-        "label": "ホーム側の直近勝点",
+        "feature": "recent_ga_diff",
+        "label": "平均失点差",
         "value": 0.6,
-        "shap_value": 0.055645,
-        "impact": "supports",
-        "target": "Home Win",
-        "text": "ホーム側の直近勝点がHome Winのモデル出力を押し上げた"
+        "shap_value": -0.074397,
+        "impact": "opposes",
+        "target": "Away Win",
+        "text": "平均失点差がAway Winのモデル出力を押し下げた"
+      },
+      {
+        "feature": "away_recent_gf",
+        "label": "アウェイ側の平均得点",
+        "value": 2.2,
+        "shap_value": -0.066346,
+        "impact": "opposes",
+        "target": "Away Win",
+        "text": "アウェイ側の平均得点がAway Winのモデル出力を押し下げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -6612,7 +6612,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "565907",
@@ -6635,9 +6635,9 @@
       "league_id": "bundesliga",
       "color": "#334155"
     },
-    "home_win_probability": 18.4,
-    "draw_probability": 45.3,
-    "away_win_probability": 36.3,
+    "home_win_probability": 18.7,
+    "draw_probability": 44.5,
+    "away_win_probability": 36.8,
     "predicted_result": "Draw",
     "confidence": "Low",
     "data_quality": "full_history",
@@ -6711,46 +6711,46 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": -346.5896,
-        "shap_value": 0.212725,
+        "shap_value": 0.325867,
         "impact": "supports",
         "target": "Draw",
         "text": "Eloレーティング差（ホーム補正込み）がDrawのモデル出力を押し上げた"
       },
       {
-        "feature": "rest_days_diff",
-        "label": "休養日数差",
-        "value": -2.0,
-        "shap_value": 0.141385,
-        "impact": "supports",
-        "target": "Draw",
-        "text": "休養日数差がDrawのモデル出力を押し上げた"
-      },
-      {
         "feature": "away_days_rest",
         "label": "アウェイ側の休養日数",
         "value": 21.0,
-        "shap_value": 0.098123,
+        "shap_value": 0.103908,
         "impact": "supports",
         "target": "Draw",
         "text": "アウェイ側の休養日数がDrawのモデル出力を押し上げた"
       },
       {
+        "feature": "rest_days_diff",
+        "label": "休養日数差",
+        "value": -2.0,
+        "shap_value": 0.09691,
+        "impact": "supports",
+        "target": "Draw",
+        "text": "休養日数差がDrawのモデル出力を押し上げた"
+      },
+      {
         "feature": "league_F1",
         "label": "リーグ（リーグ・アン）",
         "value": 0.0,
-        "shap_value": 0.050216,
+        "shap_value": 0.046621,
         "impact": "supports",
         "target": "Draw",
         "text": "リーグ（リーグ・アン）がDrawのモデル出力を押し上げた"
       },
       {
-        "feature": "home_days_rest",
-        "label": "ホーム側の休養日数",
-        "value": 19.0,
-        "shap_value": 0.040597,
+        "feature": "recent_ga_diff",
+        "label": "平均失点差",
+        "value": 1.4,
+        "shap_value": 0.043876,
         "impact": "supports",
         "target": "Draw",
-        "text": "ホーム側の休養日数がDrawのモデル出力を押し上げた"
+        "text": "平均失点差がDrawのモデル出力を押し上げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -6759,7 +6759,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "565909",
@@ -6782,11 +6782,11 @@
       "league_id": "bundesliga",
       "color": "#334155"
     },
-    "home_win_probability": 42.7,
-    "draw_probability": 43.9,
-    "away_win_probability": 13.4,
-    "predicted_result": "Draw",
-    "confidence": "Low",
+    "home_win_probability": 47.8,
+    "draw_probability": 36.7,
+    "away_win_probability": 15.4,
+    "predicted_result": "Home Win",
+    "confidence": "Medium",
     "data_quality": "full_history",
     "home_fatigue": {
       "index": 0,
@@ -6855,49 +6855,49 @@
     "odds": null,
     "explanations": [
       {
-        "feature": "away_recent_points",
-        "label": "アウェイ側の直近勝点",
-        "value": 0.0,
-        "shap_value": 0.360161,
+        "feature": "elo_diff",
+        "label": "Eloレーティング差（ホーム補正込み）",
+        "value": 151.413,
+        "shap_value": 0.611906,
         "impact": "supports",
-        "target": "Draw",
-        "text": "アウェイ側の直近勝点がDrawのモデル出力を押し上げた"
+        "target": "Home Win",
+        "text": "Eloレーティング差（ホーム補正込み）がHome Winのモデル出力を押し上げた"
+      },
+      {
+        "feature": "home_days_rest",
+        "label": "ホーム側の休養日数",
+        "value": 22.0,
+        "shap_value": 0.155603,
+        "impact": "supports",
+        "target": "Home Win",
+        "text": "ホーム側の休養日数がHome Winのモデル出力を押し上げた"
+      },
+      {
+        "feature": "away_recent_ga",
+        "label": "アウェイ側の平均失点",
+        "value": 3.2,
+        "shap_value": 0.13198,
+        "impact": "supports",
+        "target": "Home Win",
+        "text": "アウェイ側の平均失点がHome Winのモデル出力を押し上げた"
       },
       {
         "feature": "away_days_rest",
         "label": "アウェイ側の休養日数",
         "value": 20.0,
-        "shap_value": 0.173586,
-        "impact": "supports",
-        "target": "Draw",
-        "text": "アウェイ側の休養日数がDrawのモデル出力を押し上げた"
-      },
-      {
-        "feature": "recent_ga_diff",
-        "label": "平均失点差",
-        "value": -1.2,
-        "shap_value": -0.154168,
+        "shap_value": -0.12145,
         "impact": "opposes",
-        "target": "Draw",
-        "text": "平均失点差がDrawのモデル出力を押し下げた"
+        "target": "Home Win",
+        "text": "アウェイ側の休養日数がHome Winのモデル出力を押し下げた"
       },
       {
-        "feature": "home_recent_gf",
-        "label": "ホーム側の平均得点",
-        "value": 1.6,
-        "shap_value": 0.137391,
-        "impact": "supports",
-        "target": "Draw",
-        "text": "ホーム側の平均得点がDrawのモデル出力を押し上げた"
-      },
-      {
-        "feature": "elo_diff",
-        "label": "Eloレーティング差（ホーム補正込み）",
-        "value": 151.413,
-        "shap_value": 0.130971,
-        "impact": "supports",
-        "target": "Draw",
-        "text": "Eloレーティング差（ホーム補正込み）がDrawのモデル出力を押し上げた"
+        "feature": "home_recent_sot",
+        "label": "ホーム側の平均枠内シュート数",
+        "value": null,
+        "shap_value": -0.086698,
+        "impact": "opposes",
+        "target": "Home Win",
+        "text": "ホーム側の平均枠内シュート数がHome Winのモデル出力を押し下げた"
       }
     ],
     "explanation_method": "SHAP TreeExplainer",
@@ -6906,7 +6906,7 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   },
   {
     "id": "565903",
@@ -6929,11 +6929,11 @@
       "league_id": "bundesliga",
       "color": "#334155"
     },
-    "home_win_probability": 9.8,
-    "draw_probability": 40.3,
-    "away_win_probability": 49.9,
+    "home_win_probability": 11.8,
+    "draw_probability": 31.4,
+    "away_win_probability": 56.8,
     "predicted_result": "Away Win",
-    "confidence": "Low",
+    "confidence": "High",
     "data_quality": "full_history",
     "home_fatigue": {
       "index": 0,
@@ -7005,7 +7005,7 @@
         "feature": "elo_diff",
         "label": "Eloレーティング差（ホーム補正込み）",
         "value": -169.8205,
-        "shap_value": 0.829924,
+        "shap_value": 0.802837,
         "impact": "supports",
         "target": "Away Win",
         "text": "Eloレーティング差（ホーム補正込み）がAway Winのモデル出力を押し上げた"
@@ -7014,7 +7014,7 @@
         "feature": "recent_gf_diff",
         "label": "平均得点差",
         "value": -2.4,
-        "shap_value": 0.239877,
+        "shap_value": 0.2615,
         "impact": "supports",
         "target": "Away Win",
         "text": "平均得点差がAway Winのモデル出力を押し上げた"
@@ -7023,7 +7023,7 @@
         "feature": "home_days_rest",
         "label": "ホーム側の休養日数",
         "value": 22.0,
-        "shap_value": -0.15128,
+        "shap_value": -0.150727,
         "impact": "opposes",
         "target": "Away Win",
         "text": "ホーム側の休養日数がAway Winのモデル出力を押し下げた"
@@ -7032,7 +7032,7 @@
         "feature": "away_recent_gf",
         "label": "アウェイ側の平均得点",
         "value": 3.2,
-        "shap_value": 0.131459,
+        "shap_value": 0.144081,
         "impact": "supports",
         "target": "Away Win",
         "text": "アウェイ側の平均得点がAway Winのモデル出力を押し上げた"
@@ -7041,7 +7041,7 @@
         "feature": "recent_points_diff",
         "label": "直近勝点差",
         "value": -2.0,
-        "shap_value": 0.094886,
+        "shap_value": 0.057581,
         "impact": "supports",
         "target": "Away Win",
         "text": "直近勝点差がAway Winのモデル出力を押し上げた"
@@ -7053,6 +7053,6 @@
       "home": "first_division",
       "away": "first_division"
     },
-    "model_version": "lightgbm_no_odds_temperature_v3"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261223"
   }
 ]

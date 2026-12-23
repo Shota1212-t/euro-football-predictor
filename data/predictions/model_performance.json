@@ -1,7 +1,7 @@
 {
   "model_name": "LightGBM",
-  "model_version": "lightgbm_no_odds_temperature_v3",
-  "trained_at": "2026-12-15T13:32:36.935164+00:00",
+  "model_version": "lightgbm_no_odds_temperature_v3_20261223",
+  "trained_at": "2026-12-23T06:31:53.652336+00:00",
   "production_variant": "no_odds",
   "production_calibration": "temperature_scaling",
   "selection_reason": "Legacy features vs legacy+Elo difference+league dummies, both temperature-calibrated on the calibration half of validation and selected by log loss on the selection half. The test set is not used for selection. Production model is refit on all data with the fitted temperature; reported metrics are the pre-refit model's chronological holdout test results.",
@@ -37,57 +37,57 @@
     "B365D",
     "B365A"
   ],
-  "train_end": "2025-12-14",
-  "validation_start": "2025-12-15",
-  "test_start": "2026-05-02",
+  "train_end": "2025-12-21",
+  "validation_start": "2025-12-21",
+  "test_start": "2026-05-04",
   "evaluation_type": "chronological_holdout",
-  "overall_accuracy": 0.44244604316546765,
-  "macro_f1": 0.406667212520875,
-  "log_loss": 1.0342785248906505,
-  "brier_score": 0.621074643595389,
-  "expected_calibration_error": 0.060134271725657294,
-  "draw_precision": 0.21142857142857144,
-  "draw_recall": 0.18877551020408162,
-  "draw_f1": 0.19946091644204852,
+  "overall_accuracy": 0.469678953626635,
+  "macro_f1": 0.42636490547993916,
+  "log_loss": 1.0277423348932024,
+  "brier_score": 0.6161307803658218,
+  "expected_calibration_error": 0.03348249783052659,
+  "draw_precision": 0.2569444444444444,
+  "draw_recall": 0.19170984455958548,
+  "draw_f1": 0.2195845697329377,
   "confusion_matrix": [
     [
-      185,
-      73,
+      204,
+      60,
       112
     ],
     [
-      76,
+      73,
       37,
       83
     ],
     [
-      56,
-      65,
-      147
+      71,
+      47,
+      154
     ]
   ],
   "class_metrics": {
     "home_win": {
-      "precision": 0.583596214511041,
-      "recall": 0.5,
-      "f1-score": 0.5385735080058224,
-      "support": 370.0
+      "precision": 0.5862068965517241,
+      "recall": 0.5425531914893617,
+      "f1-score": 0.56353591160221,
+      "support": 376.0
     },
     "draw": {
-      "precision": 0.21142857142857144,
-      "recall": 0.18877551020408162,
-      "f1-score": 0.19946091644204852,
-      "support": 196.0
+      "precision": 0.2569444444444444,
+      "recall": 0.19170984455958548,
+      "f1-score": 0.2195845697329377,
+      "support": 193.0
     },
     "away_win": {
-      "precision": 0.4298245614035088,
-      "recall": 0.5485074626865671,
-      "f1-score": 0.4819672131147541,
-      "support": 268.0
+      "precision": 0.44126074498567336,
+      "recall": 0.5661764705882353,
+      "f1-score": 0.49597423510466987,
+      "support": 272.0
     }
   },
-  "total_predictions": 834,
-  "correct_predictions": 369,
+  "total_predictions": 841,
+  "correct_predictions": 395,
   "by_league": [
     {
       "league_id": "bundesliga",
