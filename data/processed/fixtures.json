@@ -4732,7 +4732,7 @@
     "actual_result": null
   },
   {
-    "id": "558436",
+    "id": "558432",
     "league_id": "seriea",
     "competition_code": "SA",
     "competition_name": "Serie A",
@@ -4744,16 +4744,16 @@
     "status": "TIMED",
     "kickoff": "2027-01-23T14:00:00Z",
     "home_team": {
-      "id": "fd-107",
-      "api_id": 107,
-      "name": "Genoa CFC",
-      "short": "GEN"
+      "id": "fd-99",
+      "api_id": 99,
+      "name": "ACF Fiorentina",
+      "short": "FIO"
     },
     "away_team": {
-      "id": "fd-112",
-      "api_id": 112,
-      "name": "Parma Calcio 1913",
-      "short": "PAR"
+      "id": "fd-471",
+      "api_id": 471,
+      "name": "US Sassuolo Calcio",
+      "short": "SAS"
     },
     "home_score": null,
     "away_score": null,
@@ -5488,7 +5488,7 @@
     "actual_result": null
   },
   {
-    "id": "558432",
+    "id": "558436",
     "league_id": "seriea",
     "competition_code": "SA",
     "competition_name": "Serie A",
@@ -5500,16 +5500,16 @@
     "status": "TIMED",
     "kickoff": "2027-01-24T11:30:00Z",
     "home_team": {
-      "id": "fd-99",
-      "api_id": 99,
-      "name": "ACF Fiorentina",
-      "short": "FIO"
+      "id": "fd-107",
+      "api_id": 107,
+      "name": "Genoa CFC",
+      "short": "GEN"
     },
     "away_team": {
-      "id": "fd-471",
-      "api_id": 471,
-      "name": "US Sassuolo Calcio",
-      "short": "SAS"
+      "id": "fd-112",
+      "api_id": 112,
+      "name": "Parma Calcio 1913",
+      "short": "PAR"
     },
     "home_score": null,
     "away_score": null,
@@ -7336,6 +7336,34 @@
     "actual_result": null
   },
   {
+    "id": "560779",
+    "league_id": "pl",
+    "competition_code": "PL",
+    "competition_name": "Premier League",
+    "season_id": 2502,
+    "season_start": "2026-08-21",
+    "season_end": "2027-05-30",
+    "matchday": 24,
+    "stage": "REGULAR_SEASON",
+    "status": "TIMED",
+    "kickoff": "2027-02-05T20:00:00Z",
+    "home_team": {
+      "id": "fd-341",
+      "api_id": 341,
+      "name": "Leeds United FC",
+      "short": "LEE"
+    },
+    "away_team": {
+      "id": "fd-1044",
+      "api_id": 1044,
+      "name": "AFC Bournemouth",
+      "short": "BOU"
+    },
+    "home_score": null,
+    "away_score": null,
+    "actual_result": null
+  },
+  {
     "id": "559550",
     "league_id": "ligue1",
     "competition_code": "FL1",
@@ -7560,6 +7588,34 @@
     "actual_result": null
   },
   {
+    "id": "560776",
+    "league_id": "pl",
+    "competition_code": "PL",
+    "competition_name": "Premier League",
+    "season_id": 2502,
+    "season_start": "2026-08-21",
+    "season_end": "2027-05-30",
+    "matchday": 24,
+    "stage": "REGULAR_SEASON",
+    "status": "TIMED",
+    "kickoff": "2027-02-06T12:30:00Z",
+    "home_team": {
+      "id": "fd-349",
+      "api_id": 349,
+      "name": "Ipswich Town FC",
+      "short": "IPS"
+    },
+    "away_team": {
+      "id": "fd-73",
+      "api_id": 73,
+      "name": "Tottenham Hotspur FC",
+      "short": "TOT"
+    },
+    "home_score": null,
+    "away_score": null,
+    "actual_result": null
+  },
+  {
     "id": "565947",
     "league_id": "bundesliga",
     "competition_code": "BL1",
@@ -7700,34 +7756,6 @@
     "actual_result": null
   },
   {
-    "id": "560772",
-    "league_id": "pl",
-    "competition_code": "PL",
-    "competition_name": "Premier League",
-    "season_id": 2502,
-    "season_start": "2026-08-21",
-    "season_end": "2027-05-30",
-    "matchday": 24,
-    "stage": "REGULAR_SEASON",
-    "status": "TIMED",
-    "kickoff": "2027-02-06T15:00:00Z",
-    "home_team": {
-      "id": "fd-57",
-      "api_id": 57,
-      "name": "Arsenal FC",
-      "short": "ARS"
-    },
-    "away_team": {
-      "id": "fd-64",
-      "api_id": 64,
-      "name": "Liverpool FC",
-      "short": "LIV"
-    },
-    "home_score": null,
-    "away_score": null,
-    "actual_result": null
-  },
-  {
     "id": "560773",
     "league_id": "pl",
     "competition_code": "PL",
@@ -7812,146 +7840,6 @@
     "actual_result": null
   },
   {
-    "id": "560776",
-    "league_id": "pl",
-    "competition_code": "PL",
-    "competition_name": "Premier League",
-    "season_id": 2502,
-    "season_start": "2026-08-21",
-    "season_end": "2027-05-30",
-    "matchday": 24,
-    "stage": "REGULAR_SEASON",
-    "status": "TIMED",
-    "kickoff": "2027-02-06T15:00:00Z",
-    "home_team": {
-      "id": "fd-349",
-      "api_id": 349,
-      "name": "Ipswich Town FC",
-      "short": "IPS"
-    },
-    "away_team": {
-      "id": "fd-73",
-      "api_id": 73,
-      "name": "Tottenham Hotspur FC",
-      "short": "TOT"
-    },
-    "home_score": null,
-    "away_score": null,
-    "actual_result": null
-  },
-  {
-    "id": "560777",
-    "league_id": "pl",
-    "competition_code": "PL",
-    "competition_name": "Premier League",
-    "season_id": 2502,
-    "season_start": "2026-08-21",
-    "season_end": "2027-05-30",
-    "matchday": 24,
-    "stage": "REGULAR_SEASON",
-    "status": "TIMED",
-    "kickoff": "2027-02-06T15:00:00Z",
-    "home_team": {
-      "id": "fd-62",
-      "api_id": 62,
-      "name": "Everton FC",
-      "short": "EVE"
-    },
-    "away_team": {
-      "id": "fd-67",
-      "api_id": 67,
-      "name": "Newcastle United FC",
-      "short": "NEW"
-    },
-    "home_score": null,
-    "away_score": null,
-    "actual_result": null
-  },
-  {
-    "id": "560778",
-    "league_id": "pl",
-    "competition_code": "PL",
-    "competition_name": "Premier League",
-    "season_id": 2502,
-    "season_start": "2026-08-21",
-    "season_end": "2027-05-30",
-    "matchday": 24,
-    "stage": "REGULAR_SEASON",
-    "status": "TIMED",
-    "kickoff": "2027-02-06T15:00:00Z",
-    "home_team": {
-      "id": "fd-63",
-      "api_id": 63,
-      "name": "Fulham FC",
-      "short": "FUL"
-    },
-    "away_team": {
-      "id": "fd-65",
-      "api_id": 65,
-      "name": "Manchester City FC",
-      "short": "MCI"
-    },
-    "home_score": null,
-    "away_score": null,
-    "actual_result": null
-  },
-  {
-    "id": "560779",
-    "league_id": "pl",
-    "competition_code": "PL",
-    "competition_name": "Premier League",
-    "season_id": 2502,
-    "season_start": "2026-08-21",
-    "season_end": "2027-05-30",
-    "matchday": 24,
-    "stage": "REGULAR_SEASON",
-    "status": "TIMED",
-    "kickoff": "2027-02-06T15:00:00Z",
-    "home_team": {
-      "id": "fd-341",
-      "api_id": 341,
-      "name": "Leeds United FC",
-      "short": "LEE"
-    },
-    "away_team": {
-      "id": "fd-1044",
-      "api_id": 1044,
-      "name": "AFC Bournemouth",
-      "short": "BOU"
-    },
-    "home_score": null,
-    "away_score": null,
-    "actual_result": null
-  },
-  {
-    "id": "560780",
-    "league_id": "pl",
-    "competition_code": "PL",
-    "competition_name": "Premier League",
-    "season_id": 2502,
-    "season_start": "2026-08-21",
-    "season_end": "2027-05-30",
-    "matchday": 24,
-    "stage": "REGULAR_SEASON",
-    "status": "TIMED",
-    "kickoff": "2027-02-06T15:00:00Z",
-    "home_team": {
-      "id": "fd-66",
-      "api_id": 66,
-      "name": "Manchester United FC",
-      "short": "MUN"
-    },
-    "away_team": {
-      "id": "fd-61",
-      "api_id": 61,
-      "name": "Chelsea FC",
-      "short": "CHE"
-    },
-    "home_score": null,
-    "away_score": null,
-    "actual_result": null
-  },
-  {
     "id": "560781",
     "league_id": "pl",
     "competition_code": "PL",
@@ -7974,6 +7862,34 @@
       "api_id": 402,
       "name": "Brentford FC",
       "short": "BRE"
+    },
+    "home_score": null,
+    "away_score": null,
+    "actual_result": null
+  },
+  {
+    "id": "560780",
+    "league_id": "pl",
+    "competition_code": "PL",
+    "competition_name": "Premier League",
+    "season_id": 2502,
+    "season_start": "2026-08-21",
+    "season_end": "2027-05-30",
+    "matchday": 24,
+    "stage": "REGULAR_SEASON",
+    "status": "TIMED",
+    "kickoff": "2027-02-06T17:30:00Z",
+    "home_team": {
+      "id": "fd-66",
+      "api_id": 66,
+      "name": "Manchester United FC",
+      "short": "MUN"
+    },
+    "away_team": {
+      "id": "fd-61",
+      "api_id": 61,
+      "name": "Chelsea FC",
+      "short": "CHE"
     },
     "home_score": null,
     "away_score": null,
@@ -8512,6 +8428,62 @@
     "actual_result": null
   },
   {
+    "id": "560777",
+    "league_id": "pl",
+    "competition_code": "PL",
+    "competition_name": "Premier League",
+    "season_id": 2502,
+    "season_start": "2026-08-21",
+    "season_end": "2027-05-30",
+    "matchday": 24,
+    "stage": "REGULAR_SEASON",
+    "status": "TIMED",
+    "kickoff": "2027-02-07T14:00:00Z",
+    "home_team": {
+      "id": "fd-62",
+      "api_id": 62,
+      "name": "Everton FC",
+      "short": "EVE"
+    },
+    "away_team": {
+      "id": "fd-67",
+      "api_id": 67,
+      "name": "Newcastle United FC",
+      "short": "NEW"
+    },
+    "home_score": null,
+    "away_score": null,
+    "actual_result": null
+  },
+  {
+    "id": "560778",
+    "league_id": "pl",
+    "competition_code": "PL",
+    "competition_name": "Premier League",
+    "season_id": 2502,
+    "season_start": "2026-08-21",
+    "season_end": "2027-05-30",
+    "matchday": 24,
+    "stage": "REGULAR_SEASON",
+    "status": "TIMED",
+    "kickoff": "2027-02-07T14:00:00Z",
+    "home_team": {
+      "id": "fd-63",
+      "api_id": 63,
+      "name": "Fulham FC",
+      "short": "FUL"
+    },
+    "away_team": {
+      "id": "fd-65",
+      "api_id": 65,
+      "name": "Manchester City FC",
+      "short": "MCI"
+    },
+    "home_score": null,
+    "away_score": null,
+    "actual_result": null
+  },
+  {
     "id": "565954",
     "league_id": "bundesliga",
     "competition_code": "BL1",
@@ -8534,6 +8506,34 @@
       "api_id": 719,
       "name": "SV 07 Elversberg",
       "short": "ELV"
+    },
+    "home_score": null,
+    "away_score": null,
+    "actual_result": null
+  },
+  {
+    "id": "560772",
+    "league_id": "pl",
+    "competition_code": "PL",
+    "competition_name": "Premier League",
+    "season_id": 2502,
+    "season_start": "2026-08-21",
+    "season_end": "2027-05-30",
+    "matchday": 24,
+    "stage": "REGULAR_SEASON",
+    "status": "TIMED",
+    "kickoff": "2027-02-07T16:30:00Z",
+    "home_team": {
+      "id": "fd-57",
+      "api_id": 57,
+      "name": "Arsenal FC",
+      "short": "ARS"
+    },
+    "away_team": {
+      "id": "fd-64",
+      "api_id": 64,
+      "name": "Liverpool FC",
+      "short": "LIV"
     },
     "home_score": null,
     "away_score": null,
@@ -8596,62 +8596,6 @@
     "actual_result": null
   },
   {
-    "id": "560782",
-    "league_id": "pl",
-    "competition_code": "PL",
-    "competition_name": "Premier League",
-    "season_id": 2502,
-    "season_start": "2026-08-21",
-    "season_end": "2027-05-30",
-    "matchday": 25,
-    "stage": "REGULAR_SEASON",
-    "status": "TIMED",
-    "kickoff": "2027-02-10T20:00:00Z",
-    "home_team": {
-      "id": "fd-62",
-      "api_id": 62,
-      "name": "Everton FC",
-      "short": "EVE"
-    },
-    "away_team": {
-      "id": "fd-341",
-      "api_id": 341,
-      "name": "Leeds United FC",
-      "short": "LEE"
-    },
-    "home_score": null,
-    "away_score": null,
-    "actual_result": null
-  },
-  {
-    "id": "560783",
-    "league_id": "pl",
-    "competition_code": "PL",
-    "competition_name": "Premier League",
-    "season_id": 2502,
-    "season_start": "2026-08-21",
-    "season_end": "2027-05-30",
-    "matchday": 25,
-    "stage": "REGULAR_SEASON",
-    "status": "TIMED",
-    "kickoff": "2027-02-10T20:00:00Z",
-    "home_team": {
-      "id": "fd-1076",
-      "api_id": 1076,
-      "name": "Coventry City FC",
-      "short": "COV"
-    },
-    "away_team": {
-      "id": "fd-64",
-      "api_id": 64,
-      "name": "Liverpool FC",
-      "short": "LIV"
-    },
-    "home_score": null,
-    "away_score": null,
-    "actual_result": null
-  },
-  {
     "id": "560784",
     "league_id": "pl",
     "competition_code": "PL",
@@ -8662,7 +8606,7 @@
     "matchday": 25,
     "stage": "REGULAR_SEASON",
     "status": "TIMED",
-    "kickoff": "2027-02-10T20:00:00Z",
+    "kickoff": "2027-02-09T19:30:00Z",
     "home_team": {
       "id": "fd-322",
       "api_id": 322,
@@ -8690,7 +8634,7 @@
     "matchday": 25,
     "stage": "REGULAR_SEASON",
     "status": "TIMED",
-    "kickoff": "2027-02-10T20:00:00Z",
+    "kickoff": "2027-02-09T19:30:00Z",
     "home_team": {
       "id": "fd-58",
       "api_id": 58,
@@ -8718,7 +8662,7 @@
     "matchday": 25,
     "stage": "REGULAR_SEASON",
     "status": "TIMED",
-    "kickoff": "2027-02-10T20:00:00Z",
+    "kickoff": "2027-02-09T19:30:00Z",
     "home_team": {
       "id": "fd-354",
       "api_id": 354,
@@ -8736,6 +8680,90 @@
     "actual_result": null
   },
   {
+    "id": "560790",
+    "league_id": "pl",
+    "competition_code": "PL",
+    "competition_name": "Premier League",
+    "season_id": 2502,
+    "season_start": "2026-08-21",
+    "season_end": "2027-05-30",
+    "matchday": 25,
+    "stage": "REGULAR_SEASON",
+    "status": "TIMED",
+    "kickoff": "2027-02-09T20:15:00Z",
+    "home_team": {
+      "id": "fd-66",
+      "api_id": 66,
+      "name": "Manchester United FC",
+      "short": "MUN"
+    },
+    "away_team": {
+      "id": "fd-397",
+      "api_id": 397,
+      "name": "Brighton & Hove Albion FC",
+      "short": "BHA"
+    },
+    "home_score": null,
+    "away_score": null,
+    "actual_result": null
+  },
+  {
+    "id": "560782",
+    "league_id": "pl",
+    "competition_code": "PL",
+    "competition_name": "Premier League",
+    "season_id": 2502,
+    "season_start": "2026-08-21",
+    "season_end": "2027-05-30",
+    "matchday": 25,
+    "stage": "REGULAR_SEASON",
+    "status": "TIMED",
+    "kickoff": "2027-02-10T19:30:00Z",
+    "home_team": {
+      "id": "fd-62",
+      "api_id": 62,
+      "name": "Everton FC",
+      "short": "EVE"
+    },
+    "away_team": {
+      "id": "fd-341",
+      "api_id": 341,
+      "name": "Leeds United FC",
+      "short": "LEE"
+    },
+    "home_score": null,
+    "away_score": null,
+    "actual_result": null
+  },
+  {
+    "id": "560783",
+    "league_id": "pl",
+    "competition_code": "PL",
+    "competition_name": "Premier League",
+    "season_id": 2502,
+    "season_start": "2026-08-21",
+    "season_end": "2027-05-30",
+    "matchday": 25,
+    "stage": "REGULAR_SEASON",
+    "status": "TIMED",
+    "kickoff": "2027-02-10T19:30:00Z",
+    "home_team": {
+      "id": "fd-1076",
+      "api_id": 1076,
+      "name": "Coventry City FC",
+      "short": "COV"
+    },
+    "away_team": {
+      "id": "fd-64",
+      "api_id": 64,
+      "name": "Liverpool FC",
+      "short": "LIV"
+    },
+    "home_score": null,
+    "away_score": null,
+    "actual_result": null
+  },
+  {
     "id": "560787",
     "league_id": "pl",
     "competition_code": "PL",
@@ -8746,7 +8774,7 @@
     "matchday": 25,
     "stage": "REGULAR_SEASON",
     "status": "TIMED",
-    "kickoff": "2027-02-10T20:00:00Z",
+    "kickoff": "2027-02-10T19:30:00Z",
     "home_team": {
       "id": "fd-67",
       "api_id": 67,
@@ -8774,7 +8802,7 @@
     "matchday": 25,
     "stage": "REGULAR_SEASON",
     "status": "TIMED",
-    "kickoff": "2027-02-10T20:00:00Z",
+    "kickoff": "2027-02-10T19:30:00Z",
     "home_team": {
       "id": "fd-63",
       "api_id": 63,
@@ -8802,7 +8830,7 @@
     "matchday": 25,
     "stage": "REGULAR_SEASON",
     "status": "TIMED",
-    "kickoff": "2027-02-10T20:00:00Z",
+    "kickoff": "2027-02-10T20:15:00Z",
     "home_team": {
       "id": "fd-73",
       "api_id": 73,
@@ -8820,34 +8848,6 @@
     "actual_result": null
   },
   {
-    "id": "560790",
-    "league_id": "pl",
-    "competition_code": "PL",
-    "competition_name": "Premier League",
-    "season_id": 2502,
-    "season_start": "2026-08-21",
-    "season_end": "2027-05-30",
-    "matchday": 25,
-    "stage": "REGULAR_SEASON",
-    "status": "TIMED",
-    "kickoff": "2027-02-10T20:00:00Z",
-    "home_team": {
-      "id": "fd-66",
-      "api_id": 66,
-      "name": "Manchester United FC",
-      "short": "MUN"
-    },
-    "away_team": {
-      "id": "fd-397",
-      "api_id": 397,
-      "name": "Brighton & Hove Albion FC",
-      "short": "BHA"
-    },
-    "home_score": null,
-    "away_score": null,
-    "actual_result": null
-  },
-  {
     "id": "560791",
     "league_id": "pl",
     "competition_code": "PL",
@@ -8858,7 +8858,7 @@
     "matchday": 25,
     "stage": "REGULAR_SEASON",
     "status": "TIMED",
-    "kickoff": "2027-02-10T20:00:00Z",
+    "kickoff": "2027-02-11T20:00:00Z",
     "home_team": {
       "id": "fd-349",
       "api_id": 349,
@@ -10220,6 +10220,34 @@
     "actual_result": null
   },
   {
+    "id": "560797",
+    "league_id": "pl",
+    "competition_code": "PL",
+    "competition_name": "Premier League",
+    "season_id": 2502,
+    "season_start": "2026-08-21",
+    "season_end": "2027-05-30",
+    "matchday": 26,
+    "stage": "REGULAR_SEASON",
+    "status": "TIMED",
+    "kickoff": "2027-02-20T12:30:00Z",
+    "home_team": {
+      "id": "fd-57",
+      "api_id": 57,
+      "name": "Arsenal FC",
+      "short": "ARS"
+    },
+    "away_team": {
+      "id": "fd-63",
+      "api_id": 63,
+      "name": "Fulham FC",
+      "short": "FUL"
+    },
+    "home_score": null,
+    "away_score": null,
+    "actual_result": null
+  },
+  {
     "id": "565966",
     "league_id": "bundesliga",
     "competition_code": "BL1",
@@ -10332,34 +10360,6 @@
     "actual_result": null
   },
   {
-    "id": "560792",
-    "league_id": "pl",
-    "competition_code": "PL",
-    "competition_name": "Premier League",
-    "season_id": 2502,
-    "season_start": "2026-08-21",
-    "season_end": "2027-05-30",
-    "matchday": 26,
-    "stage": "REGULAR_SEASON",
-    "status": "TIMED",
-    "kickoff": "2027-02-20T15:00:00Z",
-    "home_team": {
-      "id": "fd-65",
-      "api_id": 65,
-      "name": "Manchester City FC",
-      "short": "MCI"
-    },
-    "away_team": {
-      "id": "fd-67",
-      "api_id": 67,
-      "name": "Newcastle United FC",
-      "short": "NEW"
-    },
-    "home_score": null,
-    "away_score": null,
-    "actual_result": null
-  },
-  {
     "id": "560793",
     "league_id": "pl",
     "competition_code": "PL",
@@ -10444,118 +10444,6 @@
     "actual_result": null
   },
   {
-    "id": "560796",
-    "league_id": "pl",
-    "competition_code": "PL",
-    "competition_name": "Premier League",
-    "season_id": 2502,
-    "season_start": "2026-08-21",
-    "season_end": "2027-05-30",
-    "matchday": 26,
-    "stage": "REGULAR_SEASON",
-    "status": "TIMED",
-    "kickoff": "2027-02-20T15:00:00Z",
-    "home_team": {
-      "id": "fd-64",
-      "api_id": 64,
-      "name": "Liverpool FC",
-      "short": "LIV"
-    },
-    "away_team": {
-      "id": "fd-322",
-      "api_id": 322,
-      "name": "Hull City AFC",
-      "short": "HUL"
-    },
-    "home_score": null,
-    "away_score": null,
-    "actual_result": null
-  },
-  {
-    "id": "560797",
-    "league_id": "pl",
-    "competition_code": "PL",
-    "competition_name": "Premier League",
-    "season_id": 2502,
-    "season_start": "2026-08-21",
-    "season_end": "2027-05-30",
-    "matchday": 26,
-    "stage": "REGULAR_SEASON",
-    "status": "TIMED",
-    "kickoff": "2027-02-20T15:00:00Z",
-    "home_team": {
-      "id": "fd-57",
-      "api_id": 57,
-      "name": "Arsenal FC",
-      "short": "ARS"
-    },
-    "away_team": {
-      "id": "fd-63",
-      "api_id": 63,
-      "name": "Fulham FC",
-      "short": "FUL"
-    },
-    "home_score": null,
-    "away_score": null,
-    "actual_result": null
-  },
-  {
-    "id": "560798",
-    "league_id": "pl",
-    "competition_code": "PL",
-    "competition_name": "Premier League",
-    "season_id": 2502,
-    "season_start": "2026-08-21",
-    "season_end": "2027-05-30",
-    "matchday": 26,
-    "stage": "REGULAR_SEASON",
-    "status": "TIMED",
-    "kickoff": "2027-02-20T15:00:00Z",
-    "home_team": {
-      "id": "fd-351",
-      "api_id": 351,
-      "name": "Nottingham Forest FC",
-      "short": "NOT"
-    },
-    "away_team": {
-      "id": "fd-66",
-      "api_id": 66,
-      "name": "Manchester United FC",
-      "short": "MUN"
-    },
-    "home_score": null,
-    "away_score": null,
-    "actual_result": null
-  },
-  {
-    "id": "560799",
-    "league_id": "pl",
-    "competition_code": "PL",
-    "competition_name": "Premier League",
-    "season_id": 2502,
-    "season_start": "2026-08-21",
-    "season_end": "2027-05-30",
-    "matchday": 26,
-    "stage": "REGULAR_SEASON",
-    "status": "TIMED",
-    "kickoff": "2027-02-20T15:00:00Z",
-    "home_team": {
-      "id": "fd-397",
-      "api_id": 397,
-      "name": "Brighton & Hove Albion FC",
-      "short": "BHA"
-    },
-    "away_team": {
-      "id": "fd-73",
-      "api_id": 73,
-      "name": "Tottenham Hotspur FC",
-      "short": "TOT"
-    },
-    "home_score": null,
-    "away_score": null,
-    "actual_result": null
-  },
-  {
     "id": "560800",
     "league_id": "pl",
     "competition_code": "PL",
@@ -10606,6 +10494,34 @@
       "api_id": 58,
       "name": "Aston Villa FC",
       "short": "AVL"
+    },
+    "home_score": null,
+    "away_score": null,
+    "actual_result": null
+  },
+  {
+    "id": "560792",
+    "league_id": "pl",
+    "competition_code": "PL",
+    "competition_name": "Premier League",
+    "season_id": 2502,
+    "season_start": "2026-08-21",
+    "season_end": "2027-05-30",
+    "matchday": 26,
+    "stage": "REGULAR_SEASON",
+    "status": "TIMED",
+    "kickoff": "2027-02-20T17:30:00Z",
+    "home_team": {
+      "id": "fd-65",
+      "api_id": 65,
+      "name": "Manchester City FC",
+      "short": "MCI"
+    },
+    "away_team": {
+      "id": "fd-67",
+      "api_id": 67,
+      "name": "Newcastle United FC",
+      "short": "NEW"
     },
     "home_score": null,
     "away_score": null,
@@ -11200,6 +11116,34 @@
     "actual_result": null
   },
   {
+    "id": "560796",
+    "league_id": "pl",
+    "competition_code": "PL",
+    "competition_name": "Premier League",
+    "season_id": 2502,
+    "season_start": "2026-08-21",
+    "season_end": "2027-05-30",
+    "matchday": 26,
+    "stage": "REGULAR_SEASON",
+    "status": "TIMED",
+    "kickoff": "2027-02-21T14:00:00Z",
+    "home_team": {
+      "id": "fd-64",
+      "api_id": 64,
+      "name": "Liverpool FC",
+      "short": "LIV"
+    },
+    "away_team": {
+      "id": "fd-322",
+      "api_id": 322,
+      "name": "Hull City AFC",
+      "short": "HUL"
+    },
+    "home_score": null,
+    "away_score": null,
+    "actual_result": null
+  },
+  {
     "id": "565967",
     "league_id": "bundesliga",
     "competition_code": "BL1",
@@ -11222,6 +11166,34 @@
       "api_id": 1,
       "name": "1. FC Köln",
       "short": "KOE"
+    },
+    "home_score": null,
+    "away_score": null,
+    "actual_result": null
+  },
+  {
+    "id": "560798",
+    "league_id": "pl",
+    "competition_code": "PL",
+    "competition_name": "Premier League",
+    "season_id": 2502,
+    "season_start": "2026-08-21",
+    "season_end": "2027-05-30",
+    "matchday": 26,
+    "stage": "REGULAR_SEASON",
+    "status": "TIMED",
+    "kickoff": "2027-02-21T16:30:00Z",
+    "home_team": {
+      "id": "fd-351",
+      "api_id": 351,
+      "name": "Nottingham Forest FC",
+      "short": "NOT"
+    },
+    "away_team": {
+      "id": "fd-66",
+      "api_id": 66,
+      "name": "Manchester United FC",
+      "short": "MUN"
     },
     "home_score": null,
     "away_score": null,
@@ -11278,6 +11250,62 @@
       "api_id": 15,
       "name": "1. FSV Mainz 05",
       "short": "M05"
+    },
+    "home_score": null,
+    "away_score": null,
+    "actual_result": null
+  },
+  {
+    "id": "560799",
+    "league_id": "pl",
+    "competition_code": "PL",
+    "competition_name": "Premier League",
+    "season_id": 2502,
+    "season_start": "2026-08-21",
+    "season_end": "2027-05-30",
+    "matchday": 26,
+    "stage": "REGULAR_SEASON",
+    "status": "TIMED",
+    "kickoff": "2027-02-22T20:00:00Z",
+    "home_team": {
+      "id": "fd-397",
+      "api_id": 397,
+      "name": "Brighton & Hove Albion FC",
+      "short": "BHA"
+    },
+    "away_team": {
+      "id": "fd-73",
+      "api_id": 73,
+      "name": "Tottenham Hotspur FC",
+      "short": "TOT"
+    },
+    "home_score": null,
+    "away_score": null,
+    "actual_result": null
+  },
+  {
+    "id": "560807",
+    "league_id": "pl",
+    "competition_code": "PL",
+    "competition_name": "Premier League",
+    "season_id": 2502,
+    "season_start": "2026-08-21",
+    "season_end": "2027-05-30",
+    "matchday": 27,
+    "stage": "REGULAR_SEASON",
+    "status": "TIMED",
+    "kickoff": "2027-02-26T20:00:00Z",
+    "home_team": {
+      "id": "fd-63",
+      "api_id": 63,
+      "name": "Fulham FC",
+      "short": "FUL"
+    },
+    "away_team": {
+      "id": "fd-341",
+      "api_id": 341,
+      "name": "Leeds United FC",
+      "short": "LEE"
     },
     "home_score": null,
     "away_score": null,
@@ -11760,6 +11788,34 @@
     "actual_result": null
   },
   {
+    "id": "560811",
+    "league_id": "pl",
+    "competition_code": "PL",
+    "competition_name": "Premier League",
+    "season_id": 2502,
+    "season_start": "2026-08-21",
+    "season_end": "2027-05-30",
+    "matchday": 27,
+    "stage": "REGULAR_SEASON",
+    "status": "TIMED",
+    "kickoff": "2027-02-27T12:30:00Z",
+    "home_team": {
+      "id": "fd-322",
+      "api_id": 322,
+      "name": "Hull City AFC",
+      "short": "HUL"
+    },
+    "away_team": {
+      "id": "fd-65",
+      "api_id": 65,
+      "name": "Manchester City FC",
+      "short": "MCI"
+    },
+    "home_score": null,
+    "away_score": null,
+    "actual_result": null
+  },
+  {
     "id": "560802",
     "league_id": "pl",
     "competition_code": "PL",
@@ -11782,34 +11838,6 @@
       "api_id": 71,
       "name": "Sunderland AFC",
       "short": "SUN"
-    },
-    "home_score": null,
-    "away_score": null,
-    "actual_result": null
-  },
-  {
-    "id": "560803",
-    "league_id": "pl",
-    "competition_code": "PL",
-    "competition_name": "Premier League",
-    "season_id": 2502,
-    "season_start": "2026-08-21",
-    "season_end": "2027-05-30",
-    "matchday": 27,
-    "stage": "REGULAR_SEASON",
-    "status": "TIMED",
-    "kickoff": "2027-02-27T15:00:00Z",
-    "home_team": {
-      "id": "fd-66",
-      "api_id": 66,
-      "name": "Manchester United FC",
-      "short": "MUN"
-    },
-    "away_team": {
-      "id": "fd-57",
-      "api_id": 57,
-      "name": "Arsenal FC",
-      "short": "ARS"
     },
     "home_score": null,
     "away_score": null,
@@ -11900,90 +11928,6 @@
     "actual_result": null
   },
   {
-    "id": "560807",
-    "league_id": "pl",
-    "competition_code": "PL",
-    "competition_name": "Premier League",
-    "season_id": 2502,
-    "season_start": "2026-08-21",
-    "season_end": "2027-05-30",
-    "matchday": 27,
-    "stage": "REGULAR_SEASON",
-    "status": "TIMED",
-    "kickoff": "2027-02-27T15:00:00Z",
-    "home_team": {
-      "id": "fd-63",
-      "api_id": 63,
-      "name": "Fulham FC",
-      "short": "FUL"
-    },
-    "away_team": {
-      "id": "fd-341",
-      "api_id": 341,
-      "name": "Leeds United FC",
-      "short": "LEE"
-    },
-    "home_score": null,
-    "away_score": null,
-    "actual_result": null
-  },
-  {
-    "id": "560808",
-    "league_id": "pl",
-    "competition_code": "PL",
-    "competition_name": "Premier League",
-    "season_id": 2502,
-    "season_start": "2026-08-21",
-    "season_end": "2027-05-30",
-    "matchday": 27,
-    "stage": "REGULAR_SEASON",
-    "status": "TIMED",
-    "kickoff": "2027-02-27T15:00:00Z",
-    "home_team": {
-      "id": "fd-58",
-      "api_id": 58,
-      "name": "Aston Villa FC",
-      "short": "AVL"
-    },
-    "away_team": {
-      "id": "fd-61",
-      "api_id": 61,
-      "name": "Chelsea FC",
-      "short": "CHE"
-    },
-    "home_score": null,
-    "away_score": null,
-    "actual_result": null
-  },
-  {
-    "id": "560809",
-    "league_id": "pl",
-    "competition_code": "PL",
-    "competition_name": "Premier League",
-    "season_id": 2502,
-    "season_start": "2026-08-21",
-    "season_end": "2027-05-30",
-    "matchday": 27,
-    "stage": "REGULAR_SEASON",
-    "status": "TIMED",
-    "kickoff": "2027-02-27T15:00:00Z",
-    "home_team": {
-      "id": "fd-73",
-      "api_id": 73,
-      "name": "Tottenham Hotspur FC",
-      "short": "TOT"
-    },
-    "away_team": {
-      "id": "fd-64",
-      "api_id": 64,
-      "name": "Liverpool FC",
-      "short": "LIV"
-    },
-    "home_score": null,
-    "away_score": null,
-    "actual_result": null
-  },
-  {
     "id": "560810",
     "league_id": "pl",
     "competition_code": "PL",
@@ -12012,7 +11956,7 @@
     "actual_result": null
   },
   {
-    "id": "560811",
+    "id": "560809",
     "league_id": "pl",
     "competition_code": "PL",
     "competition_name": "Premier League",
@@ -12022,18 +11966,18 @@
     "matchday": 27,
     "stage": "REGULAR_SEASON",
     "status": "TIMED",
-    "kickoff": "2027-02-27T15:00:00Z",
+    "kickoff": "2027-02-27T17:30:00Z",
     "home_team": {
-      "id": "fd-322",
-      "api_id": 322,
-      "name": "Hull City AFC",
-      "short": "HUL"
+      "id": "fd-73",
+      "api_id": 73,
+      "name": "Tottenham Hotspur FC",
+      "short": "TOT"
     },
     "away_team": {
-      "id": "fd-65",
-      "api_id": 65,
-      "name": "Manchester City FC",
-      "short": "MCI"
+      "id": "fd-64",
+      "api_id": 64,
+      "name": "Liverpool FC",
+      "short": "LIV"
     },
     "home_score": null,
     "away_score": null,
@@ -12594,6 +12538,62 @@
       "api_id": 113,
       "name": "SSC Napoli",
       "short": "NAP"
+    },
+    "home_score": null,
+    "away_score": null,
+    "actual_result": null
+  },
+  {
+    "id": "560808",
+    "league_id": "pl",
+    "competition_code": "PL",
+    "competition_name": "Premier League",
+    "season_id": 2502,
+    "season_start": "2026-08-21",
+    "season_end": "2027-05-30",
+    "matchday": 27,
+    "stage": "REGULAR_SEASON",
+    "status": "TIMED",
+    "kickoff": "2027-02-28T14:00:00Z",
+    "home_team": {
+      "id": "fd-58",
+      "api_id": 58,
+      "name": "Aston Villa FC",
+      "short": "AVL"
+    },
+    "away_team": {
+      "id": "fd-61",
+      "api_id": 61,
+      "name": "Chelsea FC",
+      "short": "CHE"
+    },
+    "home_score": null,
+    "away_score": null,
+    "actual_result": null
+  },
+  {
+    "id": "560803",
+    "league_id": "pl",
+    "competition_code": "PL",
+    "competition_name": "Premier League",
+    "season_id": 2502,
+    "season_start": "2026-08-21",
+    "season_end": "2027-05-30",
+    "matchday": 27,
+    "stage": "REGULAR_SEASON",
+    "status": "TIMED",
+    "kickoff": "2027-02-28T16:30:00Z",
+    "home_team": {
+      "id": "fd-66",
+      "api_id": 66,
+      "name": "Manchester United FC",
+      "short": "MUN"
+    },
+    "away_team": {
+      "id": "fd-57",
+      "api_id": 57,
+      "name": "Arsenal FC",
+      "short": "ARS"
     },
     "home_score": null,
     "away_score": null,
