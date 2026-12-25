@@ -1,5 +1,36 @@
 [
   {
+    "id": "564804",
+    "league_id": "laliga",
+    "league_name": "La Liga",
+    "kickoff": "2027-01-03T20:00:00Z",
+    "home_team": {
+      "id": "fd-558",
+      "api_id": 558,
+      "name": "RC Celta de Vigo",
+      "short": "CEL",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-560",
+      "api_id": 560,
+      "name": "RC Deportivo La Coruña",
+      "short": "DEP",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "home_win_probability": 38.8,
+    "draw_probability": 40.8,
+    "away_win_probability": 20.4,
+    "predicted_result": "Draw",
+    "confidence": "Low",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845975+00:00"
+  },
+  {
     "id": "559585",
     "league_id": "ligue1",
     "league_name": "Ligue 1",
@@ -27,8 +58,132 @@
     "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261224",
-    "recorded_at": "2026-12-24T06:42:45.679390+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845970+00:00"
+  },
+  {
+    "id": "558477",
+    "league_id": "seriea",
+    "league_name": "Serie A",
+    "kickoff": "2027-01-03T19:45:00Z",
+    "home_team": {
+      "id": "fd-103",
+      "api_id": 103,
+      "name": "Bologna FC 1909",
+      "short": "BOL",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-109",
+      "api_id": 109,
+      "name": "Juventus FC",
+      "short": "JUV",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "home_win_probability": 26.3,
+    "draw_probability": 33.3,
+    "away_win_probability": 40.4,
+    "predicted_result": "Away Win",
+    "confidence": "Low",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845966+00:00"
+  },
+  {
+    "id": "564801",
+    "league_id": "laliga",
+    "league_name": "La Liga",
+    "kickoff": "2027-01-03T17:30:00Z",
+    "home_team": {
+      "id": "fd-5335",
+      "api_id": 5335,
+      "name": "Real Racing Club de Santander",
+      "short": "SAN",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-77",
+      "api_id": 77,
+      "name": "Athletic Club",
+      "short": "ATH",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "home_win_probability": 30.6,
+    "draw_probability": 38.6,
+    "away_win_probability": 30.8,
+    "predicted_result": "Draw",
+    "confidence": "Low",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845957+00:00"
+  },
+  {
+    "id": "564802",
+    "league_id": "laliga",
+    "league_name": "La Liga",
+    "kickoff": "2027-01-03T17:30:00Z",
+    "home_team": {
+      "id": "fd-84",
+      "api_id": 84,
+      "name": "Málaga CF",
+      "short": "MAL",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-285",
+      "api_id": 285,
+      "name": "Elche CF",
+      "short": "ELC",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "home_win_probability": 25.5,
+    "draw_probability": 33.4,
+    "away_win_probability": 41.0,
+    "predicted_result": "Away Win",
+    "confidence": "Low",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845962+00:00"
+  },
+  {
+    "id": "558472",
+    "league_id": "seriea",
+    "league_name": "Serie A",
+    "kickoff": "2027-01-03T17:00:00Z",
+    "home_team": {
+      "id": "fd-112",
+      "api_id": 112,
+      "name": "Parma Calcio 1913",
+      "short": "PAR",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-113",
+      "api_id": 113,
+      "name": "SSC Napoli",
+      "short": "NAP",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "home_win_probability": 18.5,
+    "draw_probability": 30.9,
+    "away_win_probability": 50.6,
+    "predicted_result": "Away Win",
+    "confidence": "Medium",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845952+00:00"
   },
   {
     "id": "559591",
@@ -58,8 +213,8 @@
     "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261224",
-    "recorded_at": "2026-12-24T06:42:45.679375+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845943+00:00"
   },
   {
     "id": "559593",
@@ -89,8 +244,39 @@
     "confidence": "High",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261224",
-    "recorded_at": "2026-12-24T06:42:45.679380+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845947+00:00"
+  },
+  {
+    "id": "564798",
+    "league_id": "laliga",
+    "league_name": "La Liga",
+    "kickoff": "2027-01-03T15:15:00Z",
+    "home_team": {
+      "id": "fd-86",
+      "api_id": 86,
+      "name": "Real Madrid CF",
+      "short": "RMA",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-82",
+      "api_id": 82,
+      "name": "Getafe CF",
+      "short": "GET",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "home_win_probability": 60.1,
+    "draw_probability": 19.0,
+    "away_win_probability": 20.8,
+    "predicted_result": "Home Win",
+    "confidence": "High",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845938+00:00"
   },
   {
     "id": "559586",
@@ -120,8 +306,132 @@
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261224",
-    "recorded_at": "2026-12-24T06:42:45.679369+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845930+00:00"
+  },
+  {
+    "id": "558469",
+    "league_id": "seriea",
+    "league_name": "Serie A",
+    "kickoff": "2027-01-03T14:00:00Z",
+    "home_team": {
+      "id": "fd-115",
+      "api_id": 115,
+      "name": "Udinese Calcio",
+      "short": "UDI",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-102",
+      "api_id": 102,
+      "name": "Atalanta BC",
+      "short": "ATA",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "home_win_probability": 25.3,
+    "draw_probability": 25.3,
+    "away_win_probability": 49.3,
+    "predicted_result": "Away Win",
+    "confidence": "High",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845921+00:00"
+  },
+  {
+    "id": "558470",
+    "league_id": "seriea",
+    "league_name": "Serie A",
+    "kickoff": "2027-01-03T14:00:00Z",
+    "home_team": {
+      "id": "fd-7397",
+      "api_id": 7397,
+      "name": "Como 1907",
+      "short": "COM",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-5890",
+      "api_id": 5890,
+      "name": "US Lecce",
+      "short": "USL",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "home_win_probability": 68.1,
+    "draw_probability": 14.9,
+    "away_win_probability": 17.1,
+    "predicted_result": "Home Win",
+    "confidence": "High",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845925+00:00"
+  },
+  {
+    "id": "564806",
+    "league_id": "laliga",
+    "league_name": "La Liga",
+    "kickoff": "2027-01-03T13:00:00Z",
+    "home_team": {
+      "id": "fd-94",
+      "api_id": 94,
+      "name": "Villarreal CF",
+      "short": "VIL",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-559",
+      "api_id": 559,
+      "name": "Sevilla FC",
+      "short": "SEV",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "home_win_probability": 45.9,
+    "draw_probability": 23.7,
+    "away_win_probability": 30.4,
+    "predicted_result": "Home Win",
+    "confidence": "Medium",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845916+00:00"
+  },
+  {
+    "id": "558476",
+    "league_id": "seriea",
+    "league_name": "Serie A",
+    "kickoff": "2027-01-03T11:30:00Z",
+    "home_team": {
+      "id": "fd-108",
+      "api_id": 108,
+      "name": "FC Internazionale Milano",
+      "short": "INT",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-471",
+      "api_id": 471,
+      "name": "US Sassuolo Calcio",
+      "short": "SAS",
+      "league_id": "seriea",
+      "color": "#334155"
+    },
+    "home_win_probability": 45.4,
+    "draw_probability": 40.9,
+    "away_win_probability": 13.7,
+    "predicted_result": "Home Win",
+    "confidence": "Low",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845910+00:00"
   },
   {
     "id": "559588",
@@ -151,8 +461,8 @@
     "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261224",
-    "recorded_at": "2026-12-24T06:42:45.679346+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845889+00:00"
   },
   {
     "id": "559589",
@@ -182,8 +492,8 @@
     "confidence": "High",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261224",
-    "recorded_at": "2026-12-24T06:42:45.679351+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845894+00:00"
   },
   {
     "id": "559590",
@@ -213,8 +523,8 @@
     "confidence": "High",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261224",
-    "recorded_at": "2026-12-24T06:42:45.679355+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845898+00:00"
   },
   {
     "id": "559592",
@@ -244,8 +554,8 @@
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261224",
-    "recorded_at": "2026-12-24T06:42:45.679360+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845902+00:00"
   },
   {
     "id": "564805",
@@ -274,9 +584,9 @@
     "predicted_result": "Away Win",
     "confidence": "High",
     "data_quality": "full_history",
-    "history_source": "initial_prediction",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261224",
-    "recorded_at": "2026-12-24T06:42:45.679342+00:00"
+    "history_source": "model_version_refresh",
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845885+00:00"
   },
   {
     "id": "558475",
@@ -305,9 +615,9 @@
     "predicted_result": "Away Win",
     "confidence": "Medium",
     "data_quality": "full_history",
-    "history_source": "initial_prediction",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261224",
-    "recorded_at": "2026-12-24T06:42:45.679337+00:00"
+    "history_source": "model_version_refresh",
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845880+00:00"
   },
   {
     "id": "564799",
@@ -336,9 +646,9 @@
     "predicted_result": "Home Win",
     "confidence": "Medium",
     "data_quality": "full_history",
-    "history_source": "initial_prediction",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261224",
-    "recorded_at": "2026-12-24T06:42:45.679332+00:00"
+    "history_source": "model_version_refresh",
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845875+00:00"
   },
   {
     "id": "558471",
@@ -367,9 +677,9 @@
     "predicted_result": "Home Win",
     "confidence": "High",
     "data_quality": "full_history",
-    "history_source": "initial_prediction",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261224",
-    "recorded_at": "2026-12-24T06:42:45.679327+00:00"
+    "history_source": "model_version_refresh",
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845871+00:00"
   },
   {
     "id": "559587",
@@ -399,8 +709,8 @@
     "confidence": "High",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261224",
-    "recorded_at": "2026-12-24T06:42:45.679321+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845866+00:00"
   },
   {
     "id": "564800",
@@ -429,9 +739,9 @@
     "predicted_result": "Draw",
     "confidence": "Medium",
     "data_quality": "full_history",
-    "history_source": "initial_prediction",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261224",
-    "recorded_at": "2026-12-24T06:42:45.679317+00:00"
+    "history_source": "model_version_refresh",
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845862+00:00"
   },
   {
     "id": "558474",
@@ -460,9 +770,9 @@
     "predicted_result": "Away Win",
     "confidence": "Low",
     "data_quality": "full_history",
-    "history_source": "initial_prediction",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261224",
-    "recorded_at": "2026-12-24T06:42:45.679305+00:00"
+    "history_source": "model_version_refresh",
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845853+00:00"
   },
   {
     "id": "558478",
@@ -491,9 +801,9 @@
     "predicted_result": "Away Win",
     "confidence": "High",
     "data_quality": "full_history",
-    "history_source": "initial_prediction",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261224",
-    "recorded_at": "2026-12-24T06:42:45.679310+00:00"
+    "history_source": "model_version_refresh",
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845858+00:00"
   },
   {
     "id": "564807",
@@ -522,9 +832,9 @@
     "predicted_result": "Away Win",
     "confidence": "Low",
     "data_quality": "full_history",
-    "history_source": "initial_prediction",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261224",
-    "recorded_at": "2026-12-24T06:42:45.679299+00:00"
+    "history_source": "model_version_refresh",
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845849+00:00"
   },
   {
     "id": "558473",
@@ -553,9 +863,9 @@
     "predicted_result": "Home Win",
     "confidence": "Low",
     "data_quality": "full_history",
-    "history_source": "initial_prediction",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261224",
-    "recorded_at": "2026-12-24T06:42:45.679293+00:00"
+    "history_source": "model_version_refresh",
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845844+00:00"
   },
   {
     "id": "560704",
@@ -585,8 +895,8 @@
     "confidence": "High",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261224",
-    "recorded_at": "2026-12-24T06:42:45.679283+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845839+00:00"
   },
   {
     "id": "560703",
@@ -616,8 +926,8 @@
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261224",
-    "recorded_at": "2026-12-24T06:42:45.679277+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845834+00:00"
   },
   {
     "id": "560706",
@@ -647,8 +957,8 @@
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261224",
-    "recorded_at": "2026-12-24T06:42:45.679270+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845828+00:00"
   },
   {
     "id": "560707",
@@ -678,8 +988,8 @@
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261224",
-    "recorded_at": "2026-12-24T06:42:45.679259+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845816+00:00"
   },
   {
     "id": "560710",
@@ -709,8 +1019,8 @@
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261224",
-    "recorded_at": "2026-12-24T06:42:45.679254+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845811+00:00"
   },
   {
     "id": "560705",
@@ -740,8 +1050,8 @@
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261224",
-    "recorded_at": "2026-12-24T06:42:45.679230+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845787+00:00"
   },
   {
     "id": "560708",
@@ -771,8 +1081,8 @@
     "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261224",
-    "recorded_at": "2026-12-24T06:42:45.679237+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845795+00:00"
   },
   {
     "id": "560709",
@@ -802,8 +1112,8 @@
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261224",
-    "recorded_at": "2026-12-24T06:42:45.679243+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845801+00:00"
   },
   {
     "id": "560711",
@@ -833,8 +1143,8 @@
     "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261224",
-    "recorded_at": "2026-12-24T06:42:45.679249+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845806+00:00"
   },
   {
     "id": "560702",
@@ -864,8 +1174,8 @@
     "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261224",
-    "recorded_at": "2026-12-24T06:42:45.679211+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
+    "recorded_at": "2026-12-25T06:57:36.845772+00:00"
   },
   {
     "id": "560701",
