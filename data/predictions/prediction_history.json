@@ -1,5 +1,36 @@
 [
   {
+    "id": "564803",
+    "league_id": "laliga",
+    "league_name": "La Liga",
+    "kickoff": "2027-01-04T20:00:00Z",
+    "home_team": {
+      "id": "fd-90",
+      "api_id": 90,
+      "name": "Real Betis Balompié",
+      "short": "BET",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-263",
+      "api_id": 263,
+      "name": "Deportivo Alavés",
+      "short": "ALA",
+      "league_id": "laliga",
+      "color": "#334155"
+    },
+    "home_win_probability": 52.6,
+    "draw_probability": 30.8,
+    "away_win_probability": 16.6,
+    "predicted_result": "Home Win",
+    "confidence": "High",
+    "data_quality": "full_history",
+    "history_source": "initial_prediction",
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.116034+00:00"
+  },
+  {
     "id": "564804",
     "league_id": "laliga",
     "league_name": "La Liga",
@@ -26,9 +57,9 @@
     "predicted_result": "Draw",
     "confidence": "Low",
     "data_quality": "full_history",
-    "history_source": "initial_prediction",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845975+00:00"
+    "history_source": "model_version_refresh",
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.116026+00:00"
   },
   {
     "id": "559585",
@@ -58,8 +89,8 @@
     "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845970+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.116022+00:00"
   },
   {
     "id": "558477",
@@ -88,9 +119,9 @@
     "predicted_result": "Away Win",
     "confidence": "Low",
     "data_quality": "full_history",
-    "history_source": "initial_prediction",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845966+00:00"
+    "history_source": "model_version_refresh",
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.116017+00:00"
   },
   {
     "id": "564801",
@@ -119,9 +150,9 @@
     "predicted_result": "Draw",
     "confidence": "Low",
     "data_quality": "full_history",
-    "history_source": "initial_prediction",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845957+00:00"
+    "history_source": "model_version_refresh",
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.116008+00:00"
   },
   {
     "id": "564802",
@@ -150,9 +181,9 @@
     "predicted_result": "Away Win",
     "confidence": "Low",
     "data_quality": "full_history",
-    "history_source": "initial_prediction",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845962+00:00"
+    "history_source": "model_version_refresh",
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.116013+00:00"
   },
   {
     "id": "558472",
@@ -181,9 +212,9 @@
     "predicted_result": "Away Win",
     "confidence": "Medium",
     "data_quality": "full_history",
-    "history_source": "initial_prediction",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845952+00:00"
+    "history_source": "model_version_refresh",
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.116003+00:00"
   },
   {
     "id": "559591",
@@ -213,8 +244,8 @@
     "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845943+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115995+00:00"
   },
   {
     "id": "559593",
@@ -244,8 +275,8 @@
     "confidence": "High",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845947+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115999+00:00"
   },
   {
     "id": "564798",
@@ -274,9 +305,9 @@
     "predicted_result": "Home Win",
     "confidence": "High",
     "data_quality": "full_history",
-    "history_source": "initial_prediction",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845938+00:00"
+    "history_source": "model_version_refresh",
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115991+00:00"
   },
   {
     "id": "559586",
@@ -306,8 +337,8 @@
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845930+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115986+00:00"
   },
   {
     "id": "558469",
@@ -336,9 +367,9 @@
     "predicted_result": "Away Win",
     "confidence": "High",
     "data_quality": "full_history",
-    "history_source": "initial_prediction",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845921+00:00"
+    "history_source": "model_version_refresh",
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115978+00:00"
   },
   {
     "id": "558470",
@@ -367,9 +398,9 @@
     "predicted_result": "Home Win",
     "confidence": "High",
     "data_quality": "full_history",
-    "history_source": "initial_prediction",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845925+00:00"
+    "history_source": "model_version_refresh",
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115982+00:00"
   },
   {
     "id": "564806",
@@ -398,9 +429,9 @@
     "predicted_result": "Home Win",
     "confidence": "Medium",
     "data_quality": "full_history",
-    "history_source": "initial_prediction",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845916+00:00"
+    "history_source": "model_version_refresh",
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115973+00:00"
   },
   {
     "id": "558476",
@@ -429,9 +460,9 @@
     "predicted_result": "Home Win",
     "confidence": "Low",
     "data_quality": "full_history",
-    "history_source": "initial_prediction",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845910+00:00"
+    "history_source": "model_version_refresh",
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115968+00:00"
   },
   {
     "id": "559588",
@@ -461,8 +492,8 @@
     "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845889+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115951+00:00"
   },
   {
     "id": "559589",
@@ -492,8 +523,8 @@
     "confidence": "High",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845894+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115955+00:00"
   },
   {
     "id": "559590",
@@ -523,8 +554,8 @@
     "confidence": "High",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845898+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115960+00:00"
   },
   {
     "id": "559592",
@@ -554,8 +585,8 @@
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845902+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115964+00:00"
   },
   {
     "id": "564805",
@@ -585,8 +616,8 @@
     "confidence": "High",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845885+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115947+00:00"
   },
   {
     "id": "558475",
@@ -616,8 +647,8 @@
     "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845880+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115942+00:00"
   },
   {
     "id": "564799",
@@ -647,8 +678,8 @@
     "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845875+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115937+00:00"
   },
   {
     "id": "558471",
@@ -678,8 +709,8 @@
     "confidence": "High",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845871+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115933+00:00"
   },
   {
     "id": "559587",
@@ -709,8 +740,8 @@
     "confidence": "High",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845866+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115928+00:00"
   },
   {
     "id": "564800",
@@ -740,8 +771,8 @@
     "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845862+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115924+00:00"
   },
   {
     "id": "558474",
@@ -771,8 +802,8 @@
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845853+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115915+00:00"
   },
   {
     "id": "558478",
@@ -802,8 +833,8 @@
     "confidence": "High",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845858+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115920+00:00"
   },
   {
     "id": "564807",
@@ -833,8 +864,8 @@
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845849+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115910+00:00"
   },
   {
     "id": "558473",
@@ -864,8 +895,8 @@
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845844+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115905+00:00"
   },
   {
     "id": "560704",
@@ -895,8 +926,8 @@
     "confidence": "High",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845839+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115900+00:00"
   },
   {
     "id": "560703",
@@ -926,8 +957,8 @@
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845834+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115895+00:00"
   },
   {
     "id": "560706",
@@ -957,8 +988,8 @@
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845828+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115888+00:00"
   },
   {
     "id": "560707",
@@ -988,8 +1019,8 @@
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845816+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115877+00:00"
   },
   {
     "id": "560710",
@@ -1019,8 +1050,8 @@
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845811+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115872+00:00"
   },
   {
     "id": "560705",
@@ -1050,8 +1081,8 @@
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845787+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115848+00:00"
   },
   {
     "id": "560708",
@@ -1081,8 +1112,8 @@
     "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845795+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115855+00:00"
   },
   {
     "id": "560709",
@@ -1112,8 +1143,8 @@
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845801+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115861+00:00"
   },
   {
     "id": "560711",
@@ -1143,8 +1174,8 @@
     "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845806+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115867+00:00"
   },
   {
     "id": "560702",
@@ -1174,8 +1205,8 @@
     "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20261225",
-    "recorded_at": "2026-12-25T06:57:36.845772+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20261226",
+    "recorded_at": "2026-12-26T06:37:09.115830+00:00"
   },
   {
     "id": "560701",
