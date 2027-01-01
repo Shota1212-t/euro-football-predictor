@@ -1,7 +1,7 @@
 {
   "model_name": "LightGBM",
-  "model_version": "lightgbm_no_odds_temperature_v3_20261231",
-  "trained_at": "2026-12-31T07:17:28.852254+00:00",
+  "model_version": "lightgbm_no_odds_temperature_v3_20270101",
+  "trained_at": "2027-01-01T07:37:47.617493+00:00",
   "production_variant": "no_odds",
   "production_calibration": "temperature_scaling",
   "selection_reason": "Legacy features vs legacy+Elo difference+league dummies, both temperature-calibrated on the calibration half of validation and selected by log loss on the selection half. The test set is not used for selection. Production model is refit on all data with the fitted temperature; reported metrics are the pre-refit model's chronological holdout test results.",
