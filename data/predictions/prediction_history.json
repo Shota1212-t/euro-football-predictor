@@ -20,15 +20,15 @@
       "league_id": "bundesliga",
       "color": "#334155"
     },
-    "home_win_probability": 14.7,
-    "draw_probability": 30.4,
-    "away_win_probability": 54.8,
+    "home_win_probability": 13.6,
+    "draw_probability": 31.8,
+    "away_win_probability": 54.6,
     "predicted_result": "Away Win",
     "confidence": "High",
     "data_quality": "full_history",
-    "history_source": "initial_prediction",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060518+00:00"
+    "history_source": "model_version_refresh",
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418262+00:00"
   },
   {
     "id": "565909",
@@ -51,15 +51,15 @@
       "league_id": "bundesliga",
       "color": "#334155"
     },
-    "home_win_probability": 46.1,
-    "draw_probability": 37.4,
-    "away_win_probability": 16.4,
+    "home_win_probability": 45.8,
+    "draw_probability": 38.8,
+    "away_win_probability": 15.4,
     "predicted_result": "Home Win",
     "confidence": "Low",
     "data_quality": "full_history",
-    "history_source": "initial_prediction",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060513+00:00"
+    "history_source": "model_version_refresh",
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418258+00:00"
   },
   {
     "id": "565907",
@@ -82,15 +82,15 @@
       "league_id": "bundesliga",
       "color": "#334155"
     },
-    "home_win_probability": 21.6,
-    "draw_probability": 46.9,
-    "away_win_probability": 31.5,
+    "home_win_probability": 22.8,
+    "draw_probability": 42.4,
+    "away_win_probability": 34.7,
     "predicted_result": "Draw",
-    "confidence": "Medium",
+    "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060504+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418254+00:00"
   },
   {
     "id": "565902",
@@ -113,15 +113,15 @@
       "league_id": "bundesliga",
       "color": "#334155"
     },
-    "home_win_probability": 53.5,
-    "draw_probability": 29.5,
-    "away_win_probability": 17.0,
+    "home_win_probability": 50.6,
+    "draw_probability": 30.7,
+    "away_win_probability": 18.7,
     "predicted_result": "Home Win",
-    "confidence": "High",
+    "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060484+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418237+00:00"
   },
   {
     "id": "565904",
@@ -144,15 +144,15 @@
       "league_id": "bundesliga",
       "color": "#334155"
     },
-    "home_win_probability": 26.2,
-    "draw_probability": 31.8,
-    "away_win_probability": 42.0,
+    "home_win_probability": 24.8,
+    "draw_probability": 30.2,
+    "away_win_probability": 44.9,
     "predicted_result": "Away Win",
     "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060488+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418240+00:00"
   },
   {
     "id": "565905",
@@ -175,15 +175,15 @@
       "league_id": "bundesliga",
       "color": "#334155"
     },
-    "home_win_probability": 38.1,
-    "draw_probability": 41.2,
-    "away_win_probability": 20.8,
+    "home_win_probability": 38.4,
+    "draw_probability": 40.3,
+    "away_win_probability": 21.3,
     "predicted_result": "Draw",
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060493+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418244+00:00"
   },
   {
     "id": "565906",
@@ -206,15 +206,15 @@
       "league_id": "bundesliga",
       "color": "#334155"
     },
-    "home_win_probability": 39.8,
-    "draw_probability": 38.8,
-    "away_win_probability": 21.4,
-    "predicted_result": "Home Win",
+    "home_win_probability": 38.3,
+    "draw_probability": 40.2,
+    "away_win_probability": 21.6,
+    "predicted_result": "Draw",
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060497+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418247+00:00"
   },
   {
     "id": "565910",
@@ -237,15 +237,15 @@
       "league_id": "bundesliga",
       "color": "#334155"
     },
-    "home_win_probability": 28.6,
-    "draw_probability": 34.3,
-    "away_win_probability": 37.1,
+    "home_win_probability": 27.7,
+    "draw_probability": 32.5,
+    "away_win_probability": 39.8,
     "predicted_result": "Away Win",
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060501+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418251+00:00"
   },
   {
     "id": "565908",
@@ -268,15 +268,15 @@
       "league_id": "bundesliga",
       "color": "#334155"
     },
-    "home_win_probability": 62.4,
-    "draw_probability": 20.3,
-    "away_win_probability": 17.3,
+    "home_win_probability": 59.4,
+    "draw_probability": 22.0,
+    "away_win_probability": 18.6,
     "predicted_result": "Home Win",
     "confidence": "High",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060480+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418233+00:00"
   },
   {
     "id": "564803",
@@ -299,15 +299,15 @@
       "league_id": "laliga",
       "color": "#334155"
     },
-    "home_win_probability": 49.6,
-    "draw_probability": 31.7,
-    "away_win_probability": 18.8,
+    "home_win_probability": 49.8,
+    "draw_probability": 31.9,
+    "away_win_probability": 18.3,
     "predicted_result": "Home Win",
     "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060476+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418230+00:00"
   },
   {
     "id": "564804",
@@ -330,15 +330,15 @@
       "league_id": "laliga",
       "color": "#334155"
     },
-    "home_win_probability": 37.7,
-    "draw_probability": 39.8,
-    "away_win_probability": 22.5,
+    "home_win_probability": 36.8,
+    "draw_probability": 41.4,
+    "away_win_probability": 21.9,
     "predicted_result": "Draw",
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060471+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418227+00:00"
   },
   {
     "id": "559585",
@@ -361,15 +361,15 @@
       "league_id": "ligue1",
       "color": "#334155"
     },
-    "home_win_probability": 28.9,
-    "draw_probability": 26.4,
-    "away_win_probability": 44.7,
+    "home_win_probability": 29.7,
+    "draw_probability": 28.0,
+    "away_win_probability": 42.3,
     "predicted_result": "Away Win",
     "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060467+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418223+00:00"
   },
   {
     "id": "558477",
@@ -392,15 +392,15 @@
       "league_id": "seriea",
       "color": "#334155"
     },
-    "home_win_probability": 24.7,
-    "draw_probability": 36.3,
-    "away_win_probability": 38.9,
+    "home_win_probability": 26.0,
+    "draw_probability": 35.4,
+    "away_win_probability": 38.6,
     "predicted_result": "Away Win",
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060463+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418220+00:00"
   },
   {
     "id": "564801",
@@ -423,15 +423,15 @@
       "league_id": "laliga",
       "color": "#334155"
     },
-    "home_win_probability": 28.8,
-    "draw_probability": 39.8,
-    "away_win_probability": 31.5,
+    "home_win_probability": 28.7,
+    "draw_probability": 40.4,
+    "away_win_probability": 30.9,
     "predicted_result": "Draw",
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060455+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418213+00:00"
   },
   {
     "id": "564802",
@@ -454,15 +454,15 @@
       "league_id": "laliga",
       "color": "#334155"
     },
-    "home_win_probability": 26.6,
-    "draw_probability": 33.3,
-    "away_win_probability": 40.1,
+    "home_win_probability": 28.1,
+    "draw_probability": 31.4,
+    "away_win_probability": 40.5,
     "predicted_result": "Away Win",
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060459+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418217+00:00"
   },
   {
     "id": "558472",
@@ -485,15 +485,15 @@
       "league_id": "seriea",
       "color": "#334155"
     },
-    "home_win_probability": 20.0,
-    "draw_probability": 32.3,
-    "away_win_probability": 47.8,
+    "home_win_probability": 20.8,
+    "draw_probability": 30.5,
+    "away_win_probability": 48.7,
     "predicted_result": "Away Win",
     "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060451+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418210+00:00"
   },
   {
     "id": "560731",
@@ -516,15 +516,15 @@
       "league_id": "pl",
       "color": "#334155"
     },
-    "home_win_probability": 64.7,
-    "draw_probability": 19.5,
-    "away_win_probability": 15.8,
+    "home_win_probability": 64.9,
+    "draw_probability": 19.4,
+    "away_win_probability": 15.7,
     "predicted_result": "Home Win",
     "confidence": "High",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060447+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418207+00:00"
   },
   {
     "id": "559591",
@@ -547,15 +547,15 @@
       "league_id": "ligue1",
       "color": "#334155"
     },
-    "home_win_probability": 50.3,
-    "draw_probability": 28.8,
-    "away_win_probability": 21.0,
+    "home_win_probability": 50.1,
+    "draw_probability": 27.8,
+    "away_win_probability": 22.1,
     "predicted_result": "Home Win",
     "confidence": "High",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060439+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418200+00:00"
   },
   {
     "id": "559593",
@@ -578,15 +578,15 @@
       "league_id": "ligue1",
       "color": "#334155"
     },
-    "home_win_probability": 53.4,
-    "draw_probability": 29.4,
-    "away_win_probability": 17.2,
+    "home_win_probability": 49.2,
+    "draw_probability": 31.3,
+    "away_win_probability": 19.6,
     "predicted_result": "Home Win",
-    "confidence": "High",
+    "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060443+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418203+00:00"
   },
   {
     "id": "564798",
@@ -609,15 +609,15 @@
       "league_id": "laliga",
       "color": "#334155"
     },
-    "home_win_probability": 61.0,
-    "draw_probability": 18.7,
-    "away_win_probability": 20.3,
+    "home_win_probability": 56.9,
+    "draw_probability": 20.2,
+    "away_win_probability": 22.9,
     "predicted_result": "Home Win",
     "confidence": "High",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060435+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418197+00:00"
   },
   {
     "id": "559586",
@@ -640,15 +640,15 @@
       "league_id": "ligue1",
       "color": "#334155"
     },
-    "home_win_probability": 33.0,
-    "draw_probability": 29.7,
-    "away_win_probability": 37.3,
+    "home_win_probability": 33.2,
+    "draw_probability": 30.0,
+    "away_win_probability": 36.9,
     "predicted_result": "Away Win",
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060431+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418193+00:00"
   },
   {
     "id": "558469",
@@ -671,15 +671,15 @@
       "league_id": "seriea",
       "color": "#334155"
     },
-    "home_win_probability": 23.5,
-    "draw_probability": 28.2,
-    "away_win_probability": 48.3,
+    "home_win_probability": 24.3,
+    "draw_probability": 27.5,
+    "away_win_probability": 48.2,
     "predicted_result": "Away Win",
     "confidence": "High",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060423+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418186+00:00"
   },
   {
     "id": "558470",
@@ -702,15 +702,15 @@
       "league_id": "seriea",
       "color": "#334155"
     },
-    "home_win_probability": 65.1,
-    "draw_probability": 16.2,
-    "away_win_probability": 18.7,
+    "home_win_probability": 67.0,
+    "draw_probability": 16.9,
+    "away_win_probability": 16.1,
     "predicted_result": "Home Win",
     "confidence": "High",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060427+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418190+00:00"
   },
   {
     "id": "560728",
@@ -733,15 +733,15 @@
       "league_id": "pl",
       "color": "#334155"
     },
-    "home_win_probability": 43.3,
-    "draw_probability": 25.7,
-    "away_win_probability": 31.0,
+    "home_win_probability": 43.8,
+    "draw_probability": 24.9,
+    "away_win_probability": 31.3,
     "predicted_result": "Home Win",
     "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060419+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418183+00:00"
   },
   {
     "id": "564806",
@@ -764,15 +764,15 @@
       "league_id": "laliga",
       "color": "#334155"
     },
-    "home_win_probability": 42.5,
-    "draw_probability": 25.4,
-    "away_win_probability": 32.1,
+    "home_win_probability": 48.5,
+    "draw_probability": 23.2,
+    "away_win_probability": 28.3,
     "predicted_result": "Home Win",
-    "confidence": "Medium",
+    "confidence": "High",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060415+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418180+00:00"
   },
   {
     "id": "558476",
@@ -795,15 +795,15 @@
       "league_id": "seriea",
       "color": "#334155"
     },
-    "home_win_probability": 42.3,
-    "draw_probability": 41.3,
-    "away_win_probability": 16.4,
-    "predicted_result": "Home Win",
+    "home_win_probability": 41.8,
+    "draw_probability": 43.5,
+    "away_win_probability": 14.7,
+    "predicted_result": "Draw",
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060410+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418176+00:00"
   },
   {
     "id": "559588",
@@ -826,15 +826,15 @@
       "league_id": "ligue1",
       "color": "#334155"
     },
-    "home_win_probability": 31.7,
-    "draw_probability": 24.3,
-    "away_win_probability": 44.0,
+    "home_win_probability": 31.2,
+    "draw_probability": 23.0,
+    "away_win_probability": 45.8,
     "predicted_result": "Away Win",
     "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060381+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418163+00:00"
   },
   {
     "id": "559589",
@@ -857,15 +857,15 @@
       "league_id": "ligue1",
       "color": "#334155"
     },
-    "home_win_probability": 48.4,
-    "draw_probability": 30.3,
-    "away_win_probability": 21.3,
+    "home_win_probability": 47.6,
+    "draw_probability": 30.1,
+    "away_win_probability": 22.3,
     "predicted_result": "Home Win",
     "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060385+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418166+00:00"
   },
   {
     "id": "559590",
@@ -888,15 +888,15 @@
       "league_id": "ligue1",
       "color": "#334155"
     },
-    "home_win_probability": 50.7,
-    "draw_probability": 28.9,
-    "away_win_probability": 20.4,
+    "home_win_probability": 46.4,
+    "draw_probability": 30.0,
+    "away_win_probability": 23.6,
     "predicted_result": "Home Win",
-    "confidence": "High",
+    "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060389+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418170+00:00"
   },
   {
     "id": "559592",
@@ -919,15 +919,15 @@
       "league_id": "ligue1",
       "color": "#334155"
     },
-    "home_win_probability": 40.6,
-    "draw_probability": 31.8,
-    "away_win_probability": 27.6,
+    "home_win_probability": 39.9,
+    "draw_probability": 31.0,
+    "away_win_probability": 29.1,
     "predicted_result": "Home Win",
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060406+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418173+00:00"
   },
   {
     "id": "564805",
@@ -950,15 +950,15 @@
       "league_id": "laliga",
       "color": "#334155"
     },
-    "home_win_probability": 13.4,
-    "draw_probability": 23.1,
-    "away_win_probability": 63.5,
+    "home_win_probability": 15.6,
+    "draw_probability": 23.0,
+    "away_win_probability": 61.4,
     "predicted_result": "Away Win",
     "confidence": "High",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060377+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418159+00:00"
   },
   {
     "id": "558475",
@@ -981,15 +981,15 @@
       "league_id": "seriea",
       "color": "#334155"
     },
-    "home_win_probability": 12.7,
-    "draw_probability": 36.5,
-    "away_win_probability": 50.8,
+    "home_win_probability": 15.5,
+    "draw_probability": 35.8,
+    "away_win_probability": 48.7,
     "predicted_result": "Away Win",
     "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060373+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418156+00:00"
   },
   {
     "id": "564799",
@@ -1012,15 +1012,15 @@
       "league_id": "laliga",
       "color": "#334155"
     },
-    "home_win_probability": 41.1,
-    "draw_probability": 32.9,
-    "away_win_probability": 26.0,
+    "home_win_probability": 38.7,
+    "draw_probability": 35.3,
+    "away_win_probability": 26.1,
     "predicted_result": "Home Win",
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060368+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418153+00:00"
   },
   {
     "id": "560722",
@@ -1043,15 +1043,15 @@
       "league_id": "pl",
       "color": "#334155"
     },
-    "home_win_probability": 38.4,
-    "draw_probability": 27.2,
-    "away_win_probability": 34.3,
+    "home_win_probability": 38.8,
+    "draw_probability": 27.0,
+    "away_win_probability": 34.2,
     "predicted_result": "Home Win",
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060365+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418149+00:00"
   },
   {
     "id": "558471",
@@ -1074,15 +1074,15 @@
       "league_id": "seriea",
       "color": "#334155"
     },
-    "home_win_probability": 70.4,
-    "draw_probability": 16.4,
-    "away_win_probability": 13.2,
+    "home_win_probability": 69.4,
+    "draw_probability": 17.9,
+    "away_win_probability": 12.7,
     "predicted_result": "Home Win",
     "confidence": "High",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060360+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418146+00:00"
   },
   {
     "id": "559587",
@@ -1105,15 +1105,15 @@
       "league_id": "ligue1",
       "color": "#334155"
     },
-    "home_win_probability": 26.5,
-    "draw_probability": 23.9,
-    "away_win_probability": 49.5,
+    "home_win_probability": 28.2,
+    "draw_probability": 25.5,
+    "away_win_probability": 46.3,
     "predicted_result": "Away Win",
-    "confidence": "High",
+    "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060356+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418142+00:00"
   },
   {
     "id": "564800",
@@ -1136,15 +1136,15 @@
       "league_id": "laliga",
       "color": "#334155"
     },
-    "home_win_probability": 28.1,
-    "draw_probability": 41.7,
-    "away_win_probability": 30.2,
+    "home_win_probability": 26.7,
+    "draw_probability": 45.0,
+    "away_win_probability": 28.4,
     "predicted_result": "Draw",
     "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060352+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418139+00:00"
   },
   {
     "id": "560723",
@@ -1167,15 +1167,15 @@
       "league_id": "pl",
       "color": "#334155"
     },
-    "home_win_probability": 45.1,
-    "draw_probability": 34.7,
-    "away_win_probability": 20.1,
+    "home_win_probability": 44.3,
+    "draw_probability": 34.5,
+    "away_win_probability": 21.2,
     "predicted_result": "Home Win",
-    "confidence": "Medium",
+    "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060320+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418114+00:00"
   },
   {
     "id": "560725",
@@ -1198,15 +1198,15 @@
       "league_id": "pl",
       "color": "#334155"
     },
-    "home_win_probability": 56.1,
-    "draw_probability": 24.3,
-    "away_win_probability": 19.5,
+    "home_win_probability": 52.0,
+    "draw_probability": 26.4,
+    "away_win_probability": 21.7,
     "predicted_result": "Home Win",
     "confidence": "High",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060332+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418117+00:00"
   },
   {
     "id": "560726",
@@ -1229,15 +1229,15 @@
       "league_id": "pl",
       "color": "#334155"
     },
-    "home_win_probability": 34.3,
-    "draw_probability": 35.5,
-    "away_win_probability": 30.1,
+    "home_win_probability": 33.7,
+    "draw_probability": 36.4,
+    "away_win_probability": 29.9,
     "predicted_result": "Draw",
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060338+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418126+00:00"
   },
   {
     "id": "560727",
@@ -1260,15 +1260,15 @@
       "league_id": "pl",
       "color": "#334155"
     },
-    "home_win_probability": 58.0,
-    "draw_probability": 23.4,
-    "away_win_probability": 18.6,
+    "home_win_probability": 59.5,
+    "draw_probability": 22.5,
+    "away_win_probability": 18.0,
     "predicted_result": "Home Win",
     "confidence": "High",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060343+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418131+00:00"
   },
   {
     "id": "560729",
@@ -1291,15 +1291,15 @@
       "league_id": "pl",
       "color": "#334155"
     },
-    "home_win_probability": 30.2,
-    "draw_probability": 41.3,
-    "away_win_probability": 28.6,
+    "home_win_probability": 30.3,
+    "draw_probability": 40.6,
+    "away_win_probability": 29.2,
     "predicted_result": "Draw",
     "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060348+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418135+00:00"
   },
   {
     "id": "558474",
@@ -1322,15 +1322,15 @@
       "league_id": "seriea",
       "color": "#334155"
     },
-    "home_win_probability": 33.6,
-    "draw_probability": 31.2,
+    "home_win_probability": 31.4,
+    "draw_probability": 33.4,
     "away_win_probability": 35.2,
     "predicted_result": "Away Win",
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060311+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418106+00:00"
   },
   {
     "id": "558478",
@@ -1353,15 +1353,15 @@
       "league_id": "seriea",
       "color": "#334155"
     },
-    "home_win_probability": 13.9,
-    "draw_probability": 28.1,
-    "away_win_probability": 58.0,
+    "home_win_probability": 14.0,
+    "draw_probability": 27.7,
+    "away_win_probability": 58.3,
     "predicted_result": "Away Win",
     "confidence": "High",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060316+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418110+00:00"
   },
   {
     "id": "564807",
@@ -1384,15 +1384,15 @@
       "league_id": "laliga",
       "color": "#334155"
     },
-    "home_win_probability": 24.3,
-    "draw_probability": 31.3,
-    "away_win_probability": 44.4,
+    "home_win_probability": 25.8,
+    "draw_probability": 30.7,
+    "away_win_probability": 43.5,
     "predicted_result": "Away Win",
     "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060306+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418101+00:00"
   },
   {
     "id": "560730",
@@ -1415,15 +1415,15 @@
       "league_id": "pl",
       "color": "#334155"
     },
-    "home_win_probability": 43.1,
-    "draw_probability": 33.5,
-    "away_win_probability": 23.4,
+    "home_win_probability": 44.1,
+    "draw_probability": 32.1,
+    "away_win_probability": 23.7,
     "predicted_result": "Home Win",
-    "confidence": "Low",
+    "confidence": "Medium",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060301+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418095+00:00"
   },
   {
     "id": "558473",
@@ -1446,15 +1446,15 @@
       "league_id": "seriea",
       "color": "#334155"
     },
-    "home_win_probability": 34.1,
-    "draw_probability": 31.7,
-    "away_win_probability": 34.2,
+    "home_win_probability": 34.3,
+    "draw_probability": 29.7,
+    "away_win_probability": 36.0,
     "predicted_result": "Away Win",
     "confidence": "Low",
     "data_quality": "full_history",
     "history_source": "model_version_refresh",
-    "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-    "recorded_at": "2027-01-01T07:37:52.060294+00:00"
+    "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+    "recorded_at": "2027-01-02T07:04:04.418083+00:00"
   },
   {
     "id": "560724",

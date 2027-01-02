@@ -1,5 +1,40 @@
 [
   {
+    "id": "560724",
+    "league_id": "pl",
+    "league_name": "Premier League",
+    "kickoff": "2027-01-01T20:00:00Z",
+    "home_team": {
+      "id": "fd-341",
+      "api_id": 341,
+      "name": "Leeds United FC",
+      "short": "LEE",
+      "league_id": "pl",
+      "color": "#334155"
+    },
+    "away_team": {
+      "id": "fd-62",
+      "api_id": 62,
+      "name": "Everton FC",
+      "short": "EVE",
+      "league_id": "pl",
+      "color": "#334155"
+    },
+    "home_score": 3,
+    "away_score": 1,
+    "actual_result": "Home Win",
+    "prediction_status": "recorded",
+    "prediction_available": true,
+    "predicted_result": "Home Win",
+    "home_win_probability": 37.9,
+    "draw_probability": 34.9,
+    "away_win_probability": 27.2,
+    "is_correct": true,
+    "confidence": "Low",
+    "data_quality": "full_history",
+    "model_version": "lightgbm_no_odds_temperature_v3_20270101"
+  },
+  {
     "id": "560714",
     "league_id": "pl",
     "league_name": "Premier League",

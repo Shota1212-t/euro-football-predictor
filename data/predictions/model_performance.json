@@ -1,7 +1,7 @@
 {
   "model_name": "LightGBM",
-  "model_version": "lightgbm_no_odds_temperature_v3_20270101",
-  "trained_at": "2027-01-01T07:37:47.617493+00:00",
+  "model_version": "lightgbm_no_odds_temperature_v3_20270102",
+  "trained_at": "2027-01-02T07:04:00.055344+00:00",
   "production_variant": "no_odds",
   "production_calibration": "temperature_scaling",
   "selection_reason": "Legacy features vs legacy+Elo difference+league dummies, both temperature-calibrated on the calibration half of validation and selected by log loss on the selection half. The test set is not used for selection. Production model is refit on all data with the fitted temperature; reported metrics are the pre-refit model's chronological holdout test results.",
@@ -41,53 +41,53 @@
   "validation_start": "2025-12-27",
   "test_start": "2026-05-09",
   "evaluation_type": "chronological_holdout",
-  "overall_accuracy": 0.4656398104265403,
-  "macro_f1": 0.4266346075285308,
-  "log_loss": 1.0313433744823766,
-  "brier_score": 0.6190185077065992,
-  "expected_calibration_error": 0.04313094362405845,
-  "draw_precision": 0.26973684210526316,
-  "draw_recall": 0.20812182741116753,
-  "draw_f1": 0.2349570200573066,
+  "overall_accuracy": 0.46919431279620855,
+  "macro_f1": 0.4317531058492286,
+  "log_loss": 1.0310360283445348,
+  "brier_score": 0.6178889305590538,
+  "expected_calibration_error": 0.038548330022885206,
+  "draw_precision": 0.27564102564102566,
+  "draw_recall": 0.2182741116751269,
+  "draw_f1": 0.24362606232294617,
   "confusion_matrix": [
     [
       204,
-      63,
-      104
+      65,
+      103
     ],
     [
-      75,
-      41,
-      81
+      79,
+      43,
+      75
     ],
     [
-      80,
+      78,
       48,
-      148
+      149
     ]
   ],
   "class_metrics": {
     "home_win": {
-      "precision": 0.5682451253481894,
-      "recall": 0.5498652291105122,
-      "f1-score": 0.5589041095890411,
-      "support": 371.0
+      "precision": 0.5650969529085873,
+      "recall": 0.5483870967741935,
+      "f1-score": 0.5566166439290586,
+      "support": 372.0
     },
     "draw": {
-      "precision": 0.26973684210526316,
-      "recall": 0.20812182741116753,
-      "f1-score": 0.2349570200573066,
+      "precision": 0.27564102564102566,
+      "recall": 0.2182741116751269,
+      "f1-score": 0.24362606232294617,
       "support": 197.0
     },
     "away_win": {
-      "precision": 0.4444444444444444,
-      "recall": 0.5362318840579711,
-      "f1-score": 0.4860426929392447,
-      "support": 276.0
+      "precision": 0.45565749235474007,
+      "recall": 0.5418181818181819,
+      "f1-score": 0.4950166112956811,
+      "support": 275.0
     }
   },
   "total_predictions": 844,
-  "correct_predictions": 393,
+  "correct_predictions": 396,
   "by_league": [
     {
       "league_id": "bundesliga",
@@ -119,11 +119,11 @@
     {
       "league_id": "pl",
       "league_name": "Premier League",
-      "total": 150,
-      "correct": 68,
-      "accuracy": 0.4533333333333333,
-      "log_loss": 1.0887537537821241,
-      "brier_score": 0.6648666448773994
+      "total": 151,
+      "correct": 69,
+      "accuracy": 0.45695364238410596,
+      "log_loss": 1.0879687559021083,
+      "brier_score": 0.6643140578252312
     },
     {
       "league_id": "seriea",
@@ -137,11 +137,11 @@
   ],
   "operational": {
     "available": true,
-    "total": 587,
-    "correct": 247,
-    "accuracy": 0.42078364565587734,
-    "log_loss": 1.1254341299578117,
-    "brier_score": 0.6791403928446218,
+    "total": 588,
+    "correct": 248,
+    "accuracy": 0.4217687074829932,
+    "log_loss": 1.1251701587740393,
+    "brier_score": 0.6789742119044099,
     "by_league": [
       {
         "league_id": "bundesliga",
@@ -173,11 +173,11 @@
       {
         "league_id": "pl",
         "league_name": "Premier League",
-        "total": 150,
-        "correct": 68,
-        "accuracy": 0.4533333333333333,
-        "log_loss": 1.0887537537821241,
-        "brier_score": 0.6648666448773994
+        "total": 151,
+        "correct": 69,
+        "accuracy": 0.45695364238410596,
+        "log_loss": 1.0879687559021083,
+        "brier_score": 0.6643140578252312
       },
       {
         "league_id": "seriea",
@@ -192,9 +192,9 @@
     "calibration_bins": [
       {
         "range": "0-40%",
-        "count": 114,
-        "mean_confidence": 0.3759736842105263,
-        "hit_rate": 0.34210526315789475
+        "count": 115,
+        "mean_confidence": 0.376,
+        "hit_rate": 0.34782608695652173
       },
       {
         "range": "40-50%",
@@ -221,6 +221,7 @@
       "lightgbm_no_odds_temperature_v3_20261227",
       "lightgbm_no_odds_temperature_v3_20261229",
       "lightgbm_no_odds_temperature_v3_20261230",
+      "lightgbm_no_odds_temperature_v3_20270101",
       "lightgbm_no_odds_uncalibrated_v2"
     ]
   },
